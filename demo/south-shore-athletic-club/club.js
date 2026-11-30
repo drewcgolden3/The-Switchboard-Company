@@ -66,6 +66,7 @@ window.CLUB = {
     eyebrow: "Class schedule",
     title: "A class every day of the week.",
     sub: "All classes are included with a membership, punch card or day pass.",
+    dayNote: "Every class is included with a membership, punch card or day pass.",
     days: [
       { day: "Monday", classes: [["6:30am", "Bootcamp", "Denise"], ["9:15am", "Total Body Blitz", "Eva"], ["5:30pm", "Tabata Mashup", "Jenn"], ["6:30pm", "Stretch & Reset", "Jenn"]] },
       { day: "Tuesday", classes: [["7:30am", "Cycle", "Eva"], ["8:30am", "Cardio Dance", "Deb"], ["9:30am", "Power Pilates", "Donna"]] },

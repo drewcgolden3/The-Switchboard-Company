@@ -317,7 +317,7 @@
         keys: [d.day.toLowerCase()],
         weight: 2,
         a: d.day + " at " + C.shortName + ":\n" + d.classes.map(function (c) { return "• " + c[0] + "  " + c[1]; }).join("\n") +
-          "\n\nEvery class is included with a membership, punch card or day pass."
+          (C.schedule.dayNote ? "\n\n" + C.schedule.dayNote : "")
       });
     });
   }
