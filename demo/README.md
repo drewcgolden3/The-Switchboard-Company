@@ -31,6 +31,9 @@ Then:
    Use only facts they publish. Wrong prices or claims kill the email.
 2. Save 4–6 of their own photos into `demo/<slug>/img/` (hero.jpg first).
    Avoid stock photos and pictures of people you can't identify.
+   Keep each demo under ~1 MB: resize every photo to 1200px max with
+   `magick in.jpg -resize '1200x1200>' -strip -interlace JPEG -sampling-factor 4:2:0 -quality 72 out.jpg`
+   (macOS `sips` ignores its quality setting, so don't use it). Logos 600px max.
 3. Open it locally (`python3 -m http.server 8777` from the repo root, then
    `localhost:8777/demo/<slug>/`). Try the chat suggestions and the form.
 4. Commit and push. The link works once GitHub Pages redeploys.
