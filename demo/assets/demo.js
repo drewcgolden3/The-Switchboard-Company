@@ -275,7 +275,7 @@
         '<button class="chat__x" type="button" aria-label="Close chat">×</button></div>' +
       '<div class="chat__log" aria-live="polite"></div>' +
       '<form class="chat__form"><input placeholder="Ask anything…" aria-label="Your message" autocomplete="off"><button type="submit" aria-label="Send">' + SEND + '</button></form>' +
-      '<div class="chat__foot">Demo · answers come from ' + esc(C.name) + '\'s own website · <b>Switchboard</b></div>' +
+      '<div class="chat__foot">Demo · answers come from ' + esc(C.chatSource || (C.name + "'s own website")) + ' · <b>Switchboard</b></div>' +
     '</div>'
   ));
 
