@@ -588,7 +588,7 @@ Top lead source: Facebook Ads</div>
     </div>
 
     <div class="auto__cta reveal">
-      <p>// SMS texting — follow-ups, review requests, missed-call text-back — is pending carrier verification. Everything else is live today.</p>
+      <p>SMS texting — follow-ups, review requests, missed-call text-back — is pending carrier verification. Everything else is live today.</p>
     </div>
   </div>
 </section>
@@ -687,10 +687,10 @@ Top lead source: Facebook Ads</div>
       fetch(form.action, {method:'POST', body:new FormData(form), headers:{'Accept':'application/json'}})
         .then(function(r){ return r.json(); })
         .then(function(d){
-          if(d.success){ form.reset(); note.textContent = '// you\'re on the list — talk soon.'; note.style.color = '#1a7d3c'; }
-          else { note.textContent = '// something went wrong — please try again in a minute.'; note.style.color = '#c0392b'; }
+          if(d.success){ form.reset(); note.textContent = 'You\'re on the list — talk soon.'; note.style.color = '#1a7d3c'; }
+          else { note.textContent = 'Something went wrong — please try again in a minute.'; note.style.color = '#c0392b'; }
         })
-        .catch(function(){ note.textContent = '// something went wrong — please try again in a minute.'; note.style.color = '#c0392b'; })
+        .catch(function(){ note.textContent = 'Something went wrong — please try again in a minute.'; note.style.color = '#c0392b'; })
         .finally(function(){ btn.disabled = false; btn.style.opacity = 1; });
     });
   }
