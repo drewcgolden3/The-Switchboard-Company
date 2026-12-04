@@ -408,6 +408,35 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
   .nav.open .nav__links{background:var(--ink);border-bottom:1px solid var(--line-dark)}
   .nav.open .nav__links a{border-bottom:1px solid var(--line-dark)}
 }
+
+/* ---------- work showcase v2 ---------- */
+.works{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,2.4vw,2rem);margin-top:clamp(34px,4vw,54px)}
+.work{display:flex;flex-direction:column;border-radius:var(--r-lg);overflow:hidden;background:#fff;border:1px solid var(--line);transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .5s var(--ease)}
+.work:hover{transform:translateY(-6px);border-color:var(--orange);box-shadow:0 34px 70px -38px rgba(22,23,28,.4)}
+.work__frame{position:relative;background:var(--ink-2);padding-top:2.1rem;overflow:hidden}
+.work__frame::before{content:"";position:absolute;top:.78rem;left:1.1rem;width:8px;height:8px;border-radius:50%;background:#3A3D47;box-shadow:14px 0 0 #3A3D47,28px 0 0 #3A3D47}
+.work__frame img{display:block;width:100%;height:auto;aspect-ratio:1400/972;object-fit:cover;object-position:top;transition:transform 1.1s var(--ease)}
+.work:hover .work__frame img{transform:scale(1.03)}
+.work__meta{display:flex;align-items:flex-start;gap:1rem;padding:1.35rem 1.5rem 1.5rem;flex:1}
+.work__meta h3{font-size:1.3rem;letter-spacing:-.02em;margin-top:.7rem}
+.work__meta p{font-size:.92rem;color:var(--muted);margin-top:.4rem;line-height:1.55}
+.work__url{display:inline-block;margin-top:.8rem;font-family:var(--mono);font-size:.74rem;color:var(--orange-deep);letter-spacing:.02em}
+.work__tag{display:inline-flex;align-items:center;gap:.5em;font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);background:var(--orange-soft);border-radius:999px;padding:.4em .85em}
+.work__tag i{width:7px;height:7px;border-radius:50%;background:var(--orange);animation:pulse 1.8s ease-in-out infinite}
+.work__arrow{margin-left:auto;flex:none;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;transition:background var(--t-fast),border-color var(--t-fast),color var(--t-fast)}
+.work__arrow svg{width:15px;height:15px}
+.work:hover .work__arrow{background:var(--orange);border-color:var(--orange);color:#fff}
+.work--feature{grid-column:1/-1;display:grid;grid-template-columns:1.55fr 1fr}
+.work--feature .work__meta{flex-direction:column;justify-content:center;padding:clamp(1.6rem,3.4vw,3rem)}
+.work--feature .work__meta h3{font-size:clamp(1.7rem,3vw,2.5rem);letter-spacing:-.03em}
+.work--feature .work__meta p{font-size:1.02rem;margin-top:.8rem}
+.work--feature .work__arrow{margin-left:0;margin-top:1.6rem;width:auto;height:auto;border-radius:999px;padding:.7em 1.2em;gap:.5em;font-family:var(--display);font-weight:500;font-size:.95rem;background:var(--orange);border-color:var(--orange);color:#fff}
+.work--feature .work__arrow::before{content:"Visit the live site"}
+.work--feature .work__frame{min-height:100%}
+.work--feature .work__frame img{height:100%}
+@media(max-width:860px){.works{grid-template-columns:1fr}.work--feature{grid-template-columns:1fr}.work--feature .work__arrow{align-self:flex-start}}
+.shead--split{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem;max-width:none}
+.shead--split>div{max-width:60ch}
 </style>
 </head>
 <body>
@@ -496,6 +525,63 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
     </div>
 
     <p class="plan__note reveal">Bigger additions — new pages, new features, a booking system built from scratch — we'll scope with you before any work starts.</p>
+  </div>
+</section>
+
+<!-- ===================== WORK ===================== -->
+<section class="section section--mist" id="work">
+  <div class="wrap">
+    <div class="shead shead--split reveal">
+      <div>
+        <span class="eyebrow">Live client sites</span>
+        <h2 class="head">See what you'd get.</h2>
+        <p class="lede">Real clubs we've built for. Click through and try them.</p>
+      </div>
+    </div>
+    <div class="works">
+      <a class="work work--feature reveal" href="https://cohassettennis.com" target="_blank" rel="noopener">
+        <div class="work__frame">
+          <img src="assets/work/cohasset.jpg" width="1400" height="972" alt="Cohasset Tennis Club homepage: club logo over an indoor court scoreboard" loading="lazy" />
+        </div>
+        <div class="work__meta">
+          <div>
+            <span class="work__tag"><i></i>Just launched</span>
+            <h3>Cohasset Tennis Club</h3>
+            <p>Full website rebuild. Court booking runs through CourtReserve, and every membership, lesson and junior enquiry lands in Switchboard OS.</p>
+            <span class="work__url">cohassettennis.com</span>
+          </div>
+          <span class="work__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </div>
+      </a>
+      <a class="work reveal" href="https://atlantissportsclubhyannis.com" target="_blank" rel="noopener">
+        <div class="work__frame">
+          <img src="assets/work/atlantis.jpg" width="1400" height="972" alt="Atlantis Sports Club presale homepage with founding membership offer" loading="lazy" />
+        </div>
+        <div class="work__meta">
+          <div>
+            <span class="work__tag"><i></i>Live</span>
+            <h3>Atlantis Sports Club</h3>
+            <p>Presale launch site with Switchboard chat and lead capture.</p>
+            <span class="work__url">atlantissportsclubhyannis.com</span>
+          </div>
+          <span class="work__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </div>
+      </a>
+      <a class="work reveal" href="https://bayshoreac.com" target="_blank" rel="noopener">
+        <div class="work__frame">
+          <img src="assets/work/bayshore.jpg" width="1400" height="972" alt="Bayshore Athletic Club homepage with a free day pass offer" loading="lazy" />
+        </div>
+        <div class="work__meta">
+          <div>
+            <span class="work__tag"><i></i>Live</span>
+            <h3>Bayshore Athletic Club</h3>
+            <p>Full redesign with day-pass lead capture.</p>
+            <span class="work__url">bayshoreac.com</span>
+          </div>
+          <span class="work__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </div>
+      </a>
+    </div>
   </div>
 </section>
 

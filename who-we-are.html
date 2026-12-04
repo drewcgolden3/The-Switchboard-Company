@@ -275,6 +275,10 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 .rv__link{margin-left:auto;font-family:var(--display);font-weight:500;font-size:.92rem;color:var(--orange);display:inline-flex;gap:.35em;align-items:center;white-space:nowrap;border-bottom:1.5px solid transparent;transition:border-color var(--t-fast)}
 .rv__link:hover{border-color:var(--orange)}
 .rv__link svg{width:14px;height:14px}
+.rv__more{margin-top:clamp(2.4rem,4vw,3.4rem);border:1px solid var(--rv-line);border-radius:var(--r-lg);padding:clamp(1.5rem,3vw,2.4rem);display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.rv__more blockquote{font-family:var(--display);font-weight:500;font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.35;letter-spacing:-.015em;color:var(--rv-ink);margin-top:.8rem;text-wrap:pretty}
+.rv__more .rv__by{margin-top:0;padding-top:0;border-top:0}
+@media(max-width:860px){.rv__more{grid-template-columns:1fr}}
 @media(max-width:860px){.rv__grid{grid-template-columns:1fr}.rv__link{margin-left:0}}
 </style>
 </head>
@@ -449,6 +453,16 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
           <a class="rv__link" href="https://atlantissportsclubhyannis.com" target="_blank" rel="noopener">See the site he's talking about <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
         </figcaption>
       </div>
+    </figure>
+    <figure class="rv__more reveal">
+      <div>
+        <span class="rv__stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg></span>
+        <blockquote>“Drew built our new website for Whitney Gordon's Jewelers and we love it! It's beautiful, easy to update, and working great. Drew was wonderful to work with — helpful, responsive, and patient. Highly recommend!”</blockquote>
+      </div>
+      <figcaption class="rv__by">
+        <span class="rv__av" aria-hidden="true">LC</span>
+        <div><b>Lorraine Campbell</b><span>Owner, Whitney Gordon's Jewelers</span></div>
+      </figcaption>
     </figure>
   </div>
 </section>
