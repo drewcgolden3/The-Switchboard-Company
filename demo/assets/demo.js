@@ -326,7 +326,7 @@
     var best = null, bestScore = 0;
     faqs.forEach(function (q) {
       var s = 0;
-      q.keys.forEach(function (k) { if (t.indexOf(k) !== -1) s += (q.weight || 1) * (k.length > 4 ? 2 : 1); });
+      q.keys.forEach(function (k) { k = String(k).toLowerCase().replace(/[^a-z0-9$ ]/g, " "); if (t.indexOf(k) !== -1) s += (q.weight || 1) * (k.length > 4 ? 2 : 1); });
       if (s > bestScore) { bestScore = s; best = q; }
     });
     return best;
