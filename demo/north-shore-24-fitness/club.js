@@ -199,7 +199,7 @@ window.CLUB = {
       title: "Want this running at NS24?",
       text: "Right now, both membership pages on northshore24.com end in “Fill out your info and we will contact you!” Anyone ready to join at 10pm, including people clicking your Google ads, has to wait for a call back. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they join.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

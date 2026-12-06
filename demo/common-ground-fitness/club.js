@@ -198,7 +198,7 @@ window.CLUB = {
       title: "Want this running at Common Ground?",
       text: "Right now, your home page still shows a “Flash sale July 1st–5th” button, leading to a summer offer that ended months ago. And the social icons under your free-consultation form link to Wix's own Facebook, Instagram and Twitter pages instead of yours. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

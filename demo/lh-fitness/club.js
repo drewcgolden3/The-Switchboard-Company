@@ -186,7 +186,7 @@ window.CLUB = {
       title: "Want this running at LH Fitness?",
       text: "Being open 24/7 is your biggest selling point (your Google profile and Instagram both lead with it), but lhfitnessma.com never mentions it or any hours. And the contact page has no form, just a phone number and an email address, so a visitor at 11pm has no quick way to ask a question. Switchboard answers every visitor in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

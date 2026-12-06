@@ -182,7 +182,7 @@ window.CLUB = {
       title: "Want this running at Supreme?",
       text: "Right now, someone who finds Supreme on Google sees a 5.0 rating from 92 reviews and no website: no prices, no way to sign up, just a phone number to call or text. Switchboard gives you a site that answers every question in seconds, day or night, captures every lead, and sends them straight to Keegan.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

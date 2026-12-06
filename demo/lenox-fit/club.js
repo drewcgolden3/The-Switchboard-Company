@@ -199,7 +199,7 @@ window.CLUB = {
       title: "Want this running at Lenox Fit?",
       text: "Right now your FAQ page answers general fitness questions but not the ones visitors ask most (rates, day visits, hours), and after 7:30pm the only way to reach you is a contact form that says you'll get back to them “as soon as possible.” Switchboard gives every visitor the right answer in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

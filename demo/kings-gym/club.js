@@ -184,7 +184,7 @@ window.CLUB = {
       title: "Want this running at King's Gym?",
       text: "Right now kingsgymonline.com is an “under construction” page with no prices and no way to send a question, so anyone curious about joining has to call during open hours to find out what it costs. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in for their free week.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

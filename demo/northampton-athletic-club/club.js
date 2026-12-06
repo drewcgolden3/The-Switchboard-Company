@@ -224,7 +224,7 @@ window.CLUB = {
       title: "Want this running at NAC?",
       text: "Right now, the “Join Now” page on your site shows the placeholder “This is your Marketing Text”, and the contact form only asks for a name, email and message, with no way to book the tour your rates page suggests. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

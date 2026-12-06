@@ -196,7 +196,7 @@ window.CLUB = {
       title: "Want this running at Asylum?",
       text: "Right now, the GARY@ASYLUMFITNESS.NET link at the bottom of your site opens an email to info@mydomain.com, a template placeholder, and the Pay as you go plan doesn't show a monthly price. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

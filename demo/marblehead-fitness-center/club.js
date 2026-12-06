@@ -213,7 +213,7 @@ window.CLUB = {
       title: "Want this running at MFC?",
       text: "Right now, your Google profile with its 4.9 rating is unclaimed and doesn't link to your website, and the hours on your contact page (Thursday 9–5, weekends by appointment) don't match your Thursday 6:30am and Saturday 8:15am classes. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

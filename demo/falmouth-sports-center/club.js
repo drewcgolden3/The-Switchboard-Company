@@ -161,7 +161,7 @@ window.CLUB = {
       title: "Want this running at FSC?",
       text: "Right now your site isn't built for phones, so most visitors see your prices cut off, and asking about rates means calling or emailing. Switchboard answers every inquiry in seconds, day or night, follows up automatically, and puts every lead in one place, without adding work for the front desk.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

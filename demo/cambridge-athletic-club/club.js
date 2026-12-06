@@ -174,7 +174,7 @@ window.CLUB = {
       title: "Want this running at CAC?",
       text: "Right now, students, seniors, healthcare workers and corporate employees can't join online. They fill out a form and wait for someone to email back their rate. Switchboard replies in seconds, follows up automatically, and puts every enquiry from every club in one place, without adding work for the membership team.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

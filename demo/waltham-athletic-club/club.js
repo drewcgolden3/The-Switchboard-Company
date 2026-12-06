@@ -181,7 +181,7 @@ window.CLUB = {
       title: "Want this running at WAC?",
       text: "Right now, joining or registering a new junior means calling the front desk or coming in, and adult membership pricing isn't on the site. Switchboard answers every enquiry in seconds, day or night, follows up automatically, and puts every lead in one place, without adding work for the front desk.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

@@ -202,7 +202,7 @@ window.CLUB = {
       title: "Want this running at Soules?",
       text: "Right now the big “Get Started” button on your home page takes a new visitor straight to the member portal's sign-in screen, and The Scoop still leads with the Summer Body program that “Starts MONDAY JUNE 15TH”. Switchboard answers every question in seconds, day or night (fitting for a 24-hour gym), captures every lead and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

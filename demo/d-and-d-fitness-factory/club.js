@@ -191,7 +191,7 @@ window.CLUB = {
       title: "Want this running at D&D?",
       text: "Right now, your Classes page still says all aerobics classes are on hold, and the newest posts in your site's sidebar are the 2020 COVID closure and re-opening notices, so a first-time visitor can't tell what's current. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

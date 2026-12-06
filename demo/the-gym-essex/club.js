@@ -188,7 +188,7 @@ window.CLUB = {
       title: "Want this running at The Gym?",
       text: "Right now, the only way to ask a question on your site is to email or call, and new members can only sign up online, but the sign-up page doesn't offer the family plan your home page advertises. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they join.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

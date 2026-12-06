@@ -189,7 +189,7 @@ window.CLUB = {
       title: "Want this running at A3?",
       text: "Right now, there are no prices anywhere on a3fitnessandover.com, and new clients have to email or message you before they can book their first session. Switchboard answers every question in seconds, day or night, books the free evaluation, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

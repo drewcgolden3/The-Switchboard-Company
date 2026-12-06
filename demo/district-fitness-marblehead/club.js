@@ -204,7 +204,7 @@ window.CLUB = {
       title: "Want this running at District?",
       text: "Right now your hours are published three ways: the home page says Mon–Fri 5am–9pm, while your FAQ page and Google profile say 4am–10pm, and the contact page shows 5am–10pm. The FAQ page also still has the builder's “Add a description about this category” placeholder. Switchboard gives every visitor one consistent answer in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

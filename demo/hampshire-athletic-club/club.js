@@ -206,7 +206,7 @@ window.CLUB = {
       title: "Want this running at HAC?",
       text: "Right now your home page says student rates start at $45, while your rates page lists a 10% student discount, and the rates page invites people to stop by for a tour with no way to book one online. Switchboard answers questions like that in seconds, day or night, books the tour, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

@@ -172,7 +172,7 @@ window.CLUB = {
       title: "Want this running at BHAC?",
       text: "Right now, enquiries land in seven different managers' inboxes, and the contact form asks people to type which club they mean. Switchboard answers every one in seconds, routes it to the right club, follows up automatically, and shows all seven locations in one dashboard, right when your Black Friday sale is driving the most traffic.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

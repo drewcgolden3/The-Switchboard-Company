@@ -194,7 +194,7 @@ window.CLUB = {
       title: "Want this running at Flex?",
       text: "Right now, flexgymandsalon.com has no contact form or email address, so tours, 24-hour memberships, SilverSneakers appointments and GLP-1 questions all wait on a phone call, and the gym isn't staffed at all hours. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

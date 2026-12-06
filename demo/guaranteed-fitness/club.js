@@ -212,7 +212,7 @@ window.CLUB = {
       title: "Want this running at Guaranteed Fitness?",
       text: "Right now, someone on your site after hours can only call: there's no form or email to send a question to. And a question on your Facebook page (“Do you have a stair master”) is still waiting for a reply, even though you have them. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

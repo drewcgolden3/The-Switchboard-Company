@@ -179,7 +179,7 @@ window.CLUB = {
       title: "Want this running at LAC?",
       text: "Right now, almost every page of lakevilleathleticclub.com ends with “Call 508-947-8088”: for membership pricing, every lesson and program, and to book a court. Sign-ups are PDF forms to print and return. Switchboard answers every question in seconds, day or night, follows up automatically, and puts every lead in one place, without adding work for the front desk.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

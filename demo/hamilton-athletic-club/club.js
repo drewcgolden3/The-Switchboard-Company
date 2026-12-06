@@ -191,7 +191,7 @@ window.CLUB = {
       title: "Want this running at HAC?",
       text: "Right now, the Instagram, YouTube and Facebook icons at the top of hacwenham.com link to Squarespace's own pages instead of yours, and the site doesn't list your hours anywhere, so people have to call to find out when you're open. Switchboard answers every question in seconds, day or night, follows up automatically, and puts every lead in one place, without adding work for the front desk.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

@@ -182,7 +182,7 @@ window.CLUB = {
       title: "Want this running at Momentum?",
       text: "Right now, almost every page on your site says “call us.” Switchboard answers the people who'd rather type, books the free consultation, follows up automatically, and puts every enquiry in one place, so you two can stay on the floor.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

@@ -209,7 +209,7 @@ window.CLUB = {
       title: "Want this running at BFW?",
       text: "Right now, there's no way to send a question or book a class on bfwstudio.com: new members are asked to call or email Aimee, and the number and email aren't tappable on a phone. The Instagram and Pinterest icons on the site also don't go anywhere. Switchboard answers every question in seconds, day or night, books the free class, and follows up until they come in.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }

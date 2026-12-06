@@ -198,7 +198,7 @@ window.CLUB = {
       title: "Want this running at Ultraflex?",
       text: "Right now, your Memberships page says “Check out our pricing options below!”, but no plans or prices appear under Membership Plans, and the single-club plans on your Wilmington online sign-up still describe access to Ultraflex Saugus. Switchboard gives every visitor the right Wilmington answer in seconds, day or night, books the tour, and follows up until they join.",
       button: "Start your free month",
-      url: "https://switchboardcompany.com/early-access.html",
+      url: "https://switchboardcompany.com/early-access",
       fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
     }
   }
