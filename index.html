@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>The Switchboard Company — Websites & Growth Software for Gyms, Clubs & Studios</title>
-<meta name="description" content="The Switchboard Company builds custom websites for gyms, fitness centers, sports clubs, tennis clubs and studios — no templates, no page builders, no bloat. Home of Switchboard OS. $0 up front, first month free, then $349/mo." />
+<title>The Switchboard Company | Websites &amp; Software for Gyms, Clubs &amp; Studios</title>
+<meta name="description" content="The Switchboard Company builds websites for gyms, sports clubs, tennis clubs and studios, with software that answers visitors and follows up with leads. $0 up front, first month free, then $349/mo." />
 <meta name="theme-color" content="#EB6D2D" />
 
 <!-- Open Graph -->
 <meta property="og:title" content="The Switchboard Company" />
-<meta property="og:description" content="Websites and growth software for membership &amp; booking clubs — more leads, more bookings, more members." />
+<meta property="og:description" content="Websites and lead follow-up software for gyms, clubs and studios." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://switchboardcompany.com" />
 
@@ -189,18 +189,18 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 /* ---------- scroll story (pinned, scroll-scrubbed) ----------
    JS eases one progress value toward the scroll position each frame and
    publishes per-beat progress as custom properties (--in, --q, --t, --a, --lead,
-   --r1..--r3, --mem). Everything below is a function of those, so the scene
+   --r1, --r2, --mem). Everything below is a function of those, so the scene
    moves with the scroll instead of snapping between states, and runs backwards
    when you scroll up. Only transform/opacity are animated. */
 .story{position:relative;height:300vh;
-  --in:0;--q:0;--t:0;--a:0;--lead:0;--r1:0;--r2:0;--r3:0;--mem:0;--p:0}
+  --in:0;--q:0;--t:0;--a:0;--lead:0;--r1:0;--r2:0;--mem:0;--p:0}
 .story__stage{
   position:sticky;top:74px;height:calc(100svh - 74px);min-height:560px;
   display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(32px,5vw,80px);align-items:center;
   max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad);
 }
 
-/* left: the four beats as a list with a filling rail */
+/* left: the beats as a list with a filling rail */
 .story__list{list-style:none;position:relative;padding-left:28px;display:flex;flex-direction:column;gap:clamp(18px,2.6vh,30px)}
 .story__list::before,.story__list::after{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:2px;border-radius:2px}
 .story__list::before{background:var(--line)}
@@ -268,7 +268,7 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 .chat__reply>*{grid-area:1/1;justify-self:start}
 .chat__time{font-size:.68rem;color:rgba(243,238,227,.6);align-self:flex-end;opacity:var(--q)}
 
-/* beats 3–4: the lead card */
+/* beat 3: the lead card */
 .lead{
   position:absolute;left:clamp(-48px,-4vw,-16px);bottom:clamp(-36px,-3vw,-12px);width:min(340px,72%);z-index:4;
   background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.1rem 1.2rem 1.15rem;
@@ -289,9 +289,8 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 .lead__rows li i{position:relative;width:16px;height:16px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--line);color:#fff}
 .lead__rows li i::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--orange);opacity:var(--r,1);transform:scale(calc(.4 + var(--r,1) * .6))}
 .lead__rows li i svg{position:relative;width:10px;height:10px;opacity:var(--r,1)}
-.lead__rows li.r1{--r:var(--r1)}.lead__rows li.r2{--r:var(--r2)}.lead__rows li.r3{--r:var(--r3)}
-.lead__rows li.r1,.lead__rows li.r2,.lead__rows li.r3{opacity:calc(.35 + var(--r) * .65)}
-.lead__rows li.r3 i::before{background:#1E6B45}
+.lead__rows li.r1{--r:var(--r1)}.lead__rows li.r2{--r:var(--r2)}
+.lead__rows li.r1,.lead__rows li.r2{opacity:calc(.35 + var(--r) * .65)}
 
 @media(max-width:900px){
   .story{height:280vh}
@@ -323,83 +322,11 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 .shead--split{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1.5rem;max-width:none}
 .shead--split>div{max-width:60ch}
 
-/* ---------- feature grid (websites) ---------- */
-.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:clamp(36px,4vw,56px)}
-.feat--wide{grid-column:span 2}
-.feat{
-  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
-  padding:1.8rem 1.6rem;
-  transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s var(--ease);
-}
-.feat:hover{transform:translateY(-4px);border-color:var(--orange);box-shadow:0 24px 50px -30px rgba(235,109,45,.4)}
-.feat__ic{
-  width:44px;height:44px;border-radius:12px;background:var(--orange-soft);color:var(--orange-deep);
-  display:flex;align-items:center;justify-content:center;
-}
-.feat__ic svg{width:21px;height:21px}
-.feat h3{font-size:1.16rem;margin-top:1.05rem;letter-spacing:-.015em}
-.feat p{color:var(--muted);font-size:.92rem;margin-top:.5rem}
-.feats__cta{display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem;margin-top:clamp(30px,3.4vw,44px)}
-.feats__cta p{font-family:var(--mono);font-size:.76rem;color:var(--muted);letter-spacing:.02em}
-
-/* ---------- Switchboard OS (dark) ---------- */
-.os__top{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:end}
-.os__badge{
-  display:inline-flex;align-items:center;gap:.6em;font-family:var(--mono);font-size:.72rem;
-  letter-spacing:.16em;text-transform:uppercase;color:var(--orange);
-  border:1px solid rgba(235,109,45,.4);border-radius:999px;padding:.5em 1em;
-}
-.os__badge .pulse{width:8px;height:8px;border-radius:50%;background:var(--orange);animation:pulse 1.8s ease-in-out infinite}
-.os h2.head{margin-top:1.15rem;color:#fff}
-.os .lede{margin-top:0}
-.mods{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:clamp(36px,4vw,54px)}
-.mod{
-  border:1px solid var(--line-dark);border-radius:var(--r);
-  background:linear-gradient(180deg,#1B1D24,#171820);
-  padding:1.5rem 1.4rem;
-  transition:transform .45s var(--ease),border-color .45s var(--ease),background .45s var(--ease);
-}
-.mod:hover{transform:translateY(-4px);border-color:rgba(235,109,45,.5)}
-.mod__code{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;color:#74767F;text-transform:uppercase}
-.mod h3{font-size:1.14rem;color:#fff;margin-top:.5rem;letter-spacing:-.015em}
-.mod p{font-size:.88rem;color:#9FA1AA;margin-top:.5rem;line-height:1.55}
-.os__fine{margin-top:1.5rem;font-family:var(--mono);font-size:.74rem;color:#8A8C96;letter-spacing:.02em}
-
-/* growth loop strip */
-.loop{margin-top:clamp(44px,5vw,64px);border:1px solid var(--line-dark);border-radius:var(--r-lg);overflow:hidden;background:linear-gradient(180deg,#1B1D24,#16171C)}
-.loop__bar{
-  display:flex;align-items:center;gap:.6rem;padding:.9rem 1.3rem;
-  border-bottom:1px solid var(--line-dark);font-family:var(--mono);font-size:.7rem;
-  letter-spacing:.1em;color:#8A8C96;text-transform:uppercase;
-}
-.loop__bar i{width:9px;height:9px;border-radius:50%;background:#3A3D47}
-.loop__bar i.live{background:var(--orange);box-shadow:0 0 0 3px rgba(235,109,45,.18)}
-.loop__bar span{margin-left:auto;text-transform:none;letter-spacing:.04em}
-.loop__row{display:grid;grid-template-columns:repeat(6,1fr)}
-.lstep{padding:1.3rem 1.2rem;position:relative}
-.lstep:not(:last-child){border-right:1px solid rgba(255,255,255,.06)}
-.lstep__n{font-family:var(--mono);font-size:.62rem;letter-spacing:.13em;color:var(--orange)}
-.lstep h4{font-family:var(--display);font-weight:600;font-size:.99rem;color:#fff;margin-top:.45rem;letter-spacing:-.01em;line-height:1.25}
-.lstep p{font-size:.8rem;color:#9FA1AA;margin-top:.4rem;line-height:1.5}
-.os__cta{margin-top:2rem;display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
-.os__cta p{font-size:.86rem;color:#9FA1AA;font-family:var(--mono);letter-spacing:.02em}
-
-/* ---------- process ---------- */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(36px,4vw,56px)}
-.step{position:relative;padding:0 1.4rem}
-.step:not(:last-child){border-right:1px solid var(--line)}
-.step:first-child{padding-left:0}
-.step__node{
-  width:42px;height:42px;border-radius:50%;border:2px solid var(--orange);
-  display:flex;align-items:center;justify-content:center;
-  font-family:var(--mono);font-size:.85rem;font-weight:500;color:var(--orange-deep);background:var(--paper);
-  position:relative;z-index:2;
-}
-.step__line{position:absolute;top:21px;left:0;height:2px;background:var(--line);width:100%;z-index:1}
-.step:first-child .step__line{left:21px;width:calc(100% - 21px)}
-.step h3{font-size:1.18rem;margin-top:1.3rem;letter-spacing:-.015em}
-.step p{color:var(--muted);font-size:.93rem;margin-top:.55rem}
-.section--mist .step__node{background:var(--mist)}
+/* ---------- what's included ---------- */
+.incl{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);margin-top:clamp(32px,4vw,52px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
+.incl h3{font-size:clamp(1.4rem,2.2vw,1.8rem)}
+.incl p{color:var(--muted);margin-top:.9rem;max-width:56ch}
+.incl a{display:inline-block;margin-top:1.2rem;color:var(--orange-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 
 /* ---------- FAQ ---------- */
 .faq{max-width:820px;margin:clamp(34px,4vw,52px) auto 0}
@@ -452,13 +379,7 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 
 /* ---------- responsive ---------- */
 @media(max-width:1020px){
-  .os__top{grid-template-columns:1fr}
-  .mods{grid-template-columns:1fr 1fr}
-  .loop__row{grid-template-columns:1fr 1fr 1fr}
-  .lstep:nth-child(3n){border-right:0}
-  .lstep{border-bottom:1px solid rgba(255,255,255,.06)}
   .works{grid-template-columns:1fr}
-  .feats{grid-template-columns:1fr 1fr}
 }
 @media(max-width:820px){
   .nav__links,.nav__cta .btn{display:none}
@@ -471,20 +392,11 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
   .nav.open .nav__cta .btn{display:inline-flex;margin-top:1rem}
   .nav__item{display:contents}
   .nav__drop{display:none}
-  .steps{grid-template-columns:1fr 1fr;gap:2rem 1.4rem}
-  .step{border-right:0;padding:0}
-  .step__line{display:none}
+  .incl{grid-template-columns:1fr}
   .foot__top{grid-template-columns:1fr 1fr}
   .foot__brand{grid-column:1/-1}
-  .works__note .btn{margin-left:0}
-}
+  }
 @media(max-width:560px){
-  .feats{grid-template-columns:1fr}
-  .feat--wide{grid-column:auto}
-  .mods{grid-template-columns:1fr}
-  .loop__row{grid-template-columns:1fr}
-  .lstep:not(:last-child){border-right:0}
-  .steps{grid-template-columns:1fr}
   .brand__txt span{display:none}
 }
 @media(prefers-reduced-motion:reduce){
@@ -525,12 +437,6 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 @media(max-width:860px){.rv__more{grid-template-columns:1fr}}
 
 /* ---------- work showcase v2 ---------- */
-.works__note{margin-top:clamp(1.4rem,2.6vw,2.2rem);display:flex;flex-wrap:wrap;align-items:center;gap:1.1rem;background:var(--orange-soft);border:1px solid #F2D7C2;border-radius:var(--r);padding:1.2rem 1.5rem}
-.works__note .maint__node{width:11px;height:11px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px #fff,0 0 0 6px var(--orange);flex:none}
-.works__note b{font-family:var(--display);font-weight:600}
-.works__note span{color:var(--ink-2);font-size:.96rem}
-.works__note .btn{flex:none;margin-left:auto}
-.works__note>span:not(.maint__node){flex:1 1 320px}
 .works{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,2.4vw,2rem);margin-top:clamp(34px,4vw,54px)}
 .work{display:flex;flex-direction:column;border-radius:var(--r-lg);overflow:hidden;background:#fff;border:1px solid var(--line);transition:transform .5s var(--ease),box-shadow .5s var(--ease),border-color .5s var(--ease)}
 .work:hover{transform:translateY(-6px);border-color:var(--orange);box-shadow:0 34px 70px -38px rgba(22,23,28,.4)}
@@ -604,8 +510,8 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
   </svg>
   <div class="wrap">
     <p class="hero__kicker reveal">Websites + Switchboard OS for gyms, clubs &amp; studios</p>
-    <h1 class="reveal">A website that fills your club. <span class="accent">$0 up front.</span></h1>
-    <p class="lede reveal">Custom-built for your club and wired into Switchboard OS. First 30 days free, then $349/mo — cancel anytime in those 30 days and pay nothing.</p>
+    <h1 class="reveal">A new website for your club, <span class="accent">$0 up front</span></h1>
+    <p class="lede reveal">It comes with Switchboard OS, our software for answering visitors and following up with leads. The first 30 days are free, then it's $349 a month.</p>
     <div class="hero__cta reveal">
       <a href="/contact?plan=switchboard" class="btn btn--primary">Start your free month
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -623,9 +529,9 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
   <div class="wrap">
     <div class="shead shead--split reveal">
       <div>
-        <span class="eyebrow">Live client sites</span>
-        <h2 class="head">Real clubs. Live sites.</h2>
-        <p class="lede">Every one is designed from scratch around one job: turning visitors into booked courts, tours, day passes and members. Click through and see them working.</p>
+        <span class="eyebrow">Our work</span>
+        <h2 class="head">Clubs we've built for</h2>
+        <p class="lede">All three sites are live, so you can click through and try them.</p>
       </div>
       <a href="/websites" class="btn btn--ghost">See plans &amp; pricing</a>
     </div>
@@ -675,11 +581,6 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
       </a>
     </div>
 
-    <div class="works__note reveal">
-      <span class="maint__node"></span>
-      <span><b>Your club could be next.</b> Tell us what the site needs to do — tours, day passes, class bookings, court time — and we'll come back with a plan within 48 hours.</span>
-      <a href="/contact" class="btn btn--primary">Start a project</a>
-    </div>
   </div>
 </section>
 
@@ -715,32 +616,24 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 </section>
 
 <!-- ===================== SCROLL STORY ===================== -->
-<section class="story" id="story" aria-label="How a visitor becomes a member">
+<section class="story" id="story" aria-label="How the chat and lead follow-up work">
   <div class="story__stage">
     <div class="story__copy">
       <ol class="story__list">
         <li class="sbeat is-on">
-          <div class="sbeat__n">01</div>
-          <h2>It starts with a site worth visiting.</h2>
-          <p>Designed from scratch for your club — fast, beautiful on a phone, built to get people through the door.</p>
+          <h2>A visitor asks about a family membership</h2>
+          <p>There's a chat box on every page of your site.</p>
         </li>
         <li class="sbeat">
-          <div class="sbeat__n">02</div>
-          <h2>A visitor asks a question at 9:47&nbsp;pm.</h2>
-          <p>Switchboard answers on the spot — hours, pricing, memberships — long after the front desk has gone home.</p>
+          <h2>Switchboard answers the question</h2>
+          <p>It uses the prices, hours and policies you give it, so people get a reply when nobody is at the desk.</p>
         </li>
         <li class="sbeat">
-          <div class="sbeat__n">03</div>
-          <h2>They become a lead. Automatically.</h2>
-          <p>Name, interest and the whole conversation land in your dashboard. Nothing slips through the cracks.</p>
-        </li>
-        <li class="sbeat">
-          <div class="sbeat__n">04</div>
-          <h2>Then a member.</h2>
-          <p>Switchboard follows up until they book a tour and join. You just say hello at the front desk.</p>
+          <h2>Your staff gets the lead</h2>
+          <p>You're emailed the visitor's contact details and the conversation. Switchboard emails the visitor right away, then again after two days and after a week.</p>
         </li>
       </ol>
-      <div class="story__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="story__dots" aria-hidden="true"><i></i><i></i><i></i></div>
     </div>
 
     <div class="story__visual" aria-hidden="true">
@@ -751,8 +644,8 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
           <div class="site__court"></div>
           <div class="site__hero">
             <div class="site__eyebrow">Example club website</div>
-            <div class="site__h">Your best hour, every day.</div>
-            <div class="site__p">Courts, pool and classes for the whole family — your club, your story, built from scratch.</div>
+            <div class="site__h">Courts, pool and classes</div>
+            <div class="site__p">Open every day for members and their families.</div>
             <div class="site__ctas"><span>Book a free tour</span><span>Memberships</span></div>
           </div>
           <div class="site__cards">
@@ -762,11 +655,10 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
           </div>
           <div class="site__dim"></div>
           <div class="chat">
-            <span class="chat__time">9:47 PM</span>
             <div class="chat__msg chat__msg--them">Do you have a family membership?</div>
             <div class="chat__reply">
               <div class="chat__typing"><i></i><i></i><i></i></div>
-              <div class="chat__msg chat__msg--us">We do — it covers two adults and kids under 18, with full court and pool access. Want to book a free tour this weekend?</div>
+              <div class="chat__msg chat__msg--us">Yes. It covers two adults and any kids under 18, including courts and the pool. Would you like the price list?</div>
             </div>
           </div>
         </div>
@@ -774,202 +666,66 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 
       <div class="lead">
         <div class="lead__top">
-          <span class="lead__av">SM</span>
-          <div><div class="lead__name">Sarah M.</div><div class="lead__sub">Family membership</div></div>
-          <span class="lead__pill"><span class="is-lead">New lead</span><span class="is-member">Member</span></span>
+          <span class="lead__av">EX</span>
+          <div><div class="lead__name">Example lead</div><div class="lead__sub">Family membership</div></div>
+          <span class="lead__pill"><span class="is-lead">New lead</span><span class="is-member">Contacted</span></span>
         </div>
         <ul class="lead__rows">
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Asked about family plans<small>9:47 PM</small></li>
-          <li class="r1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Follow-up email sent<small>Day 2</small></li>
-          <li class="r2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Tour booked<small>Sat 10:00</small></li>
-          <li class="r3"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Joined — family plan<small>Sat</small></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Asked about family plans<small>Day 0</small></li>
+          <li class="r1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Emailed to your staff<small>Day 0</small></li>
+          <li class="r2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Follow-up email sent<small>Day 2</small></li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== WEBSITES ===================== -->
-<section class="section section--mist" id="websites">
+<!-- ===================== WHAT'S INCLUDED ===================== -->
+<section class="section section--mist" id="included">
   <div class="wrap">
     <div class="shead reveal">
-      <span class="eyebrow">The website</span>
-      <h2 class="head">Everything a club site needs. Nothing it doesn't.</h2>
-      <p class="lede">No templates, no page builders, no bloat — a custom site that loads fast, ranks locally, and makes joining your club the obvious next step.</p>
+      <h2 class="head">What's included for $349 a month</h2>
     </div>
-
-    <div class="feats">
-      <div class="feat reveal">
-        <span class="feat__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></span>
-        <h3>Custom design, zero templates</h3>
-        <p>Designed from scratch around your club's brand, spaces and people — it won't look like any other gym's site.</p>
-      </div>
-      <div class="feat reveal">
-        <span class="feat__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
-        <h3>Booking &amp; scheduling</h3>
-        <p>We integrate the booking system you already use — or build one from scratch — so classes, courts and tours book themselves.</p>
-      </div>
-      <div class="feat reveal">
-        <span class="feat__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></span>
-        <h3>Lead capture built in</h3>
-        <p>Day-pass offers, tour requests and contact forms that land in your inbox instantly — no enquiry slips through.</p>
-      </div>
-      <div class="feat reveal">
-        <span class="feat__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></span>
-        <h3>Local SEO foundation</h3>
-        <p>Structured to rank for the searches that fill memberships — "gym near me," your town, your programs.</p>
-      </div>
-      <div class="feat feat--wide reveal">
-        <span class="feat__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
-        <h3>Live in about two weeks</h3>
-        <p>From first call to launch in roughly two weeks — then we keep it running as part of your plan.</p>
-      </div>
-    </div>
-
-    <div class="feats__cta reveal">
-      <a href="/websites" class="btn btn--primary">Plans &amp; pricing
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== SWITCHBOARD OS ===================== -->
-<section class="section section--dark os" id="os">
-  <div class="wrap">
-    <div class="os__top">
+    <div class="incl">
       <div class="reveal">
-        <span class="os__badge"><span class="pulse"></span> Live now · Switchboard OS</span>
-        <h2 class="head">Then Switchboard OS takes over.</h2>
+        <h3>The website</h3>
+        <p>Drew designs and builds it around your programs, photos and prices. It works with the booking system you already use, such as CourtReserve or Mindbody, and the pages are set up to show up in local Google searches.</p>
+        <p>Hosting and small changes are covered. When your hours or rates change, send us a note and we'll update the site.</p>
+        <a href="/websites">Plan and pricing details</a>
       </div>
-      <p class="lede reveal">One dashboard for your whole front office: it answers every website visitor, chases every lead, wins back cancelled members, asks every new one for a review — and reports what happened each month.</p>
-    </div>
-
-    <div class="mods">
-      <div class="mod reveal">
-        <div class="mod__code">Module 01</div>
-        <h3>Client dashboard</h3>
-        <p>Every lead, conversation and review in one place — see exactly what Switchboard did for your club today.</p>
-      </div>
-      <div class="mod reveal">
-        <div class="mod__code">Module 02</div>
-        <h3>Lead management</h3>
-        <p>Every enquiry becomes a tracked lead with its own timeline — from first question to signed-up member.</p>
-      </div>
-      <div class="mod reveal">
-        <div class="mod__code">Module 03</div>
-        <h3>AI receptionist</h3>
-        <p>Answers hours, pricing and membership questions on your site 24/7 — and captures the interested ones as leads.</p>
-      </div>
-      <div class="mod reveal">
-        <div class="mod__code">Module 04</div>
-        <h3>Follow-up engine</h3>
-        <p>Automatic email sequences chase every lead and win back cancelled members — no sticky notes required.</p>
-      </div>
-      <div class="mod reveal">
-        <div class="mod__code">Module 05</div>
-        <h3>Review generation</h3>
-        <p>Every new member gets the same one-tap review ask at the moment they're happiest. The stars stack up on their own.</p>
-      </div>
-      <div class="mod reveal">
-        <div class="mod__code">Module 06</div>
-        <h3>Monthly analytics</h3>
-        <p>A plain-English report each month: leads captured, members won, reviews earned, and where they came from.</p>
-      </div>
-    </div>
-
-    <p class="os__fine reveal">Email flows are live today. SMS features roll out as carrier verification clears.</p>
-
-    <div class="loop reveal">
-      <div class="loop__bar"><i class="live"></i><i></i><i></i> the growth loop <span>every piece feeds the next</span></div>
-      <div class="loop__row">
-        <div class="lstep"><div class="lstep__n">01</div><h4>More 5-star reviews</h4><p>One-tap review asks after every sign-up.</p></div>
-        <div class="lstep"><div class="lstep__n">02</div><h4>Higher local ranking</h4><p>Google rewards steady reviews and fast sites.</p></div>
-        <div class="lstep"><div class="lstep__n">03</div><h4>More traffic</h4><p>More searches end on your site, not a competitor's.</p></div>
-        <div class="lstep"><div class="lstep__n">04</div><h4>More captured leads</h4><p>Every enquiry answered instantly, then followed up.</p></div>
-        <div class="lstep"><div class="lstep__n">05</div><h4>More members</h4><p>Leads become tours; win-backs bring cancelled members home.</p></div>
-        <div class="lstep"><div class="lstep__n">06</div><h4>Repeat</h4><p>Every happy member restarts the loop. It compounds.</p></div>
-      </div>
-    </div>
-
-    <div class="os__cta reveal">
-      <a href="/contact" class="btn btn--primary">Request a demo
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-      </a>
-      <a href="/websites" class="btn btn--ghost">See pricing</a>
-      <p>Included in every plan · first 30 days free · cancel anytime in the first 30 days, no charge</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== PROCESS ===================== -->
-<section class="section" id="process">
-  <div class="wrap">
-    <div class="shead reveal">
-      <span class="eyebrow">How it works</span>
-      <h2 class="head">From first call to live site<br />in about two weeks.</h2>
-    </div>
-    <div class="steps">
-      <div class="step reveal">
-        <div class="step__line"></div>
-        <div class="step__node">01</div>
-        <h3>Discovery</h3>
-        <p>A quick call to learn your club, your members, and exactly what the site needs to do — tours, day passes, class bookings, court time.</p>
-      </div>
-      <div class="step reveal">
-        <div class="step__line"></div>
-        <div class="step__node">02</div>
-        <h3>Design &amp; build</h3>
-        <p>We build it custom — no templates — and send you a live preview to react to before anything ships.</p>
-      </div>
-      <div class="step reveal">
-        <div class="step__line"></div>
-        <div class="step__node">03</div>
-        <h3>Launch</h3>
-        <p>We connect your domain, test everything, and go live — your first month is on us.</p>
-      </div>
-      <div class="step reveal">
-        <div class="step__line"></div>
-        <div class="step__node">04</div>
-        <h3>Support</h3>
-        <p>Priority support and unlimited minor tweaks, all included in the $349/mo plan. Cancel anytime in the first 30 days and pay nothing.</p>
+      <div class="reveal">
+        <h3>Switchboard OS</h3>
+        <p>Along with the chat and lead follow-up shown above, Switchboard asks each new member for a Google review and emails people who cancel to invite them back.</p>
+        <p>You get a report each month with your website visitors, leads and new members.</p>
+        <a href="/ai-automation">See what's in Switchboard OS</a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ===================== FAQ ===================== -->
-<section class="section section--mist" id="faq">
+<section class="section" id="faq">
   <div class="wrap">
     <div class="shead shead--center reveal">
-      <span class="eyebrow">Questions</span>
-      <h2 class="head">Straight answers.</h2>
+      <h2 class="head">Common questions</h2>
     </div>
 
     <div class="faq reveal">
       <details>
         <summary>What does it cost?<span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="faq__a">$0 up front and your first 30 days are free. We take a card at setup, but nothing is charged during those 30 days — cancel any time in that window and you're never billed. After day 30 it's $349/mo, billed automatically: your custom website, hosting, full access to Switchboard OS, priority support and unlimited minor tweaks. Full breakdown on the <a href="/websites">pricing page</a>.</div>
+        <div class="faq__a">Nothing up front, and the first 30 days are free. We take a card at setup. If you cancel within 30 days you're never charged. After that it's $349 a month, billed automatically. See the <a href="/websites">pricing page</a> for everything that covers.</div>
       </details>
       <details>
         <summary>How long does it take?<span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="faq__a">About two weeks from first call to live site. You see a live preview before anything ships, and we handle the domain, testing and launch.</div>
+        <div class="faq__a">About two weeks. We start with a 15-minute call, then build the site and send you a preview. Once you're happy with it, we connect your domain and put it live.</div>
       </details>
       <details>
         <summary>What happens after launch?<span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="faq__a">We keep it handled. Hosting, priority support and unlimited minor tweaks — hours, prices, photos, schedules, copy — are all part of the plan. Bigger additions like new pages or features we scope with you first.</div>
-      </details>
-      <details>
-        <summary>What exactly is Switchboard OS?<span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="faq__a">A growth dashboard built for membership &amp; booking clubs. It answers website visitors 24/7 with an AI receptionist, tracks every lead, runs automatic email follow-ups and win-backs, asks every new member for a review, and sends you a monthly report. It's live now — <a href="/contact">request a demo</a> and we'll show it running on a club like yours.</div>
-      </details>
-      <details>
-        <summary>Is Switchboard OS extra?<span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="faq__a">No. Full access to Switchboard OS — lead capture, follow-ups, reviews and reports — is included in the $349/mo plan, alongside your website.</div>
+        <div class="faq__a">We host the site and make small changes to hours, prices, photos, schedules and wording whenever you ask. If you want something bigger, like a new section or feature, we'll agree on the scope first.</div>
       </details>
       <details>
         <summary>Does Switchboard OS send text messages?<span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="faq__a">Email flows — follow-ups, win-backs and review asks — are live today. SMS features roll out as carrier verification clears.</div>
+        <div class="faq__a">Right now it runs on email. Texting depends on carrier approval, and we'll add it as that comes through.</div>
       </details>
     </div>
   </div>
@@ -979,9 +735,8 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 <section class="section section--dark cta" id="contact">
   <div class="wrap">
     <div class="cta__inner reveal">
-      <span class="eyebrow">Let's build</span>
-      <h2 class="head">Ready to elevate your club?</h2>
-      <p class="lede">Tell us a few details about your club and we'll be in touch within 48 hours.</p>
+      <h2 class="head">Tell us about your club</h2>
+      <p class="lede">Fill out a short form and Drew will be in touch within 48 hours to set up a 15-minute call.</p>
       <a href="/contact" class="btn btn--primary cta__btn">Get started
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
@@ -996,13 +751,13 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
     <div class="foot__top">
       <div class="foot__brand">
         <span class="brand__txt"><span>The</span><b>Switchboard</b><span>Company</span></span>
-        <p class="foot__tag">Websites and growth software for membership &amp; booking clubs.</p>
+        <p class="foot__tag">Websites and software for gyms, clubs and studios.</p>
       </div>
       <div class="foot__col">
         <h4>Explore</h4>
         <a href="/who-we-are">Who we are</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a>
         <a href="/websites">Websites &amp; pricing</a>
-        <a href="#process">Process</a>
+        <a href="/#faq">Questions</a>
         <a href="/ai-automation">Switchboard OS</a>
         <a href="/contact">Contact</a>
       </div>
@@ -1013,7 +768,7 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
     </div>
     <div class="foot__bottom">
       <span>© <span id="yr">2026</span> The Switchboard Company · Massachusetts</span>
-      <span>Custom-built. No templates.</span>
+      <span>Websites &amp; software for clubs</span>
     </div>
   </div>
 </footer>
@@ -1067,7 +822,7 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
     var ease=function(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
     var seg=function(p,a,b){return ease(clamp((p-a)/(b-a)))};
     // where each beat lives on the 0..1 scroll track
-    var BEATS=[0,.24,.5,.76];
+    var BEATS=[0,.32,.5];
     var measure=function(){
       var r=story.getBoundingClientRect(), run=r.height-stage.offsetHeight;
       target=run>0?clamp((74-r.top)/run):0;
@@ -1078,13 +833,12 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
       var st=story.style;
       st.setProperty('--p',p.toFixed(4));
       st.setProperty('--in',ease(arrive).toFixed(4));
-      st.setProperty('--q',seg(p,.2,.3).toFixed(4));
-      st.setProperty('--t',seg(p,.28,.33).toFixed(4));
-      st.setProperty('--a',seg(p,.36,.46).toFixed(4));
+      st.setProperty('--q',seg(p,.08,.18).toFixed(4));
+      st.setProperty('--t',seg(p,.18,.25).toFixed(4));
+      st.setProperty('--a',seg(p,.32,.42).toFixed(4));
       st.setProperty('--lead',seg(p,.5,.62).toFixed(4));
       st.setProperty('--r1',seg(p,.68,.74).toFixed(4));
       st.setProperty('--r2',seg(p,.76,.82).toFixed(4));
-      st.setProperty('--r3',seg(p,.84,.9).toFixed(4));
       st.setProperty('--mem',seg(p,.88,.94).toFixed(4));
       var n=0; for(var i=0;i<BEATS.length;i++){ if(p>=BEATS[i]-.02) n=i; }
       if(n!==active){
@@ -1092,7 +846,7 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
         beats.forEach(function(b,i){b.classList.toggle('is-on',i===n);b.classList.toggle('is-done',i<n)});
       }
       dots.forEach(function(d,i){
-        var end=i<3?BEATS[i+1]:1;
+        var end=i<BEATS.length-1?BEATS[i+1]:1;
         d.style.setProperty('--f',clamp((p-BEATS[i])/(end-BEATS[i])).toFixed(3));
       });
     };
