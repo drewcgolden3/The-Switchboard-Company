@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>The Switchboard Company | Websites &amp; Software for Gyms, Clubs &amp; Studios</title>
-<meta name="description" content="The Switchboard Company builds websites for gyms, sports clubs, tennis clubs and studios, with software that answers visitors and follows up with leads. $0 up front, first month free, then $349/mo." />
+<title>The Switchboard Company | Software for Gyms, Clubs &amp; Studios</title>
+<meta name="description" content="Switchboard OS answers your club's website visitors, follows up with leads and asks new members for reviews. Includes a new website for your club. $0 up front, first month free, then $349/mo." />
 <meta name="theme-color" content="#EB6D2D" />
 
 <!-- Open Graph -->
 <meta property="og:title" content="The Switchboard Company" />
-<meta property="og:description" content="Websites and lead follow-up software for gyms, clubs and studios." />
+<meta property="og:description" content="Software that helps gyms, clubs and studios sign up more members." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://switchboardcompany.com" />
 
@@ -161,7 +161,7 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 .nav__links .nav__drop a::after{display:none}
 
 /* ---------- hero (light, offer-led) ---------- */
-.hero{position:relative;padding-block:clamp(72px,11vw,150px) clamp(48px,6vw,80px);text-align:center;overflow:hidden;
+.hero{position:relative;padding-block:clamp(64px,7vw,104px) clamp(48px,6vw,80px);text-align:center;overflow:hidden;
   background:radial-gradient(70% 60% at 50% 38%,#FDEFE4 0%,rgba(251,234,222,.35) 45%,transparent 75%),var(--paper)}
 .hero .wrap{position:relative;z-index:1}
 .hero__mark{position:absolute;left:50%;top:50%;width:min(640px,88vw);transform:translate(-50%,-50%);pointer-events:none;z-index:0;opacity:.13}
@@ -174,11 +174,11 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 @media(prefers-reduced-motion:reduce){.hero__mark path{stroke-dashoffset:0}.hero__mark circle{opacity:1}}
 .hero__kicker{font-size:.98rem;color:var(--muted);font-weight:500}
 .hero h1{
-  font-size:clamp(2.9rem,7.6vw,6.6rem);font-weight:600;letter-spacing:-.045em;line-height:.98;
-  max-width:12.5ch;margin:1.1rem auto 0;text-wrap:balance;
+  font-size:clamp(2.6rem,6vw,5.2rem);font-weight:600;letter-spacing:-.045em;line-height:1;
+  max-width:24ch;margin:1.1rem auto 0;text-wrap:balance;
 }
 .hero h1 .accent{display:block;color:var(--orange);margin-top:.08em}
-.hero .lede{margin:1.7rem auto 0;max-width:44ch;text-wrap:pretty}
+.hero .lede{margin:1.5rem auto 0;max-width:54ch;text-wrap:pretty}
 .hero__cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1rem 1.8rem;margin-top:2.4rem}
 .hero__link{font-family:var(--display);font-weight:500;color:var(--ink);display:inline-flex;align-items:center;gap:.45em;padding:.6em .2em;border-bottom:1.5px solid var(--line);transition:border-color var(--t-fast)}
 .hero__link:hover{border-color:var(--ink)}
@@ -482,15 +482,15 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
       </a>
       <div class="nav__links">
         <a href="/who-we-are">Who we are</a>
-        <a href="/websites">Websites</a>
         <div class="nav__item">
           <a href="/ai-automation">Switchboard&nbsp;OS</a>
           <div class="nav__drop"><a href="/contact">Request a demo</a></div>
         </div>
+        <a href="/websites">Pricing</a>
         <a href="/contact">Contact</a>
       </div>
       <div class="nav__cta">
-        <a href="/contact" class="btn btn--primary">Start a project</a>
+        <a href="/contact" class="btn btn--primary">Request a demo</a>
         <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span></button>
       </div>
     </nav>
@@ -509,9 +509,9 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
     <circle class="d4" cx="65" cy="293" r="20"/><circle class="hole d4" cx="65" cy="293" r="8"/>
   </svg>
   <div class="wrap">
-    <p class="hero__kicker reveal">Websites + Switchboard OS for gyms, clubs &amp; studios</p>
-    <h1 class="reveal">A new website for your club, <span class="accent">$0 up front</span></h1>
-    <p class="lede reveal">It comes with Switchboard OS, our software for answering visitors and following up with leads. The first 30 days are free, then it's $349 a month.</p>
+    <p class="hero__kicker reveal">Switchboard OS for gyms, clubs &amp; studios</p>
+    <h1 class="reveal">Software that helps clubs <span class="accent">sign up more members</span></h1>
+    <p class="lede reveal">Switchboard OS answers people's questions, follows up with leads and asks new members for reviews. As part of the work, we rebuild your club's website. $0 up front, and the first 30 days are free.</p>
     <div class="hero__cta reveal">
       <a href="/contact?plan=switchboard" class="btn btn--primary">Start your free month
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -524,16 +524,104 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
   </div>
 </section>
 
+<!-- ===================== SCROLL STORY ===================== -->
+<section class="story" id="story" aria-label="How the chat and lead follow-up work">
+  <div class="story__stage">
+    <div class="story__copy">
+      <ol class="story__list">
+        <li class="sbeat is-on">
+          <h2>A visitor asks about a family membership</h2>
+          <p>There's a chat box on every page of your site.</p>
+        </li>
+        <li class="sbeat">
+          <h2>Switchboard OS answers the question</h2>
+          <p>It uses the prices, hours and policies you give it, so people get a reply when nobody is at the desk.</p>
+        </li>
+        <li class="sbeat">
+          <h2>Your staff gets the lead</h2>
+          <p>You're emailed the visitor's contact details and the conversation. Switchboard emails the visitor right away, then again after two days and after a week.</p>
+        </li>
+      </ol>
+      <div class="story__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="story__visual" aria-hidden="true">
+      <div class="browser">
+        <div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">yourclub.com</span><span class="browser__tag">Example</span></div>
+        <div class="site">
+          <div class="site__nav"><span class="site__logo">YOUR CLUB</span><span>Memberships</span><span>Courts</span><span>Classes</span><span class="site__btn">Book a tour</span></div>
+          <div class="site__court"></div>
+          <div class="site__hero">
+            <div class="site__eyebrow">Example club website</div>
+            <div class="site__h">Courts, pool and classes</div>
+            <div class="site__p">Open every day for members and their families.</div>
+            <div class="site__ctas"><span>Book a free tour</span><span>Memberships</span></div>
+          </div>
+          <div class="site__cards">
+            <div class="site__card"><b>Courts</b><span>Book online, 6am–10pm</span></div>
+            <div class="site__card"><b>Pool</b><span>Lap swim &amp; lessons</span></div>
+            <div class="site__card"><b>Classes</b><span>40+ a week</span></div>
+          </div>
+          <div class="site__dim"></div>
+          <div class="chat">
+            <div class="chat__msg chat__msg--them">Do you have a family membership?</div>
+            <div class="chat__reply">
+              <div class="chat__typing"><i></i><i></i><i></i></div>
+              <div class="chat__msg chat__msg--us">Yes. It covers two adults and any kids under 18, including courts and the pool. Would you like the price list?</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lead">
+        <div class="lead__top">
+          <span class="lead__av">EX</span>
+          <div><div class="lead__name">Example lead</div><div class="lead__sub">Family membership</div></div>
+          <span class="lead__pill"><span class="is-lead">New lead</span><span class="is-member">Contacted</span></span>
+        </div>
+        <ul class="lead__rows">
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Asked about family plans<small>Day 0</small></li>
+          <li class="r1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Emailed to your staff<small>Day 0</small></li>
+          <li class="r2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Follow-up email sent<small>Day 2</small></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHAT'S INCLUDED ===================== -->
+<section class="section section--mist" id="included">
+  <div class="wrap">
+    <div class="shead reveal">
+      <h2 class="head">What's included for $349 a month</h2>
+    </div>
+    <div class="incl">
+      <div class="reveal">
+        <h3>Switchboard OS</h3>
+        <p>Along with the chat and lead follow-up shown above, Switchboard asks each new member for a Google review and emails people who cancel to invite them back.</p>
+        <p>You get a report each month with your website visitors, leads and new members.</p>
+        <a href="/ai-automation">See what's in Switchboard OS</a>
+      </div>
+      <div class="reveal">
+        <h3>A new website</h3>
+        <p>We design and build a new one around your programs, photos and prices, with Switchboard OS connected. It works with the booking system you already use, such as CourtReserve or Mindbody, and the pages are set up to show up in local Google searches.</p>
+        <p>Hosting and small changes are covered. When your hours or rates change, send us a note and we'll update the site.</p>
+        <a href="/websites">Plan and pricing details</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===================== WORK ===================== -->
 <section class="section" id="work">
   <div class="wrap">
     <div class="shead shead--split reveal">
       <div>
-        <span class="eyebrow">Our work</span>
-        <h2 class="head">Clubs we've built for</h2>
-        <p class="lede">All three sites are live, so you can click through and try them.</p>
+        <span class="eyebrow">Our clients</span>
+        <h2 class="head">Clubs we work with</h2>
+        <p class="lede">We rebuilt each club's website and connected it to Switchboard OS. All three are live, so you can click through and try them.</p>
       </div>
-      <a href="/websites" class="btn btn--ghost">See plans &amp; pricing</a>
+      <a href="/websites" class="btn btn--ghost">See pricing</a>
     </div>
 
     <div class="works">
@@ -615,94 +703,6 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
   </div>
 </section>
 
-<!-- ===================== SCROLL STORY ===================== -->
-<section class="story" id="story" aria-label="How the chat and lead follow-up work">
-  <div class="story__stage">
-    <div class="story__copy">
-      <ol class="story__list">
-        <li class="sbeat is-on">
-          <h2>A visitor asks about a family membership</h2>
-          <p>There's a chat box on every page of your site.</p>
-        </li>
-        <li class="sbeat">
-          <h2>Switchboard answers the question</h2>
-          <p>It uses the prices, hours and policies you give it, so people get a reply when nobody is at the desk.</p>
-        </li>
-        <li class="sbeat">
-          <h2>Your staff gets the lead</h2>
-          <p>You're emailed the visitor's contact details and the conversation. Switchboard emails the visitor right away, then again after two days and after a week.</p>
-        </li>
-      </ol>
-      <div class="story__dots" aria-hidden="true"><i></i><i></i><i></i></div>
-    </div>
-
-    <div class="story__visual" aria-hidden="true">
-      <div class="browser">
-        <div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">yourclub.com</span><span class="browser__tag">Example</span></div>
-        <div class="site">
-          <div class="site__nav"><span class="site__logo">YOUR CLUB</span><span>Memberships</span><span>Courts</span><span>Classes</span><span class="site__btn">Book a tour</span></div>
-          <div class="site__court"></div>
-          <div class="site__hero">
-            <div class="site__eyebrow">Example club website</div>
-            <div class="site__h">Courts, pool and classes</div>
-            <div class="site__p">Open every day for members and their families.</div>
-            <div class="site__ctas"><span>Book a free tour</span><span>Memberships</span></div>
-          </div>
-          <div class="site__cards">
-            <div class="site__card"><b>Courts</b><span>Book online, 6am–10pm</span></div>
-            <div class="site__card"><b>Pool</b><span>Lap swim &amp; lessons</span></div>
-            <div class="site__card"><b>Classes</b><span>40+ a week</span></div>
-          </div>
-          <div class="site__dim"></div>
-          <div class="chat">
-            <div class="chat__msg chat__msg--them">Do you have a family membership?</div>
-            <div class="chat__reply">
-              <div class="chat__typing"><i></i><i></i><i></i></div>
-              <div class="chat__msg chat__msg--us">Yes. It covers two adults and any kids under 18, including courts and the pool. Would you like the price list?</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="lead">
-        <div class="lead__top">
-          <span class="lead__av">EX</span>
-          <div><div class="lead__name">Example lead</div><div class="lead__sub">Family membership</div></div>
-          <span class="lead__pill"><span class="is-lead">New lead</span><span class="is-member">Contacted</span></span>
-        </div>
-        <ul class="lead__rows">
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Asked about family plans<small>Day 0</small></li>
-          <li class="r1"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Emailed to your staff<small>Day 0</small></li>
-          <li class="r2"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="M20 6 9 17l-5-5"/></svg></i>Follow-up email sent<small>Day 2</small></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== WHAT'S INCLUDED ===================== -->
-<section class="section section--mist" id="included">
-  <div class="wrap">
-    <div class="shead reveal">
-      <h2 class="head">What's included for $349 a month</h2>
-    </div>
-    <div class="incl">
-      <div class="reveal">
-        <h3>The website</h3>
-        <p>Drew designs and builds it around your programs, photos and prices. It works with the booking system you already use, such as CourtReserve or Mindbody, and the pages are set up to show up in local Google searches.</p>
-        <p>Hosting and small changes are covered. When your hours or rates change, send us a note and we'll update the site.</p>
-        <a href="/websites">Plan and pricing details</a>
-      </div>
-      <div class="reveal">
-        <h3>Switchboard OS</h3>
-        <p>Along with the chat and lead follow-up shown above, Switchboard asks each new member for a Google review and emails people who cancel to invite them back.</p>
-        <p>You get a report each month with your website visitors, leads and new members.</p>
-        <a href="/ai-automation">See what's in Switchboard OS</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ===================== FAQ ===================== -->
 <section class="section" id="faq">
   <div class="wrap">
@@ -717,7 +717,7 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
       </details>
       <details>
         <summary>How long does it take?<span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-        <div class="faq__a">About two weeks. We start with a 15-minute call, then build the site and send you a preview. Once you're happy with it, we connect your domain and put it live.</div>
+        <div class="faq__a">About two weeks. We start with a 15-minute call, then set up Switchboard OS and build your new site. Once you're happy with the preview, we put it live.</div>
       </details>
       <details>
         <summary>What happens after launch?<span class="faq__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></summary>
@@ -751,24 +751,24 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
     <div class="foot__top">
       <div class="foot__brand">
         <span class="brand__txt"><span>The</span><b>Switchboard</b><span>Company</span></span>
-        <p class="foot__tag">Websites and software for gyms, clubs and studios.</p>
+        <p class="foot__tag">Software for gyms, clubs and studios.</p>
       </div>
       <div class="foot__col">
         <h4>Explore</h4>
         <a href="/who-we-are">Who we are</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a>
-        <a href="/websites">Websites &amp; pricing</a>
+        <a href="/websites">Pricing</a>
         <a href="/#faq">Questions</a>
         <a href="/ai-automation">Switchboard OS</a>
         <a href="/contact">Contact</a>
       </div>
       <div class="foot__col">
         <h4>Get in touch</h4>
-        <a href="/contact">Start a project</a>
+        <a href="/contact">Request a demo</a>
       </div>
     </div>
     <div class="foot__bottom">
       <span>© <span id="yr">2026</span> The Switchboard Company · Massachusetts</span>
-      <span>Websites &amp; software for clubs</span>
+      <span>Software for clubs</span>
     </div>
   </div>
 </footer>
