@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Anchor Athletics and Strength · Switchboard demo</title>
+<meta name="description" content="A live demo of Anchor Athletics and Strength with Switchboard running: instant answers, automatic follow-up, and every lead in one place.">
+<meta property="og:title" content="Anchor Athletics and Strength, with Switchboard running">
+<meta property="og:description" content="Ask the chat a question or plan a visit, then see what happens behind the scenes.">
+<meta property="og:image" content="https://switchboardcompany.com/demo/anchor-athletics-strength/img/hero.jpg">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../assets/demo.css">
+<style>
+/* light, bright treatment: photo on the right, copy on a light wash */
+.hero{color:var(--ink)}
+.hero::after{background:linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.9) 38%,rgba(255,255,255,.35) 68%,rgba(255,255,255,0) 100%)}
+.hero .eyebrow{color:var(--accent);opacity:1}
+.hero p{color:var(--ink-2)}
+.hero .btn--ghost{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.hero .btn--ghost:hover{box-shadow:inset 0 0 0 1.5px var(--accent);color:var(--accent)}
+.hero__meta{color:var(--ink-2)}
+@media (max-width:760px){.hero::after{background:linear-gradient(180deg,rgba(255,255,255,.1) 0%,rgba(255,255,255,.96) 62%)}.hero .wrap{padding-top:230px}}
+.offer{background:var(--accent)}
+.offer .offer__sub{color:rgba(255,255,255,.9)}
+.offer .btn{background:#fff;color:var(--accent)}
+.bk{background:#fff;border-bottom:1px solid var(--line)}
+.bk .wrap{padding-block:34px 40px}
+.bk h2{font:800 clamp(22px,3vw,30px)/1.15 var(--heading);margin:0 0 6px}
+.bk>.wrap>p{margin:0 0 22px;color:var(--ink-2)}
+.bk__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.bk__btn{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border-radius:14px;background:var(--accent);color:#fff;text-decoration:none;box-shadow:0 6px 18px rgba(31,95,191,.22);transition:transform .15s,box-shadow .15s}
+.bk__btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,95,191,.3)}
+.bk__btn b{font:800 18px/1.2 var(--heading)}
+.bk__btn span{font-size:14px;opacity:.92}
+.bk__btn--alt{background:#fff;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.bk__btn--alt:hover{background:#eef4fd}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="club.js"></script>
+<script src="../assets/demo.js"></script>
+<script>
+(function(){
+  var items=[
+   ["Book a 15-minute tour","Tour the gym and talk through your goals","https://anchornh.com/contact-1",0],
+   ["Join now","Become a member","https://anchornh.com/contact-1",0],
+   ["Free first workout","Try Anchor before you commit","#book",1],
+   ["Day pass: $10","Drop in for the day","#book",1],
+   ["Train with a coach","Personal training with Anthony, Val, Corey or Noah","https://anchornh.com/trainers",1],
+   ["Athlete Program","Ages 12 and up","https://anchornh.com/athletics",1],
+   ["Massage and bodywork","Book with Valerie on MassageBook","https://www.massagebook.com/therapists/anchor-massage-and-bodywork?src=external",1],
+   ["Gift cards","Give the gift of strength","https://anchornh.com/",1]
+  ];
+  var h=document.querySelector(".hero"); if(!h) return;
+  var s=document.createElement("section"); s.className="bk"; s.id="options";
+  s.innerHTML='<div class="wrap"><h2>Ways to get started</h2><p>Pick one and you are in. Every option below is something Anchor already offers.</p><div class="bk__grid">'+
+   items.map(function(i){var ext=i[2].charAt(0)!=="#";return '<a class="bk__btn'+(i[3]?' bk__btn--alt':'')+'" href="'+i[2]+'"'+(ext?' target="_blank" rel="noopener"':'')+'><b>'+i[0]+'</b><span>'+i[1]+'</span></a>';}).join("")+'</div></div>';
+  var after=h.nextElementSibling&&h.nextElementSibling.classList.contains("offer")?h.nextElementSibling:h;
+  after.parentNode.insertBefore(s,after.nextSibling);
+})();
+</script>
+</body>
+</html>
