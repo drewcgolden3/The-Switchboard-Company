@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Riverside Health & Fitness Center · Switchboard demo</title>
+<meta name="description" content="A live demo of Riverside Health & Fitness Center with Switchboard running: instant answers, automatic follow-up, and every lead in one place.">
+<meta property="og:title" content="Riverside Health & Fitness Center, with Switchboard running">
+<meta property="og:description" content="Ask the chat a question or plan a visit, then see what happens behind the scenes.">
+<meta property="og:image" content="https://switchboardcompany.com/demo/riverside-hfc-nj/img/hero.jpg">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../assets/demo.css">
+<style>
+.hero__img { overflow: hidden; }
+.rv-bg { position: absolute; inset: 0; pointer-events: none; }
+.rv-bg iframe { position: absolute; top: 50%; left: 50%; width: max(100%, 177.78vh); height: max(100%, 56.25vw); transform: translate(-50%, -50%) scale(1.15); border: 0; }
+.hero::after { background: linear-gradient(90deg, rgba(10,18,34,.82) 0%, rgba(10,18,34,.5) 55%, rgba(10,18,34,.25) 100%); }
+.rv-watch { cursor: pointer; font: inherit; }
+.price-group { display: flex; flex-direction: column; }
+.price-group .rv-join { margin-top: auto; align-self: flex-start; margin-bottom: 8px; }
+.price-group .price-rows { margin-bottom: 18px; }
+.rv-tour { margin: 16px 0 0; color: var(--ink-2); }
+.rv-tour a { color: var(--accent); font-weight: 600; }
+.rv-modal { position: fixed; inset: 0; z-index: 9999; background: rgba(8,12,22,.86); display: grid; place-items: center; padding: 20px; }
+.rv-modal[hidden] { display: none; }
+.rv-modal__box { position: relative; width: min(960px, 100%); background: #0b1220; border-radius: 14px; overflow: hidden; }
+.rv-modal__frame { aspect-ratio: 16/9; background: #000; }
+.rv-modal__frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+.rv-modal__bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; color: #fff; }
+.rv-modal__x { position: absolute; top: 6px; right: 10px; z-index: 2; background: rgba(0,0,0,.55); color: #fff; border: 0; font-size: 28px; line-height: 1; width: 38px; height: 38px; border-radius: 50%; cursor: pointer; }
+@media (max-width: 720px) { .hero::after { background: linear-gradient(180deg, rgba(10,18,34,.4) 0%, rgba(10,18,34,.85) 70%); } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script src="club.js"></script>
+<script src="../assets/demo.js"></script>
+<script src="hero-video.js"></script>
+</body>
+</html>

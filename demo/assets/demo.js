@@ -113,7 +113,7 @@
   parts.push(
     '<header class="nav" id="top"><div class="wrap">' + logo +
       '<nav class="nav__links" aria-label="Main">' + navLinks +
-      '<a class="btn" href="#book">' + esc(C.hero.cta) + '</a></nav>' +
+      '<a class="btn" href="' + esc(C.hero.ctaUrl || "#book") + '"' + (C.hero.ctaUrl ? ' target="_blank" rel="noopener"' : '') + '>' + esc(C.hero.cta) + '</a></nav>' +
     '</div></header>'
   );
 
@@ -124,7 +124,7 @@
         '<div class="eyebrow">' + esc(H.eyebrow) + '</div>' +
         '<h1>' + esc(H.title) + '</h1>' +
         '<p>' + esc(H.sub) + '</p>' +
-        '<div class="hero__actions"><a class="btn" href="#book">' + esc(H.cta) + ' ' + ARROW + '</a>' +
+        '<div class="hero__actions"><a class="btn" href="' + esc(H.ctaUrl || "#book") + '"' + (H.ctaUrl ? ' target="_blank" rel="noopener"' : '') + '>' + esc(H.cta) + ' ' + ARROW + '</a>' +
           (H.secondary ? '<a class="btn btn--ghost" href="' + esc(H.secondary[1]) + '">' + esc(H.secondary[0]) + '</a>' : '') +
         '</div>' +
         (H.meta ? '<div class="hero__meta">' + esc(H.meta) + '</div>' : '') +
@@ -137,7 +137,7 @@
         '<div class="offer__label">' + esc(C.offer.label) + '</div>' +
         '<div class="offer__title">' + esc(C.offer.title) + '</div>' +
         '<div class="offer__sub">' + esc(C.offer.sub) + '</div>' +
-      '</div><a class="btn" href="#book">' + esc(C.offer.cta || H.cta) + '</a></div></div>'
+      '</div><a class="btn" href="' + esc(C.offer.url || "#book") + '">' + esc(C.offer.cta || H.cta) + '</a></div></div>'
     );
   }
 

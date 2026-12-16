@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FFC Fitness & Pickleball Club · Switchboard demo</title>
+<meta name="description" content="A live demo of FFC Fitness & Pickleball Club with Switchboard running: instant answers, automatic follow-up, and every lead in one place.">
+<meta property="og:title" content="FFC Fitness & Pickleball Club, with Switchboard running">
+<meta property="og:description" content="Ask the chat a question or plan a visit, then see what happens behind the scenes.">
+<meta property="og:image" content="https://switchboardcompany.com/demo/fountain-fitness-ramsey/img/hero.jpg">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../assets/demo.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="club.js"></script>
+<script src="../assets/demo.js"></script>
+<script>
+(function(){
+  var targets=["#schedule","#pricing","#about","#pricing","#pricing","#pricing"];
+  var cards=document.querySelectorAll("#services .service");
+  cards.forEach(function(c,i){
+    c.style.cursor="pointer";
+    c.addEventListener("click",function(){
+      var t=document.querySelector(targets[i]);
+      if(i===1||i===3||i===4||i===5){
+        var names=["","Personal training","","Swim lessons","Summer day camp 2027","Birthday parties"];
+        var gs=document.querySelectorAll("#pricing .price-group h3");
+        for(var k=0;k<gs.length;k++){ if(gs[k].textContent===names[i]){ t=gs[k].parentNode; } }
+      }
+      if(t) t.scrollIntoView({behavior:"smooth",block:"start"});
+    });
+  });
+})();
+</script>
+</body>
+</html>
