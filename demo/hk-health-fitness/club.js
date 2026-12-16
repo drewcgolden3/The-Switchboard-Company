@@ -180,9 +180,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at HK?",
       text: "Right now, the membership page says “Contact us for non-contract monthly rate, family rates, and spouse discounts.” and the classes page shows “Currently unavailable.” above a Book Now button for Step and Tone. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

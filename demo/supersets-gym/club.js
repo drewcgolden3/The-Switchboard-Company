@@ -192,9 +192,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Supersets?",
       text: "Right now, the Plans & Pricing page on supersetsgyms.info says “No plans available” and Book Online says “Nothing to book right now”, so someone ready to join at 11pm can only leave a number and wait for a call. Switchboard answers every question in seconds, day or night, books the free tour, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access.html",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

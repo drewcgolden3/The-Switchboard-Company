@@ -195,9 +195,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Revolution?",
       text: "Right now, the contact page lists “Weekdays | 5:00am–8pm” while the home page says “Weekdays | 5am-10pm”, so a prospect can't tell when you're open. Switchboard answers every question in seconds, day or night, from one set of facts, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

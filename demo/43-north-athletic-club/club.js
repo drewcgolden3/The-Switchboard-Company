@@ -158,9 +158,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at 43° North?",
       text: "Switchboard works with the site you have, or comes with a new one like this. Every enquiry answered in seconds, followed up and tracked, without adding work for your team.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

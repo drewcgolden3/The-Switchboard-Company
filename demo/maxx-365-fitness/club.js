@@ -185,9 +185,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Maxx365?",
       text: "Right now, the contact page on a computer asks people to email “info @ maxxfitness.com”, which is a different company's domain (a fitness equipment dealer), and on a phone it says to fill out “the form below”, but there's no form. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

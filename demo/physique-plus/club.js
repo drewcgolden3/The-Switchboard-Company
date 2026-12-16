@@ -157,9 +157,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Physique Plus?",
       text: "Right now, the home page says “Contact us and have your shake or smoothie ready when you arrive”, and the contact page lists a phone number and an email but no form. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

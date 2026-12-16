@@ -211,9 +211,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Fitness500?",
       text: "Right now your contact page still asks people about “visiting with us this summer” and warns that you're getting a high volume of inquiries, and the personal training page tells new clients a trainer will be in touch “within a week.” Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access.html",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

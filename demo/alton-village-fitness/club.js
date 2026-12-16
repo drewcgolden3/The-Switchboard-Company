@@ -156,9 +156,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Alton Village?",
       text: "Right now the Membership page says “Leave a voicemail and we’ll return your call to schedule a time,” and there is no form or booking on any page, so anyone who wants to join has to call or email. Switchboard answers every question in seconds, even at 2am, and captures the tour request so the team can reach out.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

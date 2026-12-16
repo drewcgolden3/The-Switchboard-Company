@@ -192,9 +192,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Fitness Xpress?",
       text: "Your home page lists “Unlimited Classes: Cycle, Les Mills, Zumba, Bootcamp” on the Family plan, but there's no class schedule anywhere on the site. And members can get in 24/7, while the front desk is staffed until 8pm on weekdays and noon on Sundays, so late-night questions wait. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

@@ -197,9 +197,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Durham Fitness?",
       text: "Right now your home page lists Saturday staff hours as 8:30am–Noon, while the Hours & Directions page says 8:30am–10:00am. And the services list on your home page still reads “Personal Training – Expand – Bring in trainers from outside”, which looks like a note that was meant to be edited. Switchboard gives every visitor one clear answer in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

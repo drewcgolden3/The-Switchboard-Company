@@ -174,9 +174,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Capital City?",
       text: "Switchboard answers every question about memberships, day passes and training in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

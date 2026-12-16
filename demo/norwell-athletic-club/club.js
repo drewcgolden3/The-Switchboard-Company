@@ -189,9 +189,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at NAC?",
       text: "Your trial form promises a reply within 24 hours. Switchboard replies in seconds, follows up automatically, and puts every enquiry in one place, without adding work for the front desk.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

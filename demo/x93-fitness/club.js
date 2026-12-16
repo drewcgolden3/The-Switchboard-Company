@@ -185,9 +185,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at X93?",
       text: "Right now, the “Purchase” buttons on Rates & Packages have an empty link (href=\"\"), and the Square booking page at x93fitness.square.site isn't linked anywhere on x93fitness.com. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they book.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

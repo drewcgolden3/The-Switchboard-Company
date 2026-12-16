@@ -184,9 +184,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Real Steel?",
       text: "Right now the home page lists “11am – 5pm Mon-Fri” under Hours, while the same page says “Open 24/7”, so a late-night visitor has to guess. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

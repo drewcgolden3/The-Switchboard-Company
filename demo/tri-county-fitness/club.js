@@ -183,9 +183,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Tri-County Fitness?",
       text: "Right now the training page's “Click Here for Pricing & Personal Training” button opens a contact sign-up form with no prices, and the register page tells new sign-ups to expect a confirmation email “within 1 to 3 days”. Switchboard answers every question in seconds, day or night, books the tour, follows up automatically, and sends Jeff every lead.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

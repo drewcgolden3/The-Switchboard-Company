@@ -194,9 +194,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Beach Club?",
       text: "Your membership page has a Reviews section that still says “Reviews coming soon!”, even though you have 4.8 stars from 47 reviews on Google, and the map on your contact page shows “Oops! Something went wrong.” instead of directions. Switchboard answers every visitor in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

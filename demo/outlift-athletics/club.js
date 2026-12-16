@@ -174,9 +174,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Outlift?",
       text: "Right now, the top post on your home page reads “LAST CHANCE FOR NEW YEARS PROMO”, and tours need “You MUST schedule tours ahead of time by texting 631 678 3352”, so tour requests wait for a text reply. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

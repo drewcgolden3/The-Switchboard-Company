@@ -4,12 +4,12 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Pricing | The Switchboard Company</title>
-<meta name="description" content="Switchboard OS and a new website for your club. $0 up front, first month free, then $349/mo with support included." />
+<meta name="description" content="Switchboard OS and a new website for your club. $349/mo. The $1,499 setup fee is waived with a 12-month plan." />
 <meta name="theme-color" content="#EB6D2D" />
 
 <!-- Open Graph -->
 <meta property="og:title" content="Pricing | The Switchboard Company" />
-<meta property="og:description" content="$0 up front, first month free, then $349/mo for Switchboard OS, a new website and support." />
+<meta property="og:description" content="$349/mo. The $1,499 setup fee is waived with a 12-month plan." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://switchboardcompany.com/websites" />
 
@@ -220,7 +220,6 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
 .plan__after{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-dark);margin-top:.6rem}
 .plan__timeline{list-style:none;margin-top:2rem;padding-top:1.6rem;border-top:1px solid var(--line-dark);display:flex;flex-direction:column;gap:1.15rem;position:relative}
 .plan__timeline li{display:flex;gap:.9rem;align-items:flex-start;position:relative}
-.plan__timeline li:not(:last-child)::after{content:"";position:absolute;left:5px;top:16px;bottom:-1.15rem;width:1px;background:rgba(255,255,255,.16)}
 .plan__dot{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--orange);flex:none;margin-top:.4em;background:var(--ink);position:relative;z-index:1}
 .plan__dot--on{background:var(--orange)}
 .plan__timeline b{font-family:var(--display);font-weight:600;color:#fff}
@@ -473,22 +472,21 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
     <div class="shead shead--center reveal">
       <span class="eyebrow">Pricing</span>
       <h2 class="head">One plan at $349 a month</h2>
-      <p class="lede">You get Switchboard OS and a new website for your club. We set up both and keep them running, and you pay nothing for the first 30 days.</p>
+      <p class="lede">You get Switchboard OS and a new website for your club. We set up both and keep them running.</p>
     </div>
 
     <div class="plan reveal">
       <div class="plan__price">
         <span class="tier__code">THE SWITCHBOARD PLAN</span>
         <div class="plan__amount"><span class="plan__cur">$</span>349<span class="plan__per">/mo</span></div>
-        <p class="plan__after">after your first 30 days</p>
+        <p class="plan__after">starting when your site goes live</p>
 
-        <ol class="plan__timeline" aria-label="How billing works">
-          <li><span class="plan__dot"></span><div><b>$0</b> up front<small>We take a card at setup and don't charge it yet</small></div></li>
-          <li><span class="plan__dot"></span><div><b>30 days</b> free<small>Cancel in this window and you're never charged</small></div></li>
-          <li><span class="plan__dot plan__dot--on"></span><div><b>$349</b> per month<small>Billed automatically after day 30 unless you cancel</small></div></li>
-        </ol>
+        <ul class="plan__timeline" aria-label="Plan options">
+          <li><span class="plan__dot plan__dot--on"></span><div><b>12-month plan</b><small>No setup fee. We waive the $1,499. After the year it goes month to month.</small></div></li>
+          <li><span class="plan__dot"></span><div><b>Month to month</b><small>$1,499 setup fee, due when you sign up. Cancel whenever you like.</small></div></li>
+        </ul>
 
-        <a href="/contact?plan=switchboard" class="btn btn--primary plan__btn">Start your free month
+        <a href="/contact?plan=switchboard" class="btn btn--primary plan__btn">Get started
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
         <p class="plan__fine">We start with a 15-minute call.</p>
@@ -524,6 +522,7 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
       </div>
     </div>
 
+    <p class="plan__note reveal">If the 12-month plan isn't working for you, you can leave in the first 30 days after launch. We take the site down, the setup fee stays waived and your $349 payments stop. If you leave after that but before the year is up, the $1,499 setup fee is due.</p>
     <p class="plan__note reveal">New pages, new features and custom booking systems are priced separately, and we'll agree on the cost before starting.</p>
   </div>
 </section>
@@ -684,6 +683,6 @@ h2.head{font-size:clamp(2.1rem,4.8vw,3.4rem);margin-top:.55rem;letter-spacing:-.
   }
 })();
 </script>
-<script src="assets/chat.js?v=3" defer></script>
+<script src="assets/chat.js?v=4" defer></script>
 </body>
 </html>

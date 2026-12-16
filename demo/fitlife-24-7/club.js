@@ -210,9 +210,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at FitLife?",
       text: "Right now your staffed hours are published three ways: the site footer says Mon–Fri 9am–8pm, the contact page says assistance is available Mon–Fri 9am–7pm, and the trial pass details say 8–11am and 2–7pm. New members and guests can only come in during staffed hours, so that one answer matters. Switchboard gives every visitor one consistent answer in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

@@ -179,9 +179,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Anchor?",
       text: "Right now, the massage page still reads “Buy and save - all services and gift cards 25% off now until 11/30!”, and the FAQ says “Please reach us at  if you cannot find an answer to your question.” with the contact blank. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

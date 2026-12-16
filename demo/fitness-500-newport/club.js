@@ -208,9 +208,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Fitness500 Newport?",
       text: "Right now your personal training page tells new clients that “a trainer will be in contact with you within a week,” and the Yoga / GroupX page in your main menu says yoga “has been cancelled indefinitely.” Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access.html",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

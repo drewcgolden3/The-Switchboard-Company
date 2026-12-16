@@ -187,9 +187,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Gemini?",
       text: "Right now, prices live on flyer images: the Member Benefits page says “Please see our rate sheets for details.”, and the Personal Training page says “See the Personal Training flyer for rates and more information.” The contact form asks a visitor to type a verification code before sending. Switchboard answers every question in seconds, day or night, captures every tour and trial request, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

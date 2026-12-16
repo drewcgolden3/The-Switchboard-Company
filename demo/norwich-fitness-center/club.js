@@ -208,9 +208,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at NFC?",
       text: "Right now, the Recovery Room tile on your home page opens a “page could not be found” screen, and the Zen Planner sign-up page still lists the 55+ Strength & Mobility course with a Sept. 30 sign-up deadline. Switchboard answers every question in seconds, day or night, books the visit, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

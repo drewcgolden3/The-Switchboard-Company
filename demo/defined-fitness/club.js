@@ -154,9 +154,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Defined?",
       text: "Your home page lists hours of \"BASIC ACCESS: 6:00am-9:00pm\" while the hours box beside it says \"Open today 08:00 am – 05:00 pm\". Switchboard keeps every answer consistent and every enquiry followed up, without adding work for the front desk.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

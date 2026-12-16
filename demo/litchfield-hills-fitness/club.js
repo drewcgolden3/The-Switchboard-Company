@@ -189,9 +189,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Litchfield Hills?",
       text: "Right now, the site lists two different phone numbers, (860) 567-3510 in the header and (860) 393-0116 on the Contact page, and the home page form says “we\u2019ll get back to you shortly”. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

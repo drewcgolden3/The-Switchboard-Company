@@ -165,9 +165,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at the AAC?",
       text: "Right now, most questions on your site end with “email us.” Switchboard answers in seconds, books the consultation, follows up automatically, and puts every enquiry in one place, without adding work for the front desk.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

@@ -168,9 +168,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at SAC?",
       text: "Right now the class schedule is a “PRINT GROUP FITNESS & PILATES SCHEDULE” link, and picking a membership starts with “Come in and talk to our front desk staff”. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

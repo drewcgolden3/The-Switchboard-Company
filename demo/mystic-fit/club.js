@@ -185,9 +185,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Mystic Fitness?",
       text: "Right now, the contact page on mysticfit24.com offers only an email address, with no form or phone number, and your Facebook intro still says memberships start at $25/month while the site lists $35. For an unstaffed gym, Switchboard is the front desk: it answers every question in seconds, day or night, sets up tours and training consults, and follows up until they join.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

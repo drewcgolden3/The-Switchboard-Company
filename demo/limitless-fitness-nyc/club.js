@@ -175,9 +175,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Limitless?",
       text: "The Memberships page reads “Membership Ammenites”, the Facebook icon in the footer links to facebook.com/wix, and the Group X page has a sign-up link but no class times. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

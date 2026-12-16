@@ -184,9 +184,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Elm City Fitness?",
       text: "Right now, the events page still lists “12 Days of Fit-Mas” and “#Rowvember” from 2024. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come to a class.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

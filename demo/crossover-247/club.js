@@ -189,9 +189,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Crossover?",
       text: "Right now, questions on your contact page are sent to Instagram or Facebook messages, and the only form is the membership signup. Your evening staff hours also differ: the home page says 4–7pm on Mondays and Wednesdays, while the contact page lists Wednesday only. Switchboard answers every question in seconds, day or night, with one consistent answer, captures every lead, and follows up until they come in for their keycard.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access.html",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

@@ -214,9 +214,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Powerhouse?",
       text: "Right now, the contact form on powerhousect.com tells people you'll contact them “as soon as possible,” and the personal training page says “Receive 1 Free Personal Training Assessment. Call For Details.” Switchboard answers every question in seconds, day or night, books the guest pass, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

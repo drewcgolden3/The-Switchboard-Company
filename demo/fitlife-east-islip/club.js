@@ -173,9 +173,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at FitLife?",
       text: "Every membership plan on the membership page says “EMAIL FOR PRICING”, and that button, “START NOW” and “FREE CLASS PASS” all open the Contact page, where the free-trial sign-up form reads “An Error Was Encountered … This form is not available.” Switchboard captures every trial and class-pass request in the chat instead, answers in seconds, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

@@ -18,7 +18,7 @@
     apiBase:    "https://switchboard-os.vercel.app",  // Switchboard backend
     title:      "The Switchboard Company",            // chat header
     subtitle:   "Ask anything · we reply instantly",
-    greeting:   "Hi! Questions about the free month or Switchboard OS?",
+    greeting:   "Hi! Questions about Switchboard OS or pricing?",
     opener:     "Ask me what's included, how the build works, or what Switchboard OS does for a club.",
   };
 

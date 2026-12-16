@@ -168,9 +168,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Beach Fitness?",
       text: "Right now there's no form on any page of the site. The Contact page says “If you have any questions please email us!” and Personal Training says “please give us a call at 631-801-6262.” Switchboard captures a name and email the moment someone asks, answers in seconds, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

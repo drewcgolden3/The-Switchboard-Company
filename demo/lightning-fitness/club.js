@@ -198,9 +198,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Lightning?",
       text: "Right now your Google profile asks people to apply to be a member on your website, but the “Click Here” buttons on the Membership and Rules pages open a waiver page that says it's “not currently active”, so the only way in is a general contact form. Switchboard answers every question in seconds, day or night, books day passes, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

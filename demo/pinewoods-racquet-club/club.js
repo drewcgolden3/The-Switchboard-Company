@@ -173,9 +173,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Pinewoods?",
       text: "Right now, the Contact Us email link reads “bern@pinewoodsracquet” but opens a message to Kathy@pinewoodsracquetclub.com, and both new-member offers say “This offer expires on 12/31/26”. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

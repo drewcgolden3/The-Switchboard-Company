@@ -192,9 +192,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Flex?",
       text: "Right now, someone asking about joining reads “Other times can be done by appointment. Please text Amy to schedule.”, and the Group Fitness page says both “ALL CLASSES NEED RESERVATIONS” and “Reservations are encouraged but not required.” Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

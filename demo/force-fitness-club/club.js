@@ -172,9 +172,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Force?",
       text: "Your holiday special is a great offer, but the footer still reads “© 2023”, and the “Today's Class Schedule” box on the home page says “No upcoming events for today”. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

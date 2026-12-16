@@ -181,9 +181,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Body Tech?",
       text: "Right now the Memberships page says “Please call front desk for membership rates and trainer bookings.” and the discounts differ between pages (“Seniors - 10% off” on Memberships, 15% for seniors on the home page). Switchboard answers every question in seconds, captures each membership inquiry and tour request, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

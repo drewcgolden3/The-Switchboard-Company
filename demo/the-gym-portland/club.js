@@ -189,9 +189,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at THE GYM?",
       text: "Right now, your home page still advertises a “March Madness” no-enrollment-fee promo, and the 860-573-1690 number in your site footer actually dials a different number (860-358-9129) when someone taps it. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they join.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

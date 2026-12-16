@@ -208,9 +208,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Westerly Fitness?",
       text: "Right now, a family that wants to join online has to email you and then “allow up to 24 hours for registration links.” And the club is open about 111 hours a week, with staff on site for 50 of them. Switchboard answers every question in seconds, day or night, captures the lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

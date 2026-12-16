@@ -177,9 +177,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Sparta Athletic Campus?",
       text: "Right now, a prospect asking about tennis court time reads “Call our club for more information or to reserve,” and every “Request More Information” button on the Join page lands on the same general contact page. Switchboard answers every question in seconds, day or night, captures every lead with the right department, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

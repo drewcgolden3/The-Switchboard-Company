@@ -144,9 +144,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Mr. D's?",
       text: "Right now, the “Get Started Now” button leads to a contact form that asks only for “Name” and “Message”, with no email or phone number, so there's no way to reach people who fill it out. Switchboard captures a name plus email or phone on every enquiry, answers in seconds, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

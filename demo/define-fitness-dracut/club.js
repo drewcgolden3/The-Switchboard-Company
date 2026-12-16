@@ -208,9 +208,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Define?",
       text: "Right now, the five class links in your site footer (Spin, Synergy, Yoga, Muscle Pump, Kickboxing) all lead to a \"Page not found\" page, and the special offer on your schedule page asks people to stop by or call to claim it. Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

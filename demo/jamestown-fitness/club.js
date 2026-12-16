@@ -200,9 +200,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Jamestown Fitness?",
       text: "Right now, the Book button on your personal training page doesn't go anywhere, and with staff on site 8–10am, a question sent from your contact form waits for someone to \"contact you shortly.\" Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

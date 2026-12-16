@@ -181,9 +181,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Outer Limits?",
       text: "Right now, the Memberships page shows only “SIGN-UP HERE” and “RENEW HERE” buttons, so prices only appear once someone starts the signup form, and the footer reads “© 20203 by THE GYM.” Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

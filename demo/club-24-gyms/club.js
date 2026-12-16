@@ -201,9 +201,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at Club 24?",
       text: "Right now, a question on your site goes through a “Click here for web requests” email button, with the promise that “our corporate team will respond … within 24 hours.” And the Send Passes to Friends page still says “Hurry, offer ends October 31st!” Switchboard answers every question in seconds, day or night, sends each lead to the right club, and follows up until they come in.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };

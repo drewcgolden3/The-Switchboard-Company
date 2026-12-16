@@ -211,9 +211,9 @@ window.CLUB = {
     cta: {
       title: "Want this running at ONE Strong?",
       text: "Right now, the contact page on onestrongri.com offers an email link and a phone number but no form, your studio hours only appear on Google, and the pricing page still says “Starting January 2026 coaching calls will be four times a month.” Switchboard answers every question in seconds, day or night, captures every lead, and follows up until they're in class.",
-      button: "Start your free month",
+      button: "Get started",
       url: "https://switchboardcompany.com/early-access",
-      fine: "$0 up front · first 30 days free · cancel anytime. Or just reply to Drew's email."
+      fine: "Or just reply to Drew's email."
     }
   }
 };
