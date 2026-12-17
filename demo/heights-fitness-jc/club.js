@@ -33,7 +33,7 @@ window.CLUB = {
   },
   fonts: { heading: "Oswald", body: "Poppins", headingWeight: 600, headingTrack: "0.01em", headingCase: "uppercase" },
 
-  nav: [["Why Heights", "#services"], ["Memberships", "#pricing"], ["Training", "#about"], ["Book a tour", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Jersey City Heights · 24-hour access · Founded 2021",
@@ -47,59 +47,26 @@ window.CLUB = {
     meta: "338 Central Ave, Jersey City · Staffed 6am–10pm weekdays, 7am–9pm weekends · (201) 375-6966"
   },
 
-  offer: {
-    label: "See it first",
-    title: "Your first visit is free.",
-    sub: "JC Heights residents can visit free the first time with proof of residence. Book a tour and we'll get you set up.",
-    cta: "Book a free tour"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Why Heights",
-    title: "Three reasons people pick Heights.",
-    sub: "A neighborhood gym with hand-picked equipment, open when you are, and priced without the lock-in.",
-    items: [
-      { title: "24-hour access", text: "Full Access members and multi-month passes get in 24 hours a day, 365 days a year, holidays included, with a $5 key-fob. Staff are on site 6am–10pm weekdays and 7am–9pm weekends.", meta: "Full Access $59.99 / month" },
-      { title: "Flexible memberships", text: "Monthly plans have no contract and cancel any time before the 1st. Or skip autopay with a 1-visit, 1-week or 1-month pass, or a 3, 6 or 12 month pass.", meta: "Passes from $15" },
-      { title: "Personal training", text: "General fitness, health, power lifting and bodybuilding with four trainers. Your first session is on us, and you use the gym free for as long as you train.", meta: "First session free" }
-    ],
-    gallery: [
-      ["img/hero.jpg", "Dumbbell racks and benches at Heights Fitness"],
-      ["img/racks.jpg", "Squat racks and the free-weight floor"],
-      ["img/plates.jpg", "Plate-loaded strength machines"],
-      ["img/bench.jpg", "Blue and gold plate-loaded machines"],
-      ["img/cardio.jpg", "The cardio area"]
-    ]
-  },
+  services: null,
 
   schedule: null,
 
-  about: {
-    eyebrow: "Personal training",
-    title: "Results driven, not sales driven.",
-    paragraphs: [
-      "Heights Fitness opened in 2021 as a cozy neighborhood gym in Jersey City Heights, with equipment chosen piece by piece rather than ordered from a catalog.",
-      "Trainers Erik Bonini, Rich Walker, Jose Bustamante and Alexa Passante coach general fitness, health, power lifting and bodybuilding. They never approach you unsolicited, your first session is free, and you get the gym at no extra charge for as long as you train."
-    ],
-    chips: ["First session free", "Gym included with training", "Power lifting & bodybuilding"],
-    image: "img/machines.jpg",
-    alt: "Selectorized strength machines at Heights Fitness"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Memberships",
-    title: "Pick the plan that fits.",
-    sub: "Monthly plans have no contract and auto-renew; cancel any time before the 1st. Plans need a $5 key-fob (optional on a 1-week pass, not needed for a 1-visit pass).",
-    groups: [
-      { name: "Monthly", note: "$59.99 + tax sign-up fee · no contract", rows: [["Full Access (24 hours, holidays included)", "$59.99"], ["Off-Peak (weekdays 9am–4pm, weekends 2pm–9pm)", "$39.99"], ["Vampire (Mon–Fri 10pm–5am, Sat–Sun 9pm–7am)", "$29.99"]] },
-      { name: "Multi-month", note: "Paid in full · 24 hours, 365 days", rows: [["3 months", "$179.99"], ["6 months", "$329.99"], ["12 months", "$599.99"]] },
-      { name: "Short-time passes", note: "Paid in full · bought in person", rows: [["1 visit", "$15"], ["1 week", "$44.99"], ["1 month (24 hours)", "$79.99"], ["Guest of a member", "$5 / visit"]] }
-    ],
-    fine: "Full Access and multi-month plans let you add people for a discounted rate. Members get 50% off day passes at other Heights Fitness locations. Sign-up fees can't be waived."
-  },
+  pricing: null,
 
   amenities: null,
   quotes: null,
+
+  lite: {
+    eyebrow: "Heights Fitness JC Heights · Demo",
+    title: "Every enquiry answered in seconds. Every lead followed up.",
+    sub: "Right now a tour request is an email address. Here, the assistant answers questions at any hour, the form catches people who aren't ready to join yet, and follow-ups go out on their own.",
+    next: { eyebrow: "After someone reaches out", title: "What happens in the next seven days.", sub: "Submit the form on the right with your own name and email to see it fill in." },
+    formTitle: "Book a free tour"
+  },
 
   book: {
     eyebrow: "Book a free tour",

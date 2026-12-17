@@ -20,6 +20,15 @@ Live example: https://switchboardcompany.com/demo/south-shore-athletic-club/
   `?me=1` so your own visits are ignored (`?me=0` undoes it).
 - The panel is a walkthrough, not live data. Pages are `noindex`.
 
+## Lite mode (preferred for new clubs, 2026-12-17)
+
+Add a `lite: { eyebrow, title, sub, next: {eyebrow, title, sub}, formTitle }`
+block to `club.js` and the page becomes: a photo header, the chat assistant,
+the lead form, and the follow-up sequence laid out beside it. No services,
+pricing, about or gallery sections (null them out; only `img/hero.jpg` and the
+logo are needed). See `heights-fitness-jc/club.js`. Chat answers still come
+from the club's own published facts.
+
 ## Make a new one
 
 ```bash

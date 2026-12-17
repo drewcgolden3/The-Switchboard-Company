@@ -113,11 +113,30 @@
   parts.push(
     '<header class="nav" id="top"><div class="wrap">' + logo +
       '<nav class="nav__links" aria-label="Main">' + navLinks +
-      '<a class="btn" href="' + esc(C.hero.ctaUrl || "#book") + '"' + (C.hero.ctaUrl ? ' target="_blank" rel="noopener"' : '') + '>' + esc(C.hero.cta) + '</a></nav>' +
+      (C.lite ? '<button class="btn" type="button" data-bts>See what happens next</button></nav>'
+        : '<a class="btn" href="' + esc(C.hero.ctaUrl || "#book") + '"' + (C.hero.ctaUrl ? ' target="_blank" rel="noopener"' : '') + '>' + esc(C.hero.cta) + '</a></nav>') +
     '</div></header>'
   );
 
+  var LITE = !!C.lite;
+  function head(b) {
+    return '<div class="block__head rv"><div class="eyebrow">' + esc(b.eyebrow) + '</div><h2>' + esc(b.title) + '</h2>' +
+      (b.sub ? '<p>' + esc(b.sub) + '</p>' : '') + '</div>';
+  }
   var H = C.hero;
+  if (LITE) {
+    var L = C.lite;
+    parts.push(
+      '<section class="hero hero--lite"><div class="hero__img"><img src="' + esc(H.image) + '" alt="' + esc(H.alt || "") + '"></div>' +
+        '<div class="wrap"><div class="hero__copy">' +
+          '<div class="eyebrow">' + esc(L.eyebrow) + '</div>' +
+          '<h1>' + esc(L.title) + '</h1>' +
+          '<p>' + esc(L.sub) + '</p>' +
+          '<div class="hero__actions"><button class="btn" type="button" data-chat>Ask the assistant ' + ARROW + '</button>' +
+          '<a class="btn btn--ghost" href="#book">Try the form</a></div>' +
+        '</div></div></section>'
+    );
+  } else {
   parts.push(
     '<section class="hero"><div class="hero__img"><img src="' + esc(H.image) + '" alt="' + esc(H.alt || "") + '"></div>' +
       '<div class="wrap"><div class="hero__copy">' +
@@ -139,11 +158,6 @@
         '<div class="offer__sub">' + esc(C.offer.sub) + '</div>' +
       '</div><a class="btn" href="' + esc(C.offer.url || "#book") + '">' + esc(C.offer.cta || H.cta) + '</a></div></div>'
     );
-  }
-
-  function head(b) {
-    return '<div class="block__head rv"><div class="eyebrow">' + esc(b.eyebrow) + '</div><h2>' + esc(b.title) + '</h2>' +
-      (b.sub ? '<p>' + esc(b.sub) + '</p>' : '') + '</div>';
   }
 
   if (C.services) {
@@ -218,18 +232,33 @@
     );
   }
 
+  }
+
   var B = C.book;
+  var sample = { name: "Sarah Mitchell", first: "Sarah", email: "", topic: (C.bts.sampleTopic || ""), source: "Website form" };
+  var liteLeft = '';
+  if (LITE) {
+    var X0 = C.bts;
+    liteLeft = head(C.lite.next) +
+      '<ol class="lite-steps rv">' +
+        '<li><b>They get an instant reply</b><time>0:00</time><p>Written in ' + esc(C.shortName) + '\'s voice and sent in seconds, at any hour. Subject: “' + esc(fill(X0.reply.subject, sample)) + '”</p></li>' +
+        '<li><b>' + esc(cap(C.contactPerson)) + (C.contactPlural ? ' get' : ' gets') + ' an alert</b><time>0:01</time><p>Name, what they asked about, and how they reached you.</p></li>' +
+        '<li><b>Follow-ups until they come in</b><time>Days 1 to 7</time>' +
+          X0.followups.map(function (s) { return '<p class="lite-fu"><span>' + esc(s[0]) + '</span>' + esc(fill(s[1], sample)) + '</p>'; }).join("") + '</li>' +
+        '<li><b>Your month, in one email</b><time>1st of month</time><p>Who reached out, who came in, who joined.</p></li>' +
+      '</ol>';
+  }
   parts.push(
     '<section class="block book" id="book"><div class="wrap book__grid">' +
-      '<div>' + head(B) +
-        '<ul class="contact-list rv">' +
+      '<div>' + (LITE ? liteLeft : head(B)) +
+        (LITE ? '' : '<ul class="contact-list rv">' +
           (ct.address ? '<li><span>Visit</span>' + esc(ct.address) + '</li>' : '') +
           (ct.hours ? '<li><span>Hours</span>' + ct.hours.map(esc).join("<br>") + '</li>' : '') +
           (ct.phone ? '<li><span>Call</span>' + esc(ct.phone) + '</li>' : '') +
           (ct.email ? '<li><span>Email</span>' + esc(ct.email) + '</li>' : '') +
-        '</ul></div>' +
+        '</ul>') + '</div>' +
       '<form class="form rv" id="leadform" novalidate>' +
-        '<h3>' + esc(B.formTitle) + '</h3>' +
+        '<h3>' + esc(LITE && C.lite.formTitle ? C.lite.formTitle : B.formTitle) + '</h3>' +
         '<div class="row"><label class="field">First name<input name="first" autocomplete="given-name" required></label>' +
         '<label class="field">Last name<input name="last" autocomplete="family-name"></label></div>' +
         '<label class="field">Email<input name="email" type="email" autocomplete="email" required></label>' +
@@ -243,7 +272,7 @@
 
   parts.push(
     '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(C.name) + (ct.address ? ' · ' + esc(ct.address) : '') + '</span>' +
-    '<span>Demo site concept by The Switchboard Company</span></div></footer>'
+    '<span>' + (LITE ? 'Demo by The Switchboard Company' : 'Demo site concept by The Switchboard Company') + '</span></div></footer>'
   );
 
   app.innerHTML = parts.join("");
@@ -548,6 +577,7 @@
   });
   document.addEventListener("click", function (e) {
     if (e.target.closest && e.target.closest("[data-bts]")) openBTS();
+    if (e.target.closest && e.target.closest("[data-chat]")) openChat();
     if (e.target.closest && e.target.closest(".bts__cta a")) track("cta_click", null, true);
   });
 })();
