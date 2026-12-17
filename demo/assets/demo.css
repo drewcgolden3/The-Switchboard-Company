@@ -383,3 +383,7 @@ section.block { padding-block: clamp(64px, 9vw, 112px); }
 .field input, .field select { min-width: 0; width: 100%; }
 .stage__intro { margin-bottom: 20px; }
 .stage__intro p { font-size: 16px; margin-top: 8px; }
+/* Lite fixes: inline panes must not inherit the floating widgets' z-index (flex items honour it even when static), and pane height must not grow with step 3's content */
+.chat--inline, .bts--inline { z-index: auto; }
+.pane__body { flex: none; }
+.pane { align-self: start; width: 100%; }
