@@ -99,8 +99,8 @@
     '<div class="ribbon" role="region" aria-label="Switchboard demo"><div class="wrap">' +
       '<div class="ribbon__mark" aria-hidden="true">S</div>' +
       '<div class="ribbon__text"><b>Switchboard demo for ' + esc(C.name) + '.</b> ' +
-      '<span class="long">Ask the chat a question or plan a visit below, then see what ' + esc(C.contactPerson) + ' would see.</span></div>' +
-      '<button class="ribbon__btn" type="button" data-bts>Behind the scenes ' + ARROW + '</button>' +
+      '<span class="long">' + (C.lite ? 'Try the assistant, fill in the form, and watch step 3.' : 'Ask the chat a question or plan a visit below, then see what ' + esc(C.contactPerson) + ' would see.') + '</span></div>' +
+      (C.lite ? '' : '<button class="ribbon__btn" type="button" data-bts>Behind the scenes ' + ARROW + '</button>') +
     '</div></div>'
   );
 
@@ -113,7 +113,7 @@
   parts.push(
     '<header class="nav" id="top"><div class="wrap">' + logo +
       '<nav class="nav__links" aria-label="Main">' + navLinks +
-      (C.lite ? '<button class="btn" type="button" data-bts>See what happens next</button></nav>'
+      (C.lite ? '</nav>'
         : '<a class="btn" href="' + esc(C.hero.ctaUrl || "#book") + '"' + (C.hero.ctaUrl ? ' target="_blank" rel="noopener"' : '') + '>' + esc(C.hero.cta) + '</a></nav>') +
     '</div></header>'
   );
@@ -124,17 +124,31 @@
       (b.sub ? '<p>' + esc(b.sub) + '</p>' : '') + '</div>';
   }
   var H = C.hero;
+  var FORM_ID = "leadform";
   if (LITE) {
-    var L = C.lite;
+    var L = C.lite, BL = C.book;
+    var formHTML =
+      '<form class="form" id="leadform" novalidate>' +
+        '<h3>' + esc(L.formTitle || BL.formTitle) + '</h3>' +
+        '<div class="row"><label class="field">First name<input name="first" autocomplete="given-name" required></label>' +
+        '<label class="field">Last name<input name="last" autocomplete="family-name"></label></div>' +
+        '<label class="field">Email<input name="email" type="email" autocomplete="email" required></label>' +
+        '<label class="field">Phone<input name="phone" type="tel" autocomplete="tel"></label>' +
+        '<label class="field">I\'m interested in<select name="topic">' + BL.interests.map(function (i) { return '<option>' + esc(i) + '</option>'; }).join("") + '</select></label>' +
+        '<button class="btn" type="submit">' + esc(BL.submit) + '</button>' +
+        '<p class="form__fine">Demo form. Your details stay on this page, and no one will contact you.</p>' +
+      '</form>';
     parts.push(
-      '<section class="hero hero--lite"><div class="hero__img"><img src="' + esc(H.image) + '" alt="' + esc(H.alt || "") + '"></div>' +
-        '<div class="wrap"><div class="hero__copy">' +
-          '<div class="eyebrow">' + esc(L.eyebrow) + '</div>' +
-          '<h1>' + esc(L.title) + '</h1>' +
-          '<p>' + esc(L.sub) + '</p>' +
-          '<div class="hero__actions"><button class="btn" type="button" data-chat>Ask the assistant ' + ARROW + '</button>' +
-          '<a class="btn btn--ghost" href="#book">Try the form</a></div>' +
-        '</div></div></section>'
+      '<main class="stage"><div class="wrap">' +
+        '<div class="stage__intro"><h1>' + esc(L.title) + '</h1><p>' + esc(L.sub) + '</p></div>' +
+        '<div class="stage__grid">' +
+          '<section class="pane"><div class="pane__k"><i>1</i><b>AI receptionist</b><span>Answers any hour</span></div><div class="pane__body" id="pane-chat"></div></section>' +
+          '<section class="pane"><div class="pane__k"><i>2</i><b>Lead capture</b><span>Never lose an enquiry</span></div><div class="pane__body pane__body--form">' + formHTML + '</div></section>' +
+          '<section class="pane"><div class="pane__k"><i>3</i><b>What happens next</b><span>Automatic follow-up</span></div><div class="pane__body pane__body--bts" id="pane-bts"></div></section>' +
+        '</div>' +
+        '<div class="stage__cta"><div><b>' + esc(C.bts.cta.title) + '</b><span>' + esc(C.bts.cta.fine) + '</span></div>' +
+        '<a href="' + esc(C.bts.cta.url) + '" target="_blank" rel="noopener" data-cta>' + esc(C.bts.cta.button) + ' ' + ARROW + '</a></div>' +
+      '</div></main>'
     );
   } else {
   parts.push(
@@ -235,30 +249,18 @@
   }
 
   var B = C.book;
-  var sample = { name: "Sarah Mitchell", first: "Sarah", email: "", topic: (C.bts.sampleTopic || ""), source: "Website form" };
-  var liteLeft = '';
-  if (LITE) {
-    var X0 = C.bts;
-    liteLeft = head(C.lite.next) +
-      '<ol class="lite-steps rv">' +
-        '<li><b>They get an instant reply</b><time>0:00</time><p>Written in ' + esc(C.shortName) + '\'s voice and sent in seconds, at any hour. Subject: “' + esc(fill(X0.reply.subject, sample)) + '”</p></li>' +
-        '<li><b>' + esc(cap(C.contactPerson)) + (C.contactPlural ? ' get' : ' gets') + ' an alert</b><time>0:01</time><p>Name, what they asked about, and how they reached you.</p></li>' +
-        '<li><b>Follow-ups until they come in</b><time>Days 1 to 7</time>' +
-          X0.followups.map(function (s) { return '<p class="lite-fu"><span>' + esc(s[0]) + '</span>' + esc(fill(s[1], sample)) + '</p>'; }).join("") + '</li>' +
-        '<li><b>Your month, in one email</b><time>1st of month</time><p>Who reached out, who came in, who joined.</p></li>' +
-      '</ol>';
-  }
+  if (!LITE) {
   parts.push(
     '<section class="block book" id="book"><div class="wrap book__grid">' +
-      '<div>' + (LITE ? liteLeft : head(B)) +
-        (LITE ? '' : '<ul class="contact-list rv">' +
+      '<div>' + head(B) +
+        ('<ul class="contact-list rv">' +
           (ct.address ? '<li><span>Visit</span>' + esc(ct.address) + '</li>' : '') +
           (ct.hours ? '<li><span>Hours</span>' + ct.hours.map(esc).join("<br>") + '</li>' : '') +
           (ct.phone ? '<li><span>Call</span>' + esc(ct.phone) + '</li>' : '') +
           (ct.email ? '<li><span>Email</span>' + esc(ct.email) + '</li>' : '') +
         '</ul>') + '</div>' +
       '<form class="form rv" id="leadform" novalidate>' +
-        '<h3>' + esc(LITE && C.lite.formTitle ? C.lite.formTitle : B.formTitle) + '</h3>' +
+        '<h3>' + esc(B.formTitle) + '</h3>' +
         '<div class="row"><label class="field">First name<input name="first" autocomplete="given-name" required></label>' +
         '<label class="field">Last name<input name="last" autocomplete="family-name"></label></div>' +
         '<label class="field">Email<input name="email" type="email" autocomplete="email" required></label>' +
@@ -269,6 +271,8 @@
       '</form>' +
     '</div></section>'
   );
+
+  }
 
   parts.push(
     '<footer class="foot"><div class="wrap"><span>© ' + new Date().getFullYear() + ' ' + esc(C.name) + (ct.address ? ' · ' + esc(ct.address) : '') + '</span>' +
@@ -295,10 +299,11 @@
   // A wide wordmark logo is unreadable at avatar size, so those clubs set logoWide and get the monogram.
   var avatar = C.logo && !C.logoWide ? '<img src="' + esc(C.logo) + '" alt="">' : '<b style="color:var(--accent);font-size:11px;letter-spacing:.02em">' + esc(C.monogram || "") + '</b>';
 
-  document.body.appendChild(el('<button class="chat-launch" type="button" aria-label="Chat with ' + esc(C.name) + '">' + BUBBLE + '</button>'));
-  document.body.appendChild(el('<div class="chat-tip" role="status"><span>' + esc(ch.tip) + '</span><button type="button" aria-label="Dismiss">×</button></div>'));
-  document.body.appendChild(el(
-    '<div class="chat" role="dialog" aria-label="Chat with ' + esc(C.name) + '">' +
+  var launchEl = el('<button class="chat-launch" type="button" aria-label="Chat with ' + esc(C.name) + '">' + BUBBLE + '</button>');
+  var tipEl = el('<div class="chat-tip" role="status"><span>' + esc(ch.tip) + '</span><button type="button" aria-label="Dismiss">×</button></div>');
+  if (!LITE) { document.body.appendChild(launchEl); document.body.appendChild(tipEl); }
+  (LITE ? document.getElementById("pane-chat") : document.body).appendChild(el(
+    '<div class="chat' + (LITE ? ' chat--inline on' : '') + '" role="dialog" aria-label="Chat with ' + esc(C.name) + '">' +
       '<div class="chat__head"><div class="chat__avatar">' + avatar + '</div>' +
         '<div class="chat__who"><b>' + esc(C.name) + '</b><span>Replies instantly, day or night</span></div>' +
         '<button class="chat__x" type="button" aria-label="Close chat">×</button></div>' +
@@ -308,7 +313,7 @@
     '</div>'
   ));
 
-  var chatBox = $(".chat"), log = $(".chat__log"), launch = $(".chat-launch"), tip = $(".chat-tip");
+  var chatBox = $(".chat"), log = $(".chat__log"), launch = launchEl, tip = tipEl;
   var chatForm = $(".chat__form"), chatInput = $(".chat__form input");
   var started = false, capture = null, lastTopic = null, lastQuestion = null;
 
@@ -362,6 +367,7 @@
   }
 
   function handle(text) {
+    if (LITE) track("chat_open", null, true);
     say(text, "me");
     if (capture) return captureStep(text);
     if (/\b(yes|yeah|yep|sure|ok|okay|please|contact me|reach out|call me|sign me up)\b/i.test(text) && lastTopic) {
@@ -436,12 +442,12 @@
   function openChat() {
     tip.classList.remove("on");
     chatBox.classList.add("on");
-    track("chat_open", null, true);
+    if (!LITE) track("chat_open", null, true);
     if (!started) {
       started = true;
       botSay(ch.greeting, function () { chips(ch.suggestions); });
     }
-    setTimeout(function () { if (window.innerWidth > 560) chatInput.focus(); }, 300);
+    if (!LITE) setTimeout(function () { if (window.innerWidth > 560) chatInput.focus(); }, 300);
   }
   function closeChat() { chatBox.classList.remove("on"); }
   launch.addEventListener("click", function () { chatBox.classList.contains("on") ? closeChat() : openChat(); });
@@ -456,7 +462,7 @@
     var c = log.querySelector(".chips"); if (c) c.remove();
     handle(v);
   });
-  setTimeout(function () { if (!started) tip.classList.add("on"); }, 2200);
+  if (LITE) openChat(); else setTimeout(function () { if (!started) tip.classList.add("on"); }, 2200);
 
   // ---------- booking form ----------
   var form = document.getElementById("leadform");
@@ -472,7 +478,9 @@
     }
     var lead = mkLead((first + " " + String(d.get("last") || "")).trim(), email, String(d.get("topic")), "Website form");
     track("lead", "via form: " + String(d.get("topic")));
-    form.innerHTML = '<div class="form__done"><div class="eyebrow">Got it</div><h3>Thanks, ' + esc(lead.first) + '!</h3>' +
+    form.innerHTML = LITE
+      ? '<div class="form__done"><div class="eyebrow">Got it</div><h3>Thanks, ' + esc(lead.first) + '!</h3><p>On a real site you\'d have a reply in your inbox right now. Step 3 shows everything that just happened.</p></div>'
+      : '<div class="form__done"><div class="eyebrow">Got it</div><h3>Thanks, ' + esc(lead.first) + '!</h3>' +
       '<p>On the real site, you\'d have a reply in your inbox right now. Here\'s everything that just happened behind the scenes.</p>' +
       '<button class="btn" type="button" data-bts>See behind the scenes ' + ARROW + '</button></div>';
     setTimeout(function () { openBTS(lead); }, reduced ? 0 : 700);
@@ -486,9 +494,11 @@
   var SAMPLE = { name: "Sarah Mitchell", first: "Sarah", email: "sarah.m@example.com", topic: (C.bts.sampleTopic || "Day pass"), source: "Website chat", real: false };
   var currentLead = null;
 
-  document.body.appendChild(el('<div class="bts-scrim"></div>'));
-  document.body.appendChild(el('<aside class="bts" role="dialog" aria-label="Behind the scenes" aria-hidden="true"><div class="bts__head"></div><div class="bts__body"></div></aside>'));
-  var bts = $(".bts"), scrim = $(".bts-scrim");
+  var scrimEl = el('<div class="bts-scrim"></div>');
+  var btsEl = el('<aside class="bts' + (LITE ? ' bts--inline on' : '') + '" role="' + (LITE ? 'region' : 'dialog') + '" aria-label="Behind the scenes" aria-hidden="' + (LITE ? 'false' : 'true') + '"><div class="bts__head"></div><div class="bts__body"></div></aside>');
+  if (LITE) document.getElementById("pane-bts").appendChild(btsEl);
+  else { document.body.appendChild(scrimEl); document.body.appendChild(btsEl); }
+  var bts = btsEl, scrim = scrimEl;
 
   function initials(n) { return n.split(" ").filter(Boolean).slice(0, 2).map(function (p) { return p[0]; }).join("").toUpperCase(); }
 
@@ -545,25 +555,35 @@
       return '<div class="step"><div class="step__n">' + (i + 1) + '</div><div class="step__t"><h3>' + esc(s.t) + '</h3><time>' + esc(s.time) + '</time></div>' +
         '<p>' + esc(s.p) + '</p>' + s.h + '</div>';
     }).join("") +
-      '<div class="bts__cta step"><h3>' + esc(X.cta.title) + '</h3><p>' + esc(X.cta.text) + '</p>' +
+      (LITE ? '' : '<div class="bts__cta step"><h3>' + esc(X.cta.title) + '</h3><p>' + esc(X.cta.text) + '</p>' +
       '<a href="' + esc(X.cta.url) + '" target="_blank" rel="noopener">' + esc(X.cta.button) + ' ' + ARROW + '</a>' +
-      '<small>' + esc(X.cta.fine) + '</small></div>';
+      '<small>' + esc(X.cta.fine) + '</small></div>');
 
     $(".bts__x", bts).addEventListener("click", closeBTS);
   }
 
+  function playSteps() {
+    var st = bts.querySelectorAll(".step");
+    st.forEach(function (s, i) { setTimeout(function () { s.classList.add("in"); }, reduced ? 0 : 250 + i * 420); });
+  }
   function openBTS(lead) {
     track("panel_open", lead ? null : "from the Behind the scenes button", true);
     currentLead = lead || currentLead || SAMPLE;
     renderBTS(currentLead);
+    if (LITE) {
+      bts.classList.add("live");
+      $(".bts__body", bts).scrollTop = 0;
+      playSteps();
+      if (window.innerWidth < 900) bts.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
     closeChat();
     bts.setAttribute("aria-hidden", "false");
     scrim.classList.add("on");
     bts.classList.add("on");
     document.body.style.overflow = "hidden";
     $(".bts__body", bts).scrollTop = 0;
-    var st = bts.querySelectorAll(".step");
-    st.forEach(function (s, i) { setTimeout(function () { s.classList.add("in"); }, reduced ? 0 : 250 + i * 420); });
+    playSteps();
   }
   function closeBTS() {
     bts.classList.remove("on");
@@ -572,12 +592,13 @@
     document.body.style.overflow = "";
   }
   scrim.addEventListener("click", closeBTS);
+  if (LITE) { renderBTS(SAMPLE); bts.querySelectorAll(".step").forEach(function (s) { s.classList.add("in"); }); }
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") { if (bts.classList.contains("on")) closeBTS(); else closeChat(); }
   });
   document.addEventListener("click", function (e) {
     if (e.target.closest && e.target.closest("[data-bts]")) openBTS();
     if (e.target.closest && e.target.closest("[data-chat]")) openChat();
-    if (e.target.closest && e.target.closest(".bts__cta a")) track("cta_click", null, true);
+    if (e.target.closest && e.target.closest(".bts__cta a, [data-cta]")) track("cta_click", null, true);
   });
 })();

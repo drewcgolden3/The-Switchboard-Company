@@ -61,10 +61,8 @@ window.CLUB = {
   quotes: null,
 
   lite: {
-    eyebrow: "Heights Fitness JC Heights · Demo",
-    title: "Every enquiry answered in seconds. Every lead followed up.",
-    sub: "Right now a tour request is an email address. Here, the assistant answers questions at any hour, the form catches people who aren't ready to join yet, and follow-ups go out on their own.",
-    next: { eyebrow: "After someone reaches out", title: "What happens in the next seven days.", sub: "Submit the form on the right with your own name and email to see it fill in." },
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
     formTitle: "Book a free tour"
   },
 
