@@ -27,7 +27,7 @@ window.CLUB = {
   },
   fonts: { heading: "Archivo", body: "Inter", headingWeight: 800, headingTrack: "-0.02em" },
 
-  nav: [["Courts & programs", "#services"], ["Camp day", "#schedule"], ["Memberships", "#pricing"], ["Get in touch", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Lake Hiawatha (Boonton), NJ · Indoor tennis",
@@ -41,83 +41,25 @@ window.CLUB = {
     meta: "1130 Knoll Road, Lake Hiawatha · 973-335-6200"
   },
 
-  offer: {
-    label: "2026-2027 season",
-    title: "Contract times are still available.",
-    sub: "Reserve a time for the full 34-week season. Availability is limited, so call or email to secure your spot.",
-    cta: "Ask about a time"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Courts, coaching, memberships and camp",
-    title: "Everything at Knoll, at a glance.",
-    sub: "The club's long pages, broken into clear cards. Tap a topic in the chat for the details.",
-    items: [
-      { title: "4 indoor courts", text: "Four well-maintained blue indoor courts, always air-conditioned. Book a court in the CourtReserve app.", meta: "CourtReserve app · free" },
-      { title: "Contract time", text: "Reserve seasonal court time for 34 weeks of play, from Thursday, September 10, 2026 to Sunday, May 20, 2027.", meta: "Call or email to secure a spot" },
-      { title: "Learn-to-Play clinics", text: "A year-round program for kids and adults, led by PTR-certified coach Mitch Rubenstein and his team. Groundstrokes, serves, volleys and overheads, for every level.", meta: "Kids & adult clinics" },
-      { title: "Four ability levels", text: "Beginner, Advanced Beginner, Intermediate and Advanced, so every player is placed where they will learn the most.", meta: "Placed by readiness" },
-      { title: "Annual membership", text: "Required with contract time. Includes the option to reserve seasonal time, clubhouse use at all times and exclusive invites to member events.", meta: "Individual $75 · Family $150" },
-      { title: "Summer camp", text: "An annual camp run for over 19 years with coach Gene Molina, now with coach Justin Cook. Ages 9-18, beginner to intermediate, half or full day by the week.", meta: "Weekly sessions, mid-June to mid-August" }
-    ],
-    gallery: [
-      ["img/hero.jpg", "The four blue indoor courts, seen from above"],
-      ["img/court-1.jpg", "Court one with players on it"],
-      ["img/court-2.jpg", "Courts two and three"],
-      ["img/court-3.jpg", "Court three and four with players"],
-      ["img/court-4.jpg", "Players on the far courts"]
-    ]
-  },
+  services: null,
 
-  schedule: {
-    eyebrow: "Summer camp",
-    title: "A camp day, hour by hour.",
-    sub: "The structure of the club's annual camp, from the 2026 camp page. Camp runs weekly, Monday to Friday, with half-day and full-day options.",
-    dayNote: "Full day is 9am-3pm Monday to Thursday; half day is 9am-1pm. Fridays are 12pm-3pm for both. Lunch is not provided.",
-    days: [
-      { day: "Monday-Thursday", classes: [
-        ["9-10am", "Warm up", "short-court drills and games"],
-        ["10-11am", "Groundstroke development", "forehand and backhand drills"],
-        ["11am-1pm", "Singles and doubles", "groundstroke games, serve and return"],
-        ["1-2pm", "Lunch and video games", "full day only; courts open too"],
-        ["2-3pm", "Match play and games", "full day only; incl. dodgeball and pickleball"]
-      ] },
-      { day: "Friday", classes: [["12-3pm", "Tournament match play", "all campers"]] }
-    ]
-  },
+  schedule: null,
 
-  about: {
-    eyebrow: "Coaching",
-    title: "Built around fundamentals.",
-    paragraphs: [
-      "Learn-to-Play runs all year for kids and adults, led by PTR-certified coach Mitch Rubenstein with a team of coaches and assistant coaches.",
-      "Advancement is a decision based on readiness, not a reward. Students move up when they have a strong foundation and can show the skills required at their current level."
-    ],
-    chips: ["Kids & adults", "Beginner to Advanced", "PTR-certified lead coach", "Runs all year"],
-    image: "img/court-5.jpg",
-    alt: "The indoor courts at Knoll Indoor Tennis Club"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Memberships and camp",
-    title: "Membership fees at a glance.",
-    sub: "The annual membership is required when you purchase contract time. Contract time rates are not posted; call or email for them.",
-    groups: [
-      { name: "Annual membership", note: "Required with contract time", rows: [["Individual", "$75"], ["Family (2 adults & children under 18)", "$150"], ["Seniors 60 & over", "$35"], ["Parsippany residents", "Free"]] },
-      { name: "Membership privileges", note: "Included", rows: [["Reserve seasonal court time", "Option"], ["Clubhouse facilities", "At all times"], ["Member events", "Exclusive invites"]] },
-      { name: "Contract season 2026-2027", note: "34 weeks of play", rows: [["Starts", "Thu, Sept 10, 2026"], ["Ends", "Sun, May 20, 2027"], ["Off for contracts", "Nov 26, and Dec 19 to Jan 1"]] },
-      { name: "Summer camp 2026", note: "Per student per week, registered before June 22", rows: [["Half day", "$500"], ["Full day", "$600"], ["After June 22: half / full", "$550 / $650"]] }
-    ],
-    fine: "Contract days off are available on an open time basis. Camp rates are from the 2026 camp page; ask the club about the next summer."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the club",
-    title: "What's on offer.",
-    items: ["4 indoor courts", "Air-conditioned courts", "CourtReserve booking app", "Contract time", "Learn-to-Play clinics", "Kids & adult programs", "Summer camp", "Clubhouse for members", "Member events"]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Ask the club"
+  },
 
   book: {
     eyebrow: "Get in touch",

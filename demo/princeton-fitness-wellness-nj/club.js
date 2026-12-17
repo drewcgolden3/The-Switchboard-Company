@@ -27,7 +27,7 @@ window.CLUB = {
   },
   fonts: { heading: "Montserrat", body: "Inter", headingWeight: 700, headingTrack: "-0.01em" },
 
-  nav: [["Membership", "#pricing"], ["What's included", "#services"], ["Members say", "#reviews"], ["Visit", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Princeton, NJ · An affiliate of Princeton Medical Center",
@@ -41,77 +41,24 @@ window.CLUB = {
     meta: "1225 State Rd, Princeton · (609) 683-7888 · Open 7 days"
   },
 
-  offer: {
-    label: "Try it free",
-    title: "Your first day is on us.",
-    sub: "Schedule a tour and enjoy a complimentary one-day pass to try the Center completely risk-free.",
-    cta: "Claim your free one-day pass"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "What's included",
-    title: "Everything under one roof.",
-    sub: "One all-inclusive membership gives you unlimited access to the amenities, classes and resources, with no hidden costs.",
-    items: [
-      { title: "Fitness floor", text: "The latest cardio, strength and free weight equipment, with certified trainers on the floor to help and a designated stretching area.", meta: "Included" },
-      { title: "Aquatics center", text: "Salt water-filtered lap, spa and therapy pools. Parent & Me, swim lessons for ages 3 to adult, Family Swim on Sundays and a youth swim team.", meta: "Included" },
-      { title: "Group fitness", text: "Zumba, Pilates, barre, t'ai chi, yoga, BODYPUMP, cycle, boxing and more, with certified instructors and modifications for every level.", meta: "Unlimited with membership" },
-      { title: "Personal training", text: "A free personal training evaluation with programming updates every 6 weeks. A certified trainer is available for appointments during all operating hours.", meta: "Evaluation included" },
-      { title: "Childcare", text: "Complimentary childcare for members' children while you work out, with closed-circuit monitoring. Limited to two hours per visit.", meta: "Complimentary" },
-      { title: "Locker rooms & cafe", text: "Full-amenity locker rooms with sauna, steam room and towel service, plus the Unique Eats cafe on site.", meta: "Included" }
-    ],
-    gallery: [
-      ["img/floor.jpg", "Strength machines on the fitness floor"],
-      ["img/cardio.jpg", "Rows of cardio equipment"],
-      ["img/treadmills.jpg", "Treadmills and cardio at Princeton Fitness & Wellness"],
-      ["img/locker.jpg", "The members' locker room"],
-      ["img/childcare.jpg", "The childcare room"]
-    ]
-  },
+  services: null,
 
   schedule: null,
 
-  about: {
-    eyebrow: "Why PFW",
-    title: "A health and fitness movement, not just a gym.",
-    paragraphs: [
-      "Princeton Fitness & Wellness is an affiliate of Princeton Medical Center, and a multidisciplinary Medical Advisory Board helps ensure the highest standards in programming, training and education.",
-      "Every member starts with a fitness orientation, a functional movement screening assessment and a personalized fitness program, regardless of age, fitness level, medical history or physical condition."
-    ],
-    chips: ["Medical Advisory Board", "Fitness orientation", "Personalized program"],
-    image: "img/cardio.jpg",
-    alt: "The cardio floor at Princeton Fitness & Wellness"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Membership",
-    title: "One all-inclusive membership.",
-    sub: "Unlimited access to all amenities, classes and resources. Ask the front desk for the latest rates and promotions.",
-    groups: [
-      { name: "Every member gets", note: "All-inclusive, no hidden costs", rows: [["Premier fitness floor", "Included"], ["Salt water aquatics center", "Included"], ["Unlimited group fitness classes", "Included"], ["Free personal training evaluation", "Included"], ["Locker rooms with sauna, steam, towels", "Included"], ["Complimentary childcare", "Included"]] },
-      { name: "Getting started", note: "Fitness orientation first", rows: [["Fitness orientation", "Included"], ["Functional movement screening", "Included"], ["Personalized fitness program", "Included"], ["Programming updates", "Every 6 weeks"]] },
-      { name: "Family & guests", note: "Ask the front desk to set these up", rows: [["Add spouse or children (14 to 21)", "Yes"], ["Guest pass", "$15 / day"], ["Members aged 14 to 17", "Parent rules apply"], ["Free one-day pass", "With a tour"]] }
-    ],
-    fine: "Members age 14 and 15 must be accompanied by a member parent who stays on site; 16 and 17 year olds may enroll with a parent's signature. A guest may visit once a month and no more than three times a year, must be 18 or older, and needs a valid photo ID. Membership rates and current promotions are available from the center."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "Also on site",
-    title: "More than a workout.",
-    items: [
-      "Salt water lap pool", "Spa and therapy pools", "Swim lessons", "Parent & Me", "Family Swim Sundays", "Youth swim team",
-      "Group fitness", "Pilates", "Virtual classes", "Personal training", "Childcare", "Sauna and steam room",
-      "Towel service", "Unique Eats cafe", "Corporate wellness", "Movofit app"
-    ]
-  },
+  amenities: null,
 
-  quotes: {
-    eyebrow: "From our members",
-    title: "What members say.",
-    items: [
-      ["You have the best classes and such dedicated teachers! The facility is immaculate and very responsive to the needs of their members.", "Susan K."],
-      ["Excellent facility with everything you need when it comes to fitness. Make sure you schedule your tour!", "Billy L."]
-    ]
+  quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Schedule a tour"
   },
 
   book: {

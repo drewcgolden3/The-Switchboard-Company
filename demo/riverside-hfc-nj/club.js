@@ -32,7 +32,7 @@ window.CLUB = {
   },
   fonts: { heading: "Oswald", body: "Inter", headingWeight: 600, headingTrack: "0.01em", headingCase: "uppercase" },
 
-  nav: [["The gym", "#services"], ["Memberships", "#pricing"], ["Amenities", "#amenities"], ["Contact", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Hackettstown, NJ · Family-owned · No contracts",
@@ -46,70 +46,25 @@ window.CLUB = {
     meta: "1892 Route 57, Hackettstown · 908-850-8778"
   },
 
-  offer: {
-    label: "Included with every membership",
-    title: "All classes, one price.",
-    sub: "Every group class is included in your membership, and Platinum and Civil/Senior members get a free 1-hour personal training session.",
-    cta: "Join online"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Riverside Health & Fitness Center",
-    title: "The area's family fitness facility.",
-    sub: "Serving Hackettstown for over 25 years as a family owned and operated small business, with strength, cardio, classes, training and child care in one place.",
-    items: [
-      { title: "Strength & cardio", text: "More than 100 pieces of high-end strength equipment, a separate free weight room, and 75 cardio pieces across two levels, including a private cardio theater.", meta: "Included with membership" },
-      { title: "Group classes", text: "Over 40 group fitness classes a week: Pilates, yoga, Zumba, barre, cycling on new Life Fitness IC6 bikes, HIIT and more.", meta: "All classes included" },
-      { title: "The Underground", text: "A 6,000 sq ft open, self-ventilated training space with TRX cables, bands, kettlebells, medicine balls and free weights.", meta: "Included with membership" },
-      { title: "Training & sports performance", text: "One-on-one and semi-private personal training, plus small-group sports training for young athletes at Riverside Sports Performance Center.", meta: "From $55 / session" },
-      { title: "Child care", text: "A renovated babysitting room so parents can work out or take class while the kids have fun and stay active.", meta: "$6.50 / hour" }
-    ],
-    gallery: [
-      ["img/studio.jpg", "The group fitness studio with its hardwood floor"],
-      ["img/turf.jpg", "The Underground training space with heavy bags and turf"],
-      ["img/weights.jpg", "A full rack of dumbbells on the gym floor"],
-      ["img/cycling.jpg", "The cycling studio"],
-      ["img/cardio.jpg", "Cardio equipment on the second level"]
-    ]
-  },
+  services: null,
 
   schedule: null,
 
-  about: {
-    eyebrow: "Family owned",
-    title: "Clean, comfortable and friendly.",
-    paragraphs: [
-      "Riverside Health and Fitness Center is the area's only fitness facility that creates the ultimate wellness experience for the entire family, serving Hackettstown and the surrounding community for over 25 years.",
-      "Experienced trainers work with everyone from first-timers to seasoned athletes. Riverside Sports Performance Center runs small-group sessions for middle and high school athletes focused on speed, agility and strength."
-    ],
-    chips: ["No yearly contracts", "Child care", "Sports performance", "Free towel service"],
-    image: "img/kettlebells.jpg",
-    alt: "Kettlebells and dumbbells racked at Riverside"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Memberships",
-    title: "Pick a plan and join online.",
-    sub: "All prices are published, all classes are included, and there are no hidden cleaning fees. 6.625% NJ sales tax is added to all rates.",
-    groups: [
-      { name: "Silver", note: "No contract · month-to-month · payments made in-house", rows: [["Per month", "$42.75"], ["All classes", "Included"]] },
-      { name: "Platinum", note: "$50 annual fee · billed electronically on the 5th · 3 month written cancellation", rows: [["Per month", "$33"], ["All classes", "Included"], ["Free 1-hr personal training session", "Included"], ["Unlimited guest visits", "Included"]] },
-      { name: "Civil / Senior", note: "Billed electronically on the 5th · 3 month written cancellation", rows: [["Per month", "$33"], ["All classes", "Included"], ["Free 1-hr personal training session", "Included"], ["Unlimited guest visits", "Included"]] }
-    ],
-    fine: "Add unlimited tanning to any gym membership for $49/month at Beach Body Tanning (one month cancellation notice). Child care is $6.50 per hour or $45 for 10 sessions, by reservation."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the gym",
-    title: "Everything under one roof.",
-    items: [
-      "20,000 sq ft, multi-level", "100+ strength pieces", "75 cardio pieces", "Private cardio theater", "Separate free weight room",
-      "The Underground (6,000 sq ft)", "Life Fitness IC6 cycling", "Over 40 classes a week", "Renovated locker rooms with showers",
-      "Executive locker facilities", "Free towel service", "Indoor turf", "Child care", "Tanning"
-    ]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Book a tour"
+  },
 
   book: {
     eyebrow: "Plan your visit",

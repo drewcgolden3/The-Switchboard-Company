@@ -31,7 +31,7 @@ window.CLUB = {
   },
   fonts: { heading: "Archivo", body: "Inter", headingWeight: 800, headingTrack: "-0.02em" },
 
-  nav: [["The club", "#services"], ["Amenities", "#amenities"], ["Our story", "#about"], ["Book a tour", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Bayonne, NJ · Serving the community since 1982",
@@ -45,59 +45,25 @@ window.CLUB = {
     meta: "21-29 West 25th Street, Bayonne · Text 973-943-9315"
   },
 
-  offer: {
-    label: "Start here",
-    title: "A tour, then you decide.",
-    sub: "No long application. Leave your name and number, pick a time to walk the club, and we'll take it from there.",
-    cta: "Book a tour"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Forum Fitness Club",
-    title: "Everything the club does, in one place.",
-    sub: "A modern, thoughtfully designed club that has been renovated eight times and never lost its neighborhood feel.",
-    items: [
-      { title: "Strength & cardio", text: "Cardio machines with personal TVs, free weights and strength conditioning areas, plus stretching and core zones featuring Technogym equipment.", meta: "Technogym" },
-      { title: "Live group fitness", text: "HIIT, strength, cycle, yoga, dance and more, led by expert instructors in a supportive community.", meta: "Instructor-led" },
-      { title: "Basketball", text: "A basketball court for pickup games, clinics, skill practice and casual play.", meta: "Pickup & clinics" },
-      { title: "Hybrid fitness app", text: "Train at the club, at home or on the go, with classes, coaching and Les Mills On-Demand in your pocket.", meta: "Les Mills On-Demand" }
-    ],
-    gallery: [
-      ["img/floor.jpg", "Members training on the Forum Fitness strength floor"],
-      ["img/club.jpg", "The cardio floor at Forum Fitness Club"],
-      ["img/boxing.jpg", "A member working the heavy bag"],
-      ["img/app.jpg", "The Forum Fitness app on a phone"],
-      ["img/hero.jpg", "A group strength class at Forum Fitness Club"]
-    ]
-  },
+  services: null,
 
   schedule: null,
 
-  about: {
-    eyebrow: "Our story",
-    title: "44 years, and the next chapter.",
-    paragraphs: [
-      "Since 1982, through 8 renovations, Forum Fitness has been a place where generations trained together, friendships were forged and real lives were shaped.",
-      "The property is being redeveloped into a ten-story mixed-use project that includes a 12,500 sq. ft. Community Recreation Center, to carry the club's mission forward for generations."
-    ],
-    chips: ["Since 1982", "8 renovations", "Community Recreation Center"],
-    image: "img/club.jpg",
-    alt: "Inside Forum Fitness Club"
-  },
+  about: null,
 
   pricing: null,
 
-  amenities: {
-    eyebrow: "At the club",
-    title: "Train, play, recover.",
-    items: [
-      "Cardio with personal TVs", "Free weights", "Strength conditioning areas", "Technogym stretching & core zone",
-      "Basketball court", "Sauna", "Steam rooms", "nRg Juice Bar", "Live group classes", "Hybrid fitness app",
-      "Les Mills On-Demand", "Hybrid coaching"
-    ]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Book a tour"
+  },
 
   book: {
     eyebrow: "Book a tour",

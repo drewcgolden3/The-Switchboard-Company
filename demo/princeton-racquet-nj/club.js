@@ -27,7 +27,7 @@ window.CLUB = {
   },
   fonts: { heading: "Fraunces", body: "Inter", headingWeight: 600, headingTrack: "-0.015em" },
 
-  nav: [["Programs", "#services"], ["Pickleball & badminton", "#pricing"], ["The club", "#about"], ["Ask a question", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Princeton, NJ · Tennis, pickleball and badminton",
@@ -41,67 +41,25 @@ window.CLUB = {
     meta: "150 Raymond Road · (732) 329-6200"
   },
 
-  offer: {
-    label: "Winter session",
-    title: "Winter session starts January 4th.",
-    sub: "Registration is open to everyone for adult and junior clinics. Private and small-group lessons are also available.",
-    cta: "Ask about winter"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Programs",
-    title: "Every program, easy to find.",
-    sub: "Pick the sport and the age group. Registration for courts, lessons and events runs through the club's CourtReserve account.",
-    items: [
-      { title: "Junior tennis", text: "Hot Shots (ages 4-6), USTA 10 and Under, Junior Developmental (11-17), High School Team Prep, High Performance and junior leagues. Summer camp runs mid-June through August.", meta: "Ages 4-17" },
-      { title: "Adult tennis", text: "Private and group lessons, daytime and evening and weekend clinics, plus social and competitive USTA league play and in-house round robins.", meta: "All levels" },
-      { title: "Pickleball", text: "Supervised play, open play and court rentals. Courts 1 and 2 are each lined for two pickleball courts. Membership is not required.", meta: "Beginner to advanced" },
-      { title: "Badminton", text: "Seasonal or open court time on Courts 1 and 2, with a certified badminton coach for private and group lessons.", meta: "Coach Kul" },
-      { title: "Courts and contracts", text: "Play at a regular weekly time on a seasonal contract, reserve an open court, or join a program. Six indoor courts and ten outdoor (six clay, four hard).", meta: "Indoor and outdoor" },
-      { title: "Pro shop", text: "Prince and Babolat racquets, demos, footwear, clothing, team uniforms, and stringing with an express 24 hour service.", meta: "Stringing in 24 hours" }
-    ],
-    gallery: [
-      ["img/hero.jpg", "Players on the main indoor courts"],
-      ["img/barn.jpg", "Court 1, known as the barn"],
-      ["img/clay.jpg", "Aerial view of the outdoor clay courts"],
-      ["img/outdoor.jpg", "Outdoor hard courts in autumn"],
-      ["img/proshop.jpg", "Racquets in the pro shop"]
-    ]
-  },
+  services: null,
 
   schedule: null,
 
-  about: {
-    eyebrow: "The club",
-    title: "A family atmosphere, with the courts to match.",
-    paragraphs: [
-      "Princeton Racquet Club's indoor complex has six cushion deco turf hard courts. Court 1, fondly called the barn, is one of the oldest indoor courts in the area, and Court 2 was once a chapel and is a favorite for group lessons and the 10 and under program.",
-      "Outside there are ten courts and a memorial garden next to the clay. Tennis Network, directed by Colleen Cosgrove and Judith Davidson Vogt, is the club's official program and teaching staff."
-    ],
-    chips: ["6 indoor courts", "10 outdoor courts", "Indoor September to May", "Outdoor April to October"],
-    image: "img/entrance.jpg",
-    alt: "The front entrance at Princeton Racquet Club"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Pickleball, badminton and membership",
-    title: "Rates, as the club publishes them.",
-    sub: "Everyone who plays is a free Member with a CourtReserve account. Premier Membership is optional and earns discounts.",
-    groups: [
-      { name: "Pickleball", note: "Premier Member / Member", rows: [["Supervised play", "$18 / $21"], ["Open play", "$10 / $13"]] },
-      { name: "Premier Membership", note: "Optional, includes tax", rows: [["Adult", "$60"], ["Junior", "$45"], ["Family", "$110"]] },
-      { name: "Private lessons", note: "1 hour, per person, Premier Member / Member", rows: [["Private lesson", "$110 / $115"], ["Semi-private, half hour", "$55 / $58"]] }
-    ],
-    fine: "Taken from the club's own pages. Ask the front desk to confirm current rates before you book."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the club",
-    title: "Everything around the court.",
-    items: ["Locker rooms and showers", "Pro shop and stringing", "Upper lobby with court-side viewing", "Free coffee and tea", "Snack and beverage machines", "Free WiFi", "All purpose room with free weights", "Memorial garden", "Solar-powered", "USTA Outstanding Facility Award"]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Find my program"
+  },
 
   book: {
     eyebrow: "Ask a question",

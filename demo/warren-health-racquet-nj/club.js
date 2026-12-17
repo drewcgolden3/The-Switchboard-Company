@@ -29,7 +29,7 @@ window.CLUB = {
   },
   fonts: { heading: "Playfair Display", body: "Inter", headingWeight: 700, headingTrack: "-0.01em" },
 
-  nav: [["Tennis", "#services"], ["Open play", "#schedule"], ["Memberships", "#pricing"], ["Contact", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Warren, NJ · 7 indoor tennis courts · Fitness center",
@@ -43,88 +43,24 @@ window.CLUB = {
     meta: "149 Mt Bethel Road, Warren · (908) 647-0400"
   },
 
-  offer: {
-    label: "Bring a partner",
-    title: "12 months for two: $549.12.",
-    sub: "That is $274.56 each for the 12-month fitness membership, which also includes a racquetball and tennis membership. Court time is additional. Prices include NJ sales tax.",
-    cta: "Ask about the 2 for 1"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Warren Health & Racquet Club",
-    title: "Everything you play, in one building.",
-    sub: "From casual tennis players to dedicated fitness enthusiasts, with a friendly staff and a spacious lounge overlooking the courts.",
-    items: [
-      { title: "Indoor tennis", text: "Seven indoor courts for year-round play. Private and group lessons for kids and adults, ladies travel teams and USTA mixed doubles leagues.", meta: "Membership $70 / year" },
-      { title: "Racquetball", text: "Regulation courts by the hour or on a seasonal basis, plus competitive round-robins on Saturday mornings.", meta: "Court time from $10 / hour" },
-      { title: "Pickleball", text: "Open play six days a week, plus ladies travel leagues. A fast, friendly paddle sport that is easy to learn.", meta: "$20 drop-in" },
-      { title: "Fitness center", text: "Free weights, Nautilus and Body Master equipment, cardio, fitness analysis and private or semi-private personal training.", meta: "From $82.10 / month" }
-    ],
-    gallery: [
-      ["img/courts.jpg", "Indoor tennis courts at the club"],
-      ["img/gym.jpg", "Strength equipment in the fitness center"],
-      ["img/racquetball.jpg", "A racquetball court"],
-      ["img/lobby.jpg", "The lounge overlooking the courts"],
-      ["img/training.jpg", "Athletic training with FiT Athlete"],
-      ["img/exterior.jpg", "The club's grounds on Mt Bethel Road"]
-    ]
-  },
+  services: null,
 
-  schedule: {
-    eyebrow: "Pickleball open play",
-    title: "Open play, six days a week.",
-    sub: "Drop in for $20, or save with a 10-play punch card. Sign up for play on the club's site.",
-    dayNote: "Open play is $20 drop-in or $160 for a 10-play punch card. The club does not rent out individual pickleball courts.",
-    days: [
-      { day: "Monday", classes: [["8:15pm", "Open play", "to 10:15pm"]] },
-      { day: "Tuesday", classes: [["1:00pm", "Open play", "to 3:00pm"]] },
-      { day: "Wednesday", classes: [["6:30am", "Open play", "to 8:30am"]] },
-      { day: "Thursday", classes: [["1:15pm", "Open play", "to 3:15pm"]] },
-      { day: "Friday", classes: [["6:30am", "Open play", "to 8:30am"]] },
-      { day: "Saturday", classes: [["9:00am", "Racquetball round-robin", "to 11:00am"], ["4:00pm", "Open play", "to 6:00pm"]] }
-    ]
-  },
+  schedule: null,
 
-  about: {
-    eyebrow: "Our people",
-    title: "Pros who have taught here for decades.",
-    paragraphs: [
-      "The club's tennis pros include Todd Sherman, Brian Maloney (teaching here since 1991), Dee Bawa, Steve Levin and Frank Adinolfe, covering everyone from tots to adults.",
-      "Ron Van Horn runs the racquetball and pickleball programs, and the Royal Sport House pro shop inside the club offers same-day racquet stringing and custom team apparel."
-    ],
-    chips: ["USPTA and USPTR pros", "Kids programs from age 5", "Pro shop on site"],
-    image: "img/courts.jpg",
-    alt: "Indoor courts where the club's pros teach"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Memberships & rates",
-    title: "Clear prices, up front.",
-    sub: "Every fitness center membership includes a racquetball and tennis membership. Court time is additional.",
-    groups: [
-      { name: "Fitness center", note: "Includes racquetball & tennis membership · prices include NJ sales tax", rows: [["12 months (special)", "$421.17"], ["12 months, 2 for 1", "$549.12 ($274.56 each)"], ["6 months", "$234.58"], ["3 months", "$127.95"], ["3 months, non-prime", "$117.29"], ["1 month", "$82.10"]] },
-      { name: "Students & visitors", note: "Prices include NJ sales tax", rows: [["College students, 1 month", "$63.98"], ["High school students, 2 months", "$82.10"], ["Fitness center day visit", "$14.00"]] },
-      { name: "Tennis & racquetball only", note: "12-month membership · NJ sales tax additional", rows: [["Adult", "$70.00"], ["Junior (with tax)", "$31.96"], ["Guest fee", "$3.00 per person"], ["Racquetball court time", "$10 to $20 / hour"]] }
-    ],
-    fine: "Non-prime means weekdays 6am-5pm and weekends 5pm-10pm. The 12-month special does not apply to the 2 for 1. Tennis court time and lesson rates are listed by season on the club's tennis pages."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the club",
-    title: "More than a court and a gym.",
-    items: [
-      "7 indoor tennis courts", "Racquetball courts", "Pickleball open play", "Free weights", "Cardio equipment", "Personal training",
-      "Fitness analysis", "4-wall wallyball", "Adult parties", "Lounge overlooking the courts", "Royal Sport House pro shop", "Racquet stringing"
-    ]
-  },
+  amenities: null,
 
-  quotes: {
-    eyebrow: "From the club's members",
-    title: "What members say.",
-    items: [
-      ["I have been playing tennis at the Racquets Club for almost 20 years and working out in the gym for the past 6 years, I love the atmosphere.", "Nancy W."],
-      ["It is clean, spacious and friendly. It has well maintained equipment that is always available, no need to wait for equipment, treadmills or any workout machinery.", "Elizabeth L."]
-    ]
+  quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Ask about joining"
   },
 
   book: {

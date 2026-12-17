@@ -34,7 +34,7 @@ window.CLUB = {
   },
   fonts: { heading: "Archivo", body: "Inter", headingWeight: 800, headingTrack: "-0.02em" },
 
-  nav: [["Junior schedule", "#schedule"], ["Programs", "#services"], ["Rates", "#pricing"], ["Contact", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Ridgewood, NJ · Indoor tennis since 1986",
@@ -50,77 +50,23 @@ window.CLUB = {
 
   offer: null,
 
-  services: {
-    eyebrow: "Programs",
-    title: "A path for every player.",
-    sub: "Junior programs from Pee Wee to high school varsity, adult clinics and organized play, and a full pro shop, all on five indoor courts.",
-    items: [
-      { title: "Pee Wee, ages 4–6", text: "Red-dot balls and modified courts make a fun first step. Beginners learn motor skills, hand-eye coordination and basic racquet control.", meta: "$575 for 16 weeks" },
-      { title: "Junior Academy", text: "Beginner through advanced, under JD Bradley and his staff. Proper technique and stroke development, then point construction and match play. Green-dot balls and court modifications for 10 and under.", meta: "From $645 for 16 weeks" },
-      { title: "Top Shots, high school", text: "Shot selection, strategy and consistency, with intense drilling, high school development and match play with pro analysis. Players must be approved by JD Bradley.", meta: "$1,125 for 16 weeks" },
-      { title: "Adult tennis", text: "Instructional clinics, plus organized play: Early Risers, Round Robins, Men's Singles League, Working People's League and Sunday Round Robin.", meta: "Seven days a week" },
-      { title: "Summer junior program", text: "A popular seasonal program on climate-controlled indoor courts, mixing skill instruction, physical drills and match play.", meta: "Ask for current details" },
-      { title: "Pro shop and stringing", text: "Racquets, demo testing, equipment maintenance and customization, with all stringing done on the premises.", meta: "On site" }
-    ],
-    gallery: [
-      ["img/hero.jpg", "Players on the indoor courts at Ridgewood Racquet Club"],
-      ["img/juniors.jpg", "Young players with their racquets on court"],
-      ["img/kids-net.jpg", "Two juniors at the net"],
-      ["img/rally.jpg", "A junior lesson at the net"],
-      ["img/teen.jpg", "A high school player holding two balls"]
-    ]
-  },
+  services: null,
 
-  schedule: {
-    eyebrow: "Junior Academy",
-    title: "The junior schedule, right here.",
-    sub: "The weekly schedule from the club's Fall 2026 junior flyer. Start dates and open spots change by session, so ask the club what is open now.",
-    dayNote: "Players are placed by age and ability. 6-year-olds need JD Bradley's approval, and Top Shots is by approval.",
-    days: [
-      { day: "Monday", classes: [["3:30–4:30pm", "Ages 6–8", "6-year-olds need approval"], ["4:30–6:00pm", "Ages 10–13", ""]] },
-      { day: "Tuesday", classes: [["3:30–4:30pm", "Pee Wee, ages 4–6", ""], ["3:30–5:00pm", "Ages 7–11", ""], ["4:30–5:30pm", "Pee Wee, ages 4–6", ""], ["5:00–7:00pm", "Ages 12–17", ""]] },
-      { day: "Wednesday", classes: [["3:30–5:00pm", "JD approved", ""], ["5:00–7:00pm", "JD approved", ""]] },
-      { day: "Thursday", classes: [["3:30–4:30pm", "Pee Wee, ages 4–6", ""], ["3:30–4:30pm", "Ages 6–8", "6-year-olds need approval"], ["3:30–5:00pm", "Ages 7–10", ""], ["4:30–5:30pm", "Ages 6–8", "6-year-olds need approval"], ["5:00–6:30pm", "JD approved", ""], ["5:30–6:30pm", "Ages 6–8", "6-year-olds need approval"]] },
-      { day: "Friday", classes: [["4:00–6:00pm", "Ages 11–17", ""]] },
-      { day: "Saturday", classes: [["Noon–1:00pm", "Pee Wee, ages 4–6", ""], ["Noon–2:00pm", "All ages", ""], ["1:00–2:00pm", "Pee Wee, ages 4–6", ""], ["2:00–4:00pm", "Top Shots", "High school"], ["4:00–6:00pm", "Top Shots", "High school"]] },
-      { day: "Sunday", classes: [["5:00–7:00pm", "Top Shots", "High school"]] }
-    ]
-  },
+  schedule: null,
 
-  about: {
-    eyebrow: "The club",
-    title: "Family owned and operated since 1986.",
-    paragraphs: [
-      "Built in the 1970s and run by the same family since 1986, Ridgewood Racquet Club has five championship, climate-controlled indoor courts, so the weather never cancels a lesson.",
-      "Junior programs are led by Director of Tennis JD Bradley, a USPTR-certified pro who has taught at the club since 2004, with a staff of certified teaching professionals. Club manager Cathy Infante and the front desk handle court time and questions. The lobby has a full view of every court, so parents can watch."
-    ],
-    chips: ["Five indoor courts", "Certified pros", "Pee Wee to varsity", "Open seven days"],
-    image: "img/adults.jpg",
-    alt: "Adult players with their racquets at the club"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Rates",
-    title: "Published rates for juniors, lessons and courts.",
-    sub: "From the club's own pricing page and junior flyer.",
-    groups: [
-      { name: "Junior programs", note: "16-week session · $200 deposit reserves a spot · deposits are nonrefundable", rows: [["Pee Wee", "$575"], ["1 hour class", "$645"], ["1½ hour class", "$925"], ["2 hour class", "$1,170"], ["Top Shots", "$1,125"]] },
-      { name: "Private lessons", note: "Certified pros", rows: [["Private lesson", "$130/hr, $65/half hr"], ["Semi-private", "$73 per player"], ["Three players", "$56 per player"], ["Group of four", "$42 per player"]] },
-      { name: "Court rental", note: "Members, per court hour · non-members add $5", rows: [["Weekdays 9am–6pm", "$60"], ["Weekdays 6–9pm", "$75"], ["Weekends 9am–noon", "$70"], ["Weekends noon–close", "$60"]] }
-    ],
-    fine: "Top Shots is $1,000 when a player is also enrolled in an additional 2-hour program at $1,170. Lessons and court times must be cancelled 24 hours ahead. Call (201) 652-1991 to reserve a court."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the club",
-    title: "Everything for the game.",
-    items: [
-      "Five indoor courts", "Climate controlled", "Full-view lobby", "Pro shop", "Racquet demos", "On-site stringing",
-      "Junior programs", "Pee Wee, ages 4+", "Summer program", "Adult clinics", "Leagues and round robins", "Open seven days"
-    ]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Ask about a junior spot"
+  },
 
   book: {
     eyebrow: "Junior inquiries",

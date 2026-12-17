@@ -31,7 +31,7 @@ window.CLUB = {
   },
   fonts: { heading: "Archivo", body: "Inter", headingWeight: 800, headingTrack: "-0.02em" },
 
-  nav: [["Why BHTC", "#services"], ["Programs", "#amenities"], ["Rates", "#pricing"], ["Team", "#about"], ["Book", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "East Brunswick, NJ · 60,000 sq. ft. · Climate-controlled",
@@ -45,71 +45,25 @@ window.CLUB = {
     meta: "1020 Route 18, East Brunswick · (732) 238-1122"
   },
 
-  offer: {
-    label: "New to BHTC?",
-    title: "Start with an evaluation.",
-    sub: "Every new player is evaluated by our Tennis Director, so you land in the right program, whether that's a junior clinic, adult play or a private lesson.",
-    cta: "Request an evaluation"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "What sets BHTC apart",
-    title: "Built to train better, all year.",
-    sub: "Here's what you get at Brunswick Hills, straight from the club.",
-    items: [
-      { title: "60,000 sq. ft., climate-controlled", text: "A fully renovated facility with 7 tennis courts under state-of-the-art LED lighting. Ball machine rentals are available.", meta: "Play in any weather" },
-      { title: "Placed by UTR and evaluation", text: "Most programs are built on players' UTR, plus a tennis evaluation by our Tennis Director, so everyone trains in the right environment.", meta: "UTR 1 to 8+" },
-      { title: "Technogym fitness center", text: "A 1,500 sq. ft. agility training center with Technogym equipment, Kinesis, SKILLMILL, turf space, and MYZONE tracking, coached by certified agility and fitness coaches.", meta: "On court and off" },
-      { title: "Juniors from red ball to green", text: "A progressive ROGY pathway for ages 3-18: shorter courts and slower balls first, then full court. Junior clinics run 6:1, and the Tennis Academy offers full-time or part-time programs.", meta: "6:1 player-to-coach ratio" },
-      { title: "Adult leagues and teams", text: "USTA Leagues, travel teams, ladies and men's leagues, plus adult programs from first-time beginners to competitive players.", meta: "Classes 7 days a week" },
-      { title: "Everything on site", text: "Pro shop with a stringer on site 7 days a week, a healthy snack bar, a study hall, and men's and women's locker rooms.", meta: "Stringing: $25 labor, 24 hr turnaround" }
-    ],
-    gallery: [
-      ["img/hero.jpg", "The indoor courts at Brunswick Hills Tennis Center"],
-      ["img/juniors.jpg", "A junior clinic on court"],
-      ["img/court.jpg", "A player hitting a backhand in front of the BHTC wall"],
-      ["img/fitness.jpg", "Athletes training in the BHTC fitness center"],
-      ["img/coaches.jpg", "BHTC coaches on court"]
-    ]
-  },
+  services: null,
 
   schedule: null,
 
-  about: {
-    eyebrow: "The team",
-    title: "Coaches and a director who know your game.",
-    paragraphs: [
-      "Greg Chilson is the Club Director and Tournament Director. Rene Ramos is Director of High Performance, and Youssef Sherif is Head Tennis Pro, leading a staff of tennis pros that includes Maryna Zhytska, Milo Arguelles, Julie Tringa, Igor Tarasov and Nate Skorjanc.",
-      "BHTC hosts USTA Leagues and UTR events, partners with East Brunswick Racquet Club, home of Rutgers Tennis, and offers a full range of programs for local tennis enthusiasts, from juniors to professional players."
-    ],
-    chips: ["Tennis Director evaluations", "USTA & UTR events", "High Performance track"],
-    image: "img/serve.jpg",
-    alt: "A junior player serving on court at BHTC"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Rates",
-    title: "Courts, lessons and stringing.",
-    sub: "Published rates from the club. Ready to go? Request a time below and the front desk confirms it.",
-    groups: [
-      { name: "Open court", note: "Hourly, or sign up for a season contract", rows: [["Weekdays 6am-3pm", "$40 / hour"], ["Weekdays 3pm-close", "$60 / hour"], ["Weekends 6am-close", "$60 / hour"]] },
-      { name: "Private lessons", note: "Rate depends on the pro; priced per hour or 30 minutes", rows: [["Igor, Guilherme, Dhruveer", "$120 / $65"], ["Maryna, Chuy, Todd, Greg C.", "$130 / $70"], ["Youssef and Greg B.", "$140 / $75"], ["Rene", "$150 / $80"]] },
-      { name: "Good to know", note: "From the club's rate sheets", rows: [["Lesson package", "Buy 10, get 1 free"], ["Racquet stringing (labor)", "$25"], ["Cancellation (courts)", "24 hours"]] }
-    ],
-    fine: "Packages expire 1 year after purchase and can only be used for 1 on 1 sessions. Court cancellations need 24 hours' notice. Card transactions on junior clinics carry a 3.25% processing fee. Pickleball courts are rented only at this time; ask the front desk."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the club",
-    title: "Programs for every age and level.",
-    items: [
-      "7 indoor tennis courts", "Pickleball court rentals", "Junior clinics", "Junior camps", "Tennis Academy", "Homeschool program",
-      "Adult programs", "USTA Leagues", "Private lessons", "Open court play", "Ball machine rentals", "Technogym fitness center",
-      "Pro shop and stringing", "Snack bar", "Study hall", "Locker rooms"
-    ]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Request a time"
+  },
 
   book: {
     eyebrow: "Book your next step",

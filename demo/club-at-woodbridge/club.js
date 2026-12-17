@@ -29,7 +29,7 @@ window.CLUB = {
   },
   fonts: { heading: "Archivo", body: "Inter", headingWeight: 800, headingTrack: "-0.025em" },
 
-  nav: [["Memberships", "#pricing"], ["Fitness", "#services"], ["Amenities", "#amenities"], ["Visit", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Woodbridge, NJ · Sports & fitness center for 40+ years",
@@ -43,69 +43,25 @@ window.CLUB = {
     meta: "585 Main Street, Woodbridge · 732-634-5000"
   },
 
-  offer: {
-    label: "Bring a friend",
-    title: "Free guest passes every month.",
-    sub: "Members can bring one guest, free, on the first Thursday (a female guest) and third Thursday (a male guest) of every month.",
-    cta: "Ask about a tour"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "The fitness center",
-    title: "Everything for your workout, in one place.",
-    sub: "Start with Members 4 Ever: in your first 4-6 weeks you meet a fitness coach three times to build a plan around you.",
-    items: [
-      { title: "Fitness center", text: "21,000 square feet of cardio equipment, strength machines, free weights and functional training areas, with equipment from TechnoGym, Hammer Strength, FreeMotion, StairMaster and Star Trac.", meta: "Open Mon-Fri 5am, Sat-Sun 6:30am" },
-      { title: "Group exercise", text: "Classes for every age and level, including Les Mills Sprint, BodyPump, BodyCombat, BodyStep, BodyBalance, RPM, Zumba, Aqua Tone and senior classes.", meta: "Free for members" },
-      { title: "Personal training", text: "One-on-one, partner or group training with certified trainers (ACE, ACSM, NSCA, NASM). Choose 50-minute or 25-minute sessions.", meta: "Free fitness evaluation for members" },
-      { title: "Track and courts", text: "A new indoor track and basketball courts, plus volleyball, pickleball, racquetball and badminton.", meta: "Newly open" }
-    ],
-    gallery: [
-      ["img/freeweights.jpg", "A rack of dumbbells in the free weight area"],
-      ["img/bodypump.jpg", "A member in a group strength class"],
-      ["img/machines.jpg", "Selectorized strength machines"],
-      ["img/bench.jpg", "Barbell and bench in the strength area"],
-      ["img/members.jpg", "Members gathered after a class"]
-    ]
-  },
+  services: null,
 
   schedule: null,
 
-  about: {
-    eyebrow: "Why members join",
-    title: "More than a gym.",
-    paragraphs: [
-      "For more than 40 years, The Club at Woodbridge has given individuals and families the facilities, programs and personal connections to live healthier, more active lives.",
-      "After your workout, relax in the locker rooms with whirlpools, steam rooms and saunas. Your family can stay active too: Kidsports, childcare, camps, swim lessons and a state-certified preschool run at the same address."
-    ],
-    chips: ["Members 4 Ever coaching", "Heated indoor pool", "Spin studio", "Whirlpool, steam and sauna"],
-    image: "img/training.jpg",
-    alt: "A personal trainer working with a member"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Memberships",
-    title: "Find your membership.",
-    sub: "Membership options for every age. Tell us who it's for and we'll send the details for that membership.",
-    groups: [
-      { name: "Adult", note: "Full access to fitness, aquatics and recreation", rows: [["Adult membership", "Ages 29-59"], ["Young Adult membership", "Ages 18-28"], ["Couples", "Adult membership covers individuals and couples"]] },
-      { name: "Junior & 60+", note: "Options for teens and seniors", rows: [["Junior membership", "Ages 13-17"], ["60+ membership", "Daytime-only or full-use"], ["Junior guests", "Adult members only may bring guests"]] },
-      { name: "Not a member yet", note: "Non-members can join in on classes", rows: [["Group fitness class (drop-in)", "$15"], ["Any 10 classes", "$130"], ["Members", "$0"]] }
-    ],
-    fine: "Membership rates are shared by the membership team. Ballroom Dance is excluded from the 10-class pack. Personal training packages are non-refundable and expire 12 months after purchase. Kidsports memberships (under 13) are separate."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "Included with membership",
-    title: "What you get.",
-    items: [
-      "21,000 sq ft fitness center", "Cardio deck", "Free weights", "Strength machines", "Functional training areas", "Indoor track",
-      "Basketball and volleyball", "Pickleball", "Racquetball and badminton", "30-bike spin studio", "Group exercise classes", "Heated indoor pool",
-      "Whirlpools", "Steam rooms", "Saunas", "Personal training", "Free monthly guest passes", "Barbells Bar & Restaurant", "The Golf Den (TrackMan)", "ClassPass partner"
-    ]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Schedule a tour"
+  },
 
   book: {
     eyebrow: "Next step",

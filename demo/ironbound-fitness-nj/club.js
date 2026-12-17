@@ -36,7 +36,7 @@ window.CLUB = {
   },
   fonts: { heading: "Oswald", body: "Inter", headingWeight: 600, headingTrack: "0.01em", headingCase: "uppercase" },
 
-  nav: [["The gym", "#services"], ["Memberships", "#pricing"], ["Renew", "#book"], ["Visit", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Newark, NJ · Ironbound · Open 7 days",
@@ -51,53 +51,24 @@ window.CLUB = {
     meta: "115 Ferry Street, Newark · 973-732-5088"
   },
 
-  offer: {
-    label: "Already a member?",
-    title: "Renewing is a separate step.",
-    sub: "New members join online above. If you're renewing, contact the front desk and we'll sort it out with you.",
-    cta: "Ask about renewing",
-    url: "#book"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Ironbound Fitness Newark",
-    title: "Real equipment. Real floor.",
-    sub: "Modern gym spaces and cutting-edge equipment for every fitness level, from first-timers to seasoned athletes.",
-    items: [
-      { title: "Cardio floor", text: "Rows of ellipticals and treadmills on a bright, open floor.", meta: "Open 7 days" },
-      { title: "Strength", text: "Racks, benches, plate-loaded gear and a turf strip with power equipment for heavy work.", meta: "Free weights and machines" },
-      { title: "Personal training", text: "Certified, experienced trainers who build personalized programs and give advice.", meta: "Ask us" },
-      { title: "Locker rooms", text: "Locker rooms and shower facilities for members.", meta: "Included" }
-    ],
-    gallery: [
-      ["img/hero.jpg", "Cardio floor at Ironbound Fitness Newark"],
-      ["img/floor.jpg", "Racks and strength equipment on the gym floor"],
-      ["img/turf.jpg", "Power equipment on the turf strip"],
-      ["img/bench.jpg", "Strength station on the rubber floor"]
-    ]
-  },
+  services: null,
 
   schedule: null,
   about: null,
 
-  pricing: {
-    eyebrow: "Join online",
-    title: "New member? Pick a plan.",
-    sub: "Choose your plan and pay on the club's membership page. Plans are listed as the club publishes them; the checkout page shows exact totals.",
-    groups: [
-      { name: "Pay as you go", note: "$30 sign-up fee on all memberships", rows: [["Monthly EFT", "$39.99 / month"], ["Single month", "$60"]] },
-      { name: "Pay in full", note: "$30 sign-up fee on all memberships", rows: [["3 months", "$150"], ["6 months", "$260"], ["1 year", "$399"]] }
-    ],
-    fine: "No group fitness classes at this time. Join button opens the club's online membership page."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the gym",
-    title: "What's inside.",
-    items: ["Cardio", "Free weights", "Strength equipment", "Turf area", "Personal training", "Locker rooms", "Showers", "Open 7 days"]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Plan your visit"
+  },
 
   book: {
     eyebrow: "Visit us",

@@ -34,7 +34,7 @@ window.CLUB = {
   },
   fonts: { heading: "Archivo", body: "Inter", headingWeight: 800, headingTrack: "-0.02em" },
 
-  nav: [["Court times", "#schedule"], ["Lessons & programs", "#services"], ["Rates", "#pricing"], ["Request a court", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Wayne, NJ · Indoor season, late September to late April",
@@ -48,89 +48,25 @@ window.CLUB = {
     meta: "45 Nellis Drive, Wayne Township · (973) 305-4782 in season"
   },
 
-  offer: {
-    label: "2026-2027 season",
-    title: "Now taking reservations.",
-    sub: "Reserve a court by the 28-week season, or ask about the shorter 24-week season. Open court time is by phone: ask about court day and time availability.",
-    cta: "Ask about a time"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Lessons & programs",
-    title: "Everything on court, at a glance.",
-    sub: "Court rental, lessons, junior and adult programs, team tennis and more, each with the details the club publishes.",
-    items: [
-      { title: "Seasonal court time", text: "Reserve a court time by contract for the 28-week season, or the shorter 24-week season. Make-ups are scheduled during the season.", meta: "From $1,440 / 28 weeks" },
-      { title: "Group & private lessons", text: "Tennis group and private lessons are offered in the fall, winter and spring.", meta: "Ask the club for details" },
-      { title: "Junior programs", text: "Bob Bynum's programs: F.L.I.P. Tennis (ages 8-16), High School, Junior Academy, Junior Team Tennis and Seasonal Camps.", meta: "bynumtennis.com · 973-477-3368" },
-      { title: "Adult programs", text: "Adult F.L.I.P. and Senior F.L.I.P. for new or beginner players, Adult Academy, Adult Drill Sessions, Men's Tennis and Adult Special Events.", meta: "bynumtennis.com · 973-477-3368" },
-      { title: "USTA team tennis", text: "Bob Bynum's USTA Team Tennis, listed on the club's site.", meta: "973-477-3368" },
-      { title: "Pro instructor training", text: "The Tennis Dynamics Instructors Academy: a 2-day course on Saturday and Sunday, 9am-12pm and 1pm-4:30pm, in its 33rd year.", meta: "$395 · students $295" },
-      { title: "Racquet stringing", text: "Stringing from Anna & Luke, with over 10 years of experience and a guaranteed 3-day return. Rush orders possible.", meta: "$20 with your string" },
-      { title: "Gift certificates", text: "Give the gift of court time. Certificates are available through the club.", meta: "Call (973) 305-4782" }
-    ],
-    gallery: [
-      ["img/hero.jpg", "Players on the courts under the dome"],
-      ["img/court-2.jpg", "A coach and players warming up with a ball cart"],
-      ["img/court-3.jpg", "A coach on the court, with the blue dome walls behind"],
-      ["img/court-4.jpg", "Players during a session on the indoor courts"],
-      ["img/stringing.jpg", "Racquet and ball, from the club's stringing page"]
-    ]
-  },
+  services: null,
 
-  schedule: {
-    eyebrow: "Court time blocks",
-    title: "See every block and its rate.",
-    sub: "The 2026-2027 member hourly rates for each time block. Which courts are open in a block depends on the season's bookings, so ask and the club will tell you.",
-    dayNote: "These are member hourly rates. Non-member and Gold member rates are in the rates table. For open court days and times, call (973) 305-4782.",
-    days: [
-      { day: "Monday", classes: [["8:30am-5pm", "$56 / hr", "member"], ["5pm-10pm", "$64 / hr", "member"]] },
-      { day: "Tuesday", classes: [["8:30am-5pm", "$56 / hr", "member"], ["5pm-10pm", "$64 / hr", "member"]] },
-      { day: "Wednesday", classes: [["8:30am-5pm", "$56 / hr", "member"], ["5pm-10pm", "$64 / hr", "member"]] },
-      { day: "Thursday", classes: [["8:30am-5pm", "$56 / hr", "member"], ["5pm-10pm", "$64 / hr", "member"]] },
-      { day: "Friday", classes: [["8:30am-5pm", "$56 / hr", "member"], ["5pm-10pm", "$60 / hr", "member"]] },
-      { day: "Saturday", classes: [["8am-9am", "$56 / hr", "member"], ["9am-1pm", "$64 / hr", "member"], ["1pm-5pm", "$60 / hr", "member"], ["5pm-closing", "$56 / hr", "member"]] },
-      { day: "Sunday", classes: [["8am-9am", "$56 / hr", "member"], ["9am-1pm", "$64 / hr", "member"], ["1pm-5pm", "$60 / hr", "member"], ["5pm-closing", "$56 / hr", "member"]] }
-    ]
-  },
+  schedule: null,
 
-  about: {
-    eyebrow: "The club",
-    title: "Indoor tennis, late September to late April.",
-    paragraphs: [
-      "Wayne Indoor Tennis Club is at 45 Nellis Drive in Wayne Township, NJ. The indoor season runs from late September to late April, and the 2026-2027 28-week season begins Monday, September 28, 2026 and ends Thursday, April 22, 2027.",
-      "Dec 24 through Jan 1 is not part of the 28-week season, but court rentals are available if you want to play over the holidays. Thanksgiving is not included either, and make-ups must be scheduled during the season."
-    ],
-    chips: ["28-week season", "24-week option", "Group & private lessons", "Gift certificates"],
-    image: "img/court-3.jpg",
-    alt: "A coach on the court at Wayne Indoor Tennis Club"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "2026-2027 season rates",
-    title: "Season prices and hourly rates.",
-    sub: "Rebuilt from the club's rates flyer. Member, non-member and Gold member hourly rates are all here.",
-    groups: [
-      { name: "28-week season contract", note: "Monday, September 28, 2026 to Thursday, April 22, 2027", rows: [["Mon-Fri 8:30am-5pm", "$1,440"], ["Fri 5pm-10pm", "$1,630"], ["Mon-Thu 5pm-10pm", "$1,720"], ["Sat, Sun & holidays 8am-9am", "$1,440"], ["Sat, Sun & holidays 9am-1pm", "$1,720"], ["Sat, Sun & holidays 1pm-5pm", "$1,630"], ["Sat, Sun & holidays 5pm-closing", "$1,440"]] },
-      { name: "Weekday hourly rates", note: "Member / non-member / Gold member", rows: [["Mon-Fri 8:30am-5pm", "$56 / $60 / $52"], ["Fri 5pm-10pm", "$60 / $67 / $57"], ["Mon-Thu 5pm-10pm", "$64 / $70 / $60"]] },
-      { name: "Weekend & holiday hourly rates", note: "Member / non-member / Gold member", rows: [["8am-9am", "$56 / $60 / $52"], ["9am-1pm", "$64 / $70 / $60"], ["1pm-5pm", "$60 / $67 / $57"], ["5pm-closing", "$56 / $62 / $52"]] },
-      { name: "Nite-Owls", note: "20 weeks", rows: [["Tue/Thu 9-11pm & Sun 6-8pm (11/05 to 4/1/27)", "$630 per person (group)"], ["Same times, single", "$670"], ["Wed 9-11pm & Sat 4-6pm (11/4 to 3/27/27)", "$520"]] },
-      { name: "Court deposit", note: "Sent with your application", rows: [["Deposit per court hour", "$300"], ["Half the balance due", "June 30"], ["Remaining balance due", "First play date"]] },
-      { name: "Extras", note: "Stringing and training", rows: [["Stringing, your string", "$20"], ["Stringing, Hyper G / Solinco special", "$35"], ["Stringing, other nylon and poly", "$40"], ["Pro instructor course", "$395 (students $295)"]] }
-    ],
-    fine: "Gut and premium hybrid strings cost extra. Court rentals are available over the Dec 24 to Jan 1 break, and make-ups lost to closures should be scheduled before the next playing season. In bad weather, call the club to check whether it's open."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the club",
-    title: "What's on offer.",
-    items: [
-      "Indoor courts", "28-week season", "24-week season", "Open court time by phone", "Group lessons", "Private lessons",
-      "Junior programs", "Adult programs", "USTA team tennis", "Nite-Owls late slots", "Racquet stringing", "Gift certificates"
-    ]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Request court time"
+  },
 
   book: {
     eyebrow: "Request court time",

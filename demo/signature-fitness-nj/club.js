@@ -31,7 +31,7 @@ window.CLUB = {
   },
   fonts: { heading: "Barlow Condensed", body: "Inter", headingWeight: 700, headingTrack: "0.01em", headingCase: "uppercase" },
 
-  nav: [["Film & tour", "#watch"], ["Offerings", "#services"], ["Team", "#about"], ["Memberships", "#pricing"]],
+  nav: [],
 
   hero: {
     eyebrow: "Belleville, NJ · Open 24/7",
@@ -45,76 +45,24 @@ window.CLUB = {
     meta: "471 Cortlandt St, Belleville · 973-751-6999"
   },
 
-  offer: {
-    label: "Try CrossFit",
-    title: "Your first CrossFit class is free.",
-    sub: "Beginner or advanced, Signature CrossFit welcomes you. Ask us how to book it.",
-    cta: "Ask about it"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Offerings",
-    title: "Everything under one roof.",
-    sub: "Signature calls itself a fitness resort: fitness, relaxation and recreation in one place.",
-    items: [
-      { title: "Group fitness", text: "Over 60 classes, seven days a week, including Zumba, Yoga, Spinning, HIIT Bootcamps, Circuit Training and Sculpting. Classes are included in your membership.", meta: "Included in membership" },
-      { title: "Signature Restore", text: "A recovery center with a cold plunge, infrared sauna and red light therapy, plus steam rooms and cedar saunas in the locker rooms.", meta: "Cold plunge · Infrared · Red light" },
-      { title: "Yoga & Pilates", text: "A quiet studio just beyond the main floor with Yoga Flow, Hot Pilates, heated and non-heated classes, and sound meditation.", meta: "Heated and non-heated" },
-      { title: "Training", text: "Personal, group and buddy training with certified trainers, plus Signature CrossFit and a Strength + Conditioning Center for performance members.", meta: "Personal · Group · Buddy" }
-    ],
-    gallery: [
-      ["img/hero.jpg", "The boxing area at Signature Fitness"],
-      ["img/yoga.jpg", "Signature Yoga studio"],
-      ["img/lounge.jpg", "The lounge area"],
-      ["img/mural.jpg", "A mural on the gym floor"],
-      ["img/yoga2.jpg", "A member in the yoga studio"]
-    ]
-  },
+  services: null,
 
   schedule: null,
 
-  about: {
-    eyebrow: "Meet the team",
-    title: "Run by people on the floor.",
-    paragraphs: [
-      "Warren Feldman is Owner and CEO. Chris Dinapoli is General Manager and PT Director, and Kenny Reilly is Head Trainer and CrossFit Director.",
-      "The club's trainers and instructors are held to high standards in exercise physiology, nutrition, program design and fitness assessment, working with everyone from athletes to seniors and members getting back into shape."
-    ],
-    chips: ["Personal training", "Group fitness", "CrossFit", "Women's only area"],
-    image: "img/film2.jpg",
-    alt: "A Signature Fitness team member in the club's film"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Memberships",
-    title: "Premium and Performance.",
-    sub: "Membership rates are quoted by the club. Ask the chat or call 973-751-6999.",
-    groups: [
-      { name: "Premium Membership", note: "Gym, classes and amenities", rows: [["Group fitness classes", "Included"], ["Childcare", "$10 / month per child"]] },
-      { name: "Performance Membership", note: "For athletes training in the Strength + Conditioning Center", rows: [["Childcare", "Free"], ["Strength + Conditioning Center", "5,000 sq ft training facility"]] },
-      { name: "Hours", note: "Gym open 24 hours, 7 days a week", rows: [["Childcare, Mon-Fri", "9am-2pm, 4pm-8pm"], ["Childcare, Saturday", "9am-2pm"], ["Childcare, Sunday", "Closed"]] }
-    ],
-    fine: "Childcare is for ages 9 months to 12 years. Membership prices are not listed here; ask the club."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the club",
-    title: "What's inside.",
-    items: [
-      "Open 24/7", "400+ pieces of equipment", "Women's only workout area", "Steam rooms and cedar saunas",
-      "Cold plunge", "Infrared sauna", "Red light therapy", "24/7 juice bar with ready-to-go meals",
-      "Complimentary inBody", "Childcare", "Tanning", "On-site supplement store"
-    ]
-  },
+  amenities: null,
 
-  quotes: {
-    eyebrow: "Members",
-    title: "In their words.",
-    items: [
-      ["Best gym in the area hands down! Friendly staff, very clean and you never have to wait for any equipment.", "Eric T."],
-      ["I live in NYC and this gym is so amazing that I travel to it despite the distance!", "Joel A."],
-      ["Love, Love, Love the Group Fitness classes.", "Eddie C."]
-    ]
+  quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Book a tour"
   },
 
   book: {

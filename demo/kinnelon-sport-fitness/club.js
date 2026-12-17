@@ -33,7 +33,7 @@ window.CLUB = {
   },
   fonts: { heading: "Archivo", body: "Inter", headingWeight: 800, headingTrack: "-0.02em" },
 
-  nav: [["Facility", "#services"], ["Classes", "#amenities"], ["Join", "#pricing"], ["Contact", "#book"]],
+  nav: [],
 
   hero: {
     eyebrow: "Butler, NJ · Indoor pool · Group fitness",
@@ -48,59 +48,25 @@ window.CLUB = {
     meta: "1481 NJ-23 South, Butler · (973) 291-6880"
   },
 
-  offer: {
-    label: "Ready to join?",
-    title: "Start your membership online.",
-    sub: "Pick a plan, set up your profile and pay, all through the club's own online signup.",
-    cta: "Start your membership",
-    url: "https://onlinejoin.abcfitness.com/signup/plan?club=30896"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "The facility",
-    title: "Something for everyone.",
-    sub: "Whether you want a new challenge or just want to get fit and have some fun, the team is here to support you from your first workout to your last.",
-    items: [
-      { title: "Strength and cardio floor", text: "A wide, open floor of machines, free weights and cardio equipment, so there's room to train your way.", meta: "Open early, 7 days" },
-      { title: "Group fitness", text: "Classes for people of all fitness levels: spin, Zumba and yoga.", meta: "Spin · Zumba · Yoga" },
-      { title: "Indoor pool", text: "Did you know we have a pool? Pool training is a low-impact option for building fitness.", meta: "Pool training" },
-      { title: "Personal weight training", text: "Need an extra eye on your fitness journey? Personal training helps you tone and build with a plan.", meta: "Ask the front desk" }
-    ],
-    gallery: [
-      ["img/hero.jpg", "The strength floor at Kinnelon Sport and Fitness Club"],
-      ["img/pool.jpg", "Members in the indoor pool"],
-      ["img/cycling.jpg", "The cycling studio"],
-      ["img/yoga.jpg", "A yoga class in the studio"],
-      ["img/cardio.jpg", "Cardio machines on the gym floor"]
-    ]
-  },
+  services: null,
 
   schedule: null,
 
   about: null,
 
-  pricing: {
-    eyebrow: "Join online",
-    title: "Pick the plan that fits.",
-    sub: "Plans run through the club's own online signup. The front desk can walk you through the options.",
-    groups: [
-      { name: "Paid in full", note: "Pay once for your term", rows: [["1 month", "Online"], ["3 months", "Online"], ["6 months", "Online"], ["13 months", "Online"]] },
-      { name: "Monthly", note: "Online month-to-month membership", rows: [["Payments due", "The 9th of each month"], ["Signup", "Online"]] },
-      { name: "Reduced rates", note: "Visit the club to access these", rows: [["Emergency personnel", "In club"], ["Corporate partners", "In club"], ["Spouse", "In club"], ["Seniors", "In club"]] }
-    ],
-    fine: "Prices are shown when you start signup. Reduced rates are available in person at the club."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "At the club",
-    title: "Train every way you like.",
-    items: [
-      "Strength machines", "Free weights", "Cardio equipment", "Spin classes", "Zumba classes", "Yoga classes",
-      "Pool training", "Personal weight training", "Group fitness", "Online signup", "Open 7 days", "Newsletter and specials"
-    ]
-  },
+  amenities: null,
 
   quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Ask a question"
+  },
 
   book: {
     eyebrow: "Not ready to join yet?",

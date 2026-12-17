@@ -36,7 +36,7 @@ window.CLUB = {
   },
   fonts: { heading: "Barlow", body: "Inter", headingWeight: 800, headingTrack: "0.005em", headingCase: "uppercase" },
 
-  nav: [["Offerings", "#services"], ["Classes", "#schedule"], ["Pickleball", "#about"], ["Pricing", "#pricing"]],
+  nav: [],
 
   hero: {
     eyebrow: "Ramsey, NJ · Fitness, pickleball, swim & kids",
@@ -50,94 +50,24 @@ window.CLUB = {
     meta: "1150 NJ-17, Ramsey · 201-282-5225"
   },
 
-  offer: {
-    label: "Try it first",
-    title: "Request a free day pass.",
-    sub: "Fill in the form and the club sends you a free 1-day pass. Tell us the day and time you'd like to come in.",
-    cta: "Request a pass"
-  },
+  offer: null,
 
-  services: {
-    eyebrow: "Find your program",
-    title: "Six things people come to FFC for.",
-    sub: "Pick what you're here for and jump straight to it. Everything else stays out of the way.",
-    items: [
-      { title: "Gym & group classes", text: "A large cardio and strength floor, plus group fitness from cycle and Hyrox to yoga and H2O Fit.", meta: "See the class schedule" },
-      { title: "Personal training", text: "Customized programs for weight loss, nutrition, functional training, power lifting, sports training and more, with NASM-certified trainers.", meta: "See package prices" },
-      { title: "Indoor pickleball", text: "Five brand new courts with permanent fencing and viewing. Open play, clinics, leagues, socials and private lessons.", meta: "See how to book" },
-      { title: "Swimming", text: "An indoor pool heated to 83 degrees all year. Member swim, lap swimming, aquatic classes and swim lessons from 3 months.", meta: "See lesson pricing" },
-      { title: "Kids' camps", text: "Full-day summer and winter camps, plus kids' swim lessons and junior pickleball clinics.", meta: "See camp pricing" },
-      { title: "Parties & events", text: "Birthday parties with pickleball, pool or both, and adult parties for birthdays, team outings and socials.", meta: "See party packages" }
-    ],
-    gallery: [
-      ["img/pickleball.jpg", "Players on the indoor pickleball courts"],
-      ["img/training.jpg", "A personal trainer working with a client"],
-      ["img/swim.jpg", "A swim lesson in the FFC pool"],
-      ["img/camp.jpg", "Kids at camp"],
-      ["img/party.jpg", "A birthday party at FFC"]
-    ]
-  },
+  services: null,
 
-  schedule: {
-    eyebrow: "Group fitness classes",
-    title: "Classes, seven days a week.",
-    sub: "Cycle, strength, Hyrox, sculpt, yoga and H2O Fit. Premium and Student memberships include unlimited classes; Basic is $7 per class.",
-    days: [
-      { day: "Monday", classes: [["8:30 AM", "Strength", ""], ["9:30 AM", "Cycle", ""], ["6:00 PM", "Circuit Fit", ""], ["6:15 PM", "Hatha-Vin Yoga Fusion", ""]] },
-      { day: "Tuesday", classes: [["7:00 AM", "Built for Hyrox", ""], ["8:30 AM", "Body Blast", ""], ["9:30 AM", "Functional Mobility", ""], ["6:00 PM", "Cycle", ""], ["6:00 PM", "Sculpt", ""]] },
-      { day: "Wednesday", classes: [["8:30 AM", "Halo Sculpt", ""], ["9:30 AM", "Sculpt & Move", ""], ["6:00 PM", "Built for Hyrox", ""], ["6:30 PM", "Flow Stretch Yoga", ""]] },
-      { day: "Thursday", classes: [["6:00 AM", "Sunrise Yoga", ""], ["8:30 AM", "Stacked", ""], ["9:30 AM", "Core & Restore Yoga", ""], ["6:00 PM", "Cardio Kickbox & Sculpt", ""], ["6:30 PM", "H2O Fit", ""]] },
-      { day: "Friday", classes: [["8:30 AM", "Power Fusion", ""], ["9:30 AM", "Cycle", ""]] },
-      { day: "Saturday", classes: [["8:30 AM", "Total Body Pump", ""], ["9:30 AM", "Cycle", ""], ["10:00 AM", "Halo Sculpt", ""]] },
-      { day: "Sunday", classes: [["8:30 AM", "Cycle", ""], ["9:30 AM", "Burn", ""], ["10:30 AM", "Flow Stretch Yoga", ""]] }
-    ]
-  },
+  schedule: null,
 
-  about: {
-    eyebrow: "Indoor pickleball",
-    title: "Five indoor courts, bookable online.",
-    paragraphs: [
-      "Five brand new courts with permanent fencing and viewing. Programs include open play, contract time (18 or 36 weeks), group classes and clinics, socials and tournaments, leagues, and private and semi-private lessons.",
-      "Courts are booked through CourtReserve: create an account, choose Single, Gym + Pickleball or Guest, and reserve. An individual pickleball membership is $200 a year with 10% to 25% off pickleball programs and courts bookable up to 14 days ahead. Guests are $0 and can book up to 2 days ahead.",
-      "Programming Head Coach Steven Loscher is a certified PPR instructor with eight years of teaching experience, and Jake Weisz is a PPR Level 2 coach."
-    ],
-    chips: ["Open play", "Leagues", "Clinics", "Private lessons", "Junior clinics"],
-    image: "img/pickleball2.jpg",
-    alt: "A player mid-swing on an FFC pickleball court"
-  },
+  about: null,
 
-  pricing: {
-    eyebrow: "Prices by program",
-    title: "What each one costs.",
-    sub: "Each offering has its own prices, listed here as the club publishes them.",
-    groups: [
-      { name: "Gym memberships", note: "Monthly rates and enrollment are confirmed by the club", rows: [["Basic", "Gym, pool, $7 per class"], ["Premium", "Unlimited classes, pickleball discount"], ["Premier Gold", "Adds unlimited guest passes"], ["Student (ages 18–24)", "Month to month"]] },
-      { name: "Personal training", note: "NASM-certified trainers · packages", rows: [["45 min, 1 session", "$100"], ["45 min, 4 sessions", "$380"], ["45 min, 8 sessions", "$720"], ["60 min, 1 session", "$125"], ["60 min, 4 sessions", "$480"], ["60 min, 8 sessions", "$920"]] },
-      { name: "Pickleball", note: "Booked through CourtReserve", rows: [["Individual membership", "$200 / year"], ["Guest (non-member)", "$0"], ["Member discount", "10%–25% off programs"]] },
-      { name: "Swim lessons", note: "Ongoing weekly lessons from 3 months, taught by The Swim Station", rows: [["1 class a week", "$42"], ["2 classes a week", "$79.80"], ["Tuition processed", "1st of each month"]] },
-      { name: "Summer day camp 2027", note: "Fountain Ridge Day Camp · ages 5 through 6th grade", rows: [["First child", "$579 / week"], ["Second child", "$569 / week"], ["Early drop-off or late pick-up", "$20 / session"]] },
-      { name: "Birthday parties", note: "Instructor-led · the birthday star is free", rows: [["Mini Paddle Party (14 guests)", "$675"], ["Mini Splash Bash (14 guests)", "$650"], ["Splash & Paddle (14 guests)", "$750"], ["Each additional child", "+$20"]] }
-    ],
-    fine: "A $75 one-time annual maintenance fee applies to gym memberships. Guests may buy group class access for $7 per class. Premium memberships include 10% off spa services."
-  },
+  pricing: null,
 
-  amenities: {
-    eyebrow: "Also at FFC",
-    title: "The rest of the club.",
-    items: [
-      "Cardio & strength floor", "Group fitness classes", "Five indoor pickleball courts", "Heated indoor pool",
-      "Steam & sauna", "Locker rooms & showers", "Personal training", "Summer & winter camps",
-      "Birthday parties", "Adult parties & events", "Club app for check-in & classes", "Red light therapy at The Fountain Spa"
-    ]
-  },
+  amenities: null,
 
-  quotes: {
-    eyebrow: "From the club's site",
-    title: "What members say.",
-    items: [
-      ["Spacious facility with great amenities (new pickleball courts, nice gym area, a clean and heated pool, sauna and steam room with plenty of showers and lockers), and most importantly, super friendly and helpful staff.", "Jacquelyn Egan"],
-      ["The pickleball courts at FFC are fantastic! I love being able to play indoors regardless of the weather. The facility is clean, organized, and has a great community feel.", "Robert Anderson"]
-    ]
+  quotes: null,
+
+  lite: {
+    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
+    formTitle: "Request a free day pass"
   },
 
   book: {
