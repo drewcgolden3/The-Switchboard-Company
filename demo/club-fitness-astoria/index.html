@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Club Fitness NY · Switchboard demo</title>
+<meta name="description" content="A live demo of Club Fitness NY with Switchboard running: instant answers, automatic follow-up, and every lead in one place.">
+<meta property="og:title" content="Club Fitness NY, with Switchboard running">
+<meta property="og:description" content="Ask the chat a question or book a tour, then see what happens behind the scenes.">
+<meta property="og:image" content="https://switchboardcompany.com/demo/club-fitness-astoria/img/hero.jpg">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/demo.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="club.js"></script>
+<script src="../assets/demo.js"></script>
+<script>
+/* Quick booking paths, the photo tour and the trainers. */
+(function () {
+  function add(id, where, html) { document.getElementById(id).insertAdjacentHTML(where, html); }
+
+  var paths = [
+    ["A tour of the club", "Book a tour", "See all four floors"],
+    ["Spin or group classes", "Try a class", "Spin, Bootcamp, HIIT, Yoga"],
+    ["Personal training", "Meet a trainer", "Start one on one"],
+    ["Membership for my family or household", "Joining as a family", "Ask for your household"]
+  ];
+  document.querySelector(".hero").insertAdjacentHTML("afterend",
+    '<div class="paths"><div class="wrap">' + paths.map(function (p) {
+      return '<a href="#book" data-interest="' + p[0] + '"><b>' + p[1] + '</b><span>' + p[2] + '</span></a>';
+    }).join("") + '</div></div>');
+  document.querySelector(".paths").addEventListener("click", function (e) {
+    var a = e.target.closest("a[data-interest]");
+    var sel = document.querySelector("#leadform select");
+    if (a && sel) sel.value = a.getAttribute("data-interest");
+  });
+
+  add("services", "beforebegin",
+    '<section class="club" id="club"><div class="wrap">' +
+      '<div class="club__head"><h2>Inside the club</h2><p>Bright lifting floor, quiet locker rooms, a sauna and a place to sit down afterward.</p></div>' +
+      '<div class="club__grid">' +
+        '<img class="c1" src="img/floor.jpg" alt="Rows of strength machines on the main floor" loading="lazy">' +
+        '<img class="c2" src="img/lockers.jpg" alt="A wood-panelled locker room with a bench" loading="lazy">' +
+        '<img class="c3" src="img/sauna.jpg" alt="The wood sauna with tiered benches" loading="lazy">' +
+        '<img class="c4" src="img/lounge.jpg" alt="A lounge with a sofa, armchair and television" loading="lazy">' +
+      '</div></div></section>');
+
+  var team = [
+    ["freddy", "Freddy Munoz", "Strength and conditioning, TRX"],
+    ["susanne", "Susanne", "Women’s coaching, NASM"],
+    ["maritza", "Maritza Marquez", "Form and technique"],
+    ["leo", "Leonardo Oliveira", "Strength and indoor cycling"],
+    ["lauren", "Lauren Moy", "Personal training and nutrition"]
+  ];
+  add("about", "beforebegin",
+    '<section class="team" id="trainers"><div class="wrap">' +
+      '<div class="club__head"><h2>Meet the trainers</h2><p><a href="#book" data-pt>Ask about training with one of them</a></p></div>' +
+      '<div class="team__grid">' + team.map(function (t) {
+        return '<figure><img src="img/' + t[0] + '.jpg" alt="' + t[1] + '" loading="lazy"><figcaption><b>' + t[1] + '</b><span>' + t[2] + '</span></figcaption></figure>';
+      }).join("") + '</div></div></section>');
+  document.querySelector("[data-pt]").addEventListener("click", function () {
+    var sel = document.querySelector("#leadform select");
+    if (sel) sel.value = "Personal training";
+  });
+
+  if (location.hash) { var t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
+})();
+</script>
+</body>
+</html>
