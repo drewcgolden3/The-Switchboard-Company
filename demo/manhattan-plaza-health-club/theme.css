@@ -1,0 +1,118 @@
+/* MPHC: their own black-and-white photography with one orange, and the
+   Michroma type their site uses. Square edges, rules instead of cards. */
+:root { --heading: "Michroma", "Archivo", sans-serif; --body: "Archivo", "Helvetica Neue", Arial, sans-serif; --heading-weight: 400; --heading-track: -0.02em; --radius: 0px; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+section[id] { scroll-margin-top: var(--ribbon-h); }
+.wrap { width: min(1200px, 100% - 40px); }
+.btn { border-radius: 0; padding: 15px 24px; }
+.btn:hover { transform: none; box-shadow: none; }
+.btn--ghost { box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn--ghost:hover { background: var(--ink); color: #fff; }
+.eyebrow { color: var(--ink); letter-spacing: .02em; text-transform: none; font-size: 14px; display: flex; align-items: center; gap: 12px; }
+.eyebrow::before { content: ""; width: 34px; height: 4px; background: var(--accent); flex: none; }
+
+.nav { border-bottom: 1px solid var(--ink); }
+.nav__logo img { height: 42px; }
+.nav__links { font-size: 14.5px; font-weight: 500; color: var(--ink); }
+.nav .btn { padding: 11px 18px; }
+@media (max-width: 1000px) { .nav__links a:not(.btn) { display: none; } }
+@media (max-width: 520px) { .nav__logo img { height: 36px; } }
+
+/* Hero: the pool runs edge to edge, the words sit under it on white. */
+.hero { color: var(--ink); display: flex; flex-direction: column; }
+.hero::after { display: none; }
+.hero__img { position: static; height: clamp(280px, 43vh, 520px); border-bottom: 8px solid var(--accent); }
+.hero .wrap { padding-block: clamp(36px, 5vw, 64px); }
+.hero__copy { max-width: none; display: grid; grid-template-columns: 1.35fr 1fr; column-gap: 64px; align-content: start; }
+.hero .eyebrow { color: var(--ink); opacity: 1; grid-column: 1 / -1; margin-bottom: 18px; }
+.hero h1 { grid-column: 1; grid-row: 2 / span 3; margin: 0; font-size: clamp(27px, 3.9vw, 48px); line-height: 1.22; }
+.hero p { grid-column: 2; margin: 0 0 24px; color: var(--ink-2); max-width: none; font-size: 17px; }
+.hero__actions { grid-column: 2; }
+.hero .btn--ghost { color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.hero .btn--ghost:hover { color: #fff; }
+.hero__meta { grid-column: 2; color: var(--ink-3); margin-top: 18px; }
+@media (max-width: 860px) {
+  .hero__copy { display: block; }
+  .hero h1 { margin-bottom: 18px; }
+  .hero__img { height: 300px; }
+  .hero .wrap { padding-top: 32px; }
+}
+
+.offer { background: var(--accent); color: var(--ink); }
+.offer .wrap { padding-block: 30px; }
+.offer__label { display: none; }
+.offer__title { font: 400 clamp(19px, 2.4vw, 28px)/1.35 var(--heading); letter-spacing: -.02em; }
+.offer__sub { color: var(--ink); margin-top: 6px; font-size: 15.5px; }
+.offer .btn { background: var(--ink); color: #fff; }
+
+section.block { padding-block: clamp(60px, 8vw, 104px); }
+.block__head { max-width: 760px; }
+.block__head h2 { font-size: clamp(23px, 3vw, 36px); margin-top: 18px; }
+.block__head p:empty { display: none; }
+
+/* Facilities: ruled list, two across. */
+#services { padding-bottom: 0; }
+.services { grid-template-columns: 1fr 1fr; gap: 0 64px; }
+.service { background: none; border: 0; border-top: 1px solid var(--ink); padding: 24px 0 34px; display: grid; grid-template-columns: 190px 1fr; gap: 20px; }
+.service h3 { font-size: 15px; line-height: 1.5; }
+.service p { margin: 0; font-size: 16px; line-height: 1.6; }
+@media (max-width: 900px) { .services { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .service { grid-template-columns: 1fr; gap: 8px; padding-bottom: 24px; } }
+
+/* Their water campaign, full bleed on black. */
+.gallery { width: 100vw; margin: 56px 0 0 calc(50% - 50vw); gap: 4px; background: #000; grid-template-columns: 1.7fr 1fr 1fr; grid-auto-rows: clamp(220px, 24vw, 360px); }
+.gallery figure:hover img { transform: none; }
+.gallery figure:nth-child(2) img, .gallery figure:nth-child(3) img { object-position: 50% 30%; }
+@media (max-width: 720px) { .gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 210px; margin-top: 32px; } .gallery figure:first-child { grid-column: span 2; grid-row: span 1; } }
+
+/* Hours board. */
+#schedule { background: #0b0b0b; color: #fff; }
+#schedule .eyebrow { color: #fff; }
+#schedule .block__head p { color: #bdbdbd; }
+.sched { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 48px; }
+.day, .day.today { background: none; border: 0; border-top: 4px solid var(--accent); box-shadow: none; padding: 20px 0 0; }
+.day h3 { font: 400 15px/1.5 var(--heading); text-transform: none; letter-spacing: 0; color: #fff; }
+.day ul { margin-top: 14px; }
+.day li { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid #333; padding: 12px 0; }
+.day li b { font-weight: 500; }
+.day li span { color: #c4c4c4; font-size: 14.5px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 900px) { .sched { grid-template-columns: 1fr; gap: 36px; } }
+
+.split { align-items: start; }
+.split__img { aspect-ratio: 4 / 3; }
+.split h2 { font-size: clamp(23px, 2.8vw, 32px) !important; margin-top: 18px !important; }
+.creds { display: block; margin-top: 28px; }
+.creds li { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 11px 0; font-size: 15px; color: var(--ink); font-weight: 600; }
+
+.pricing#pricing { background: var(--soft); }
+.price-groups { grid-template-columns: 1.4fr 1fr; gap: 24px; }
+.price-group { border: 0; border-top: 8px solid var(--ink); padding: 28px 28px 14px; }
+.price-group:first-child { border-top-color: var(--accent); }
+.price-group h3 { font-size: 18px; }
+.price-rows li { gap: 16px; align-items: baseline; font-size: 16px; padding: 15px 0; }
+.price-rows li b { font: 400 18px/1.3 var(--heading); white-space: nowrap; }
+.price-group:first-child .price-rows li:first-child b { font-size: clamp(30px, 4vw, 46px); }
+@media (max-width: 760px) { .price-groups { grid-template-columns: 1fr; } .price-group { padding-inline: 20px; } }
+
+/* Small group, beside the whirlpool photo. */
+#amenities .wrap { display: grid; grid-template-columns: 1fr 1fr; column-gap: 72px; align-content: center; }
+#amenities .wrap::after { content: ""; grid-column: 2; grid-row: 1 / span 2; min-height: 340px; background: url(img/whirlpool.jpg) center / cover; }
+#amenities .block__head { margin-bottom: 28px; }
+.amen { columns: 1; grid-column: 1; }
+.amen li { padding: 16px 0; border-top-color: var(--ink); color: var(--ink); }
+.amen li::before { display: none; }
+@media (max-width: 860px) { #amenities .wrap { grid-template-columns: 1fr; } #amenities .wrap::after { grid-column: 1; grid-row: auto; min-height: 260px; margin-top: 28px; } }
+
+.book { background: var(--accent); color: var(--ink); }
+.book .eyebrow { color: var(--ink); opacity: 1; }
+.book .eyebrow::before { background: var(--ink); }
+.book .block__head p { color: var(--ink); }
+.contact-list span { opacity: 1; font-size: 13.5px; letter-spacing: 0; text-transform: none; font-weight: 700; }
+.form h3 { font-size: 18px; }
+.field input, .field select { border-radius: 0; }
+.field input:focus, .field select:focus { border-color: var(--ink); }
+.form .btn { background: var(--ink); color: #fff; }
+
+.foot { background: #0b0b0b; color: #a8a8a8; border: 0; }
+.chat__head, .chat-tip { border-radius: 0; }
+@media (max-width: 520px) { .ribbon__mark { display: none; } .ribbon__text { font-size: 12px; } .ribbon__btn { font-size: 12px; padding: 7px 11px; } }
