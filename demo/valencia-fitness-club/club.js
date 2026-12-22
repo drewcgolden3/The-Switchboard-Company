@@ -1,8 +1,8 @@
 /* Valencia Fitness Club, 1319 Hempstead Turnpike, Elmont, NY 11003. One location.
    Facts from valenciafitnessclub.com (home, services, articles, news, contact),
    checked 2026-12-22. No hours are published (the Hours page says "under
-   construction"). The $19 join special and day pass are posted with a
-   12/31/2026 expiry, so re-check them in the new year. Photos and logo are the
+   construction"). No prices are shown: the posted join special and day pass
+   rates expire 12/31/2026. Photos and logo are the
    club's own. Don't add claims that aren't on the site. */
 window.CLUB = {
   slug: "valencia-fitness-club",
@@ -41,9 +41,9 @@ window.CLUB = {
   },
 
   offer: {
-    label: "Membership special",
-    title: "Join for $19.",
-    sub: "Then $45 a month on a 6 or 12 month membership. No hidden fees.",
+    label: "Membership",
+    title: "No hidden fees.",
+    sub: "Pay as you go, or choose a 6 or 12 month membership.",
     cta: "Ask about joining"
   },
 
@@ -84,14 +84,14 @@ window.CLUB = {
 
   pricing: {
     eyebrow: "Memberships",
-    title: "Simple pricing. No hidden fees.",
+    title: "Simple options. No hidden fees.",
     sub: "No maintenance fees and no upgrade fees. Pay as you go, or choose a 6 or 12 month contract.",
     groups: [
-      { name: "12 month", note: "Join special", rows: [["Monthly", "$45"], ["To join", "$19"], ["Maintenance fee", "$0"]] },
-      { name: "6 month", note: "Join special", rows: [["Monthly", "$45"], ["To join", "$19"], ["Maintenance fee", "$0"]] },
-      { name: "Day pass", note: "Cash discount price", rows: [["One day", "$15"], ["Two days in a row", "$20"], ["Ages", "18 and up"]] }
+      { name: "12 month", note: "Ask for the current rate", rows: [["Maintenance fee", "$0"], ["Upgrade fee", "$0"]] },
+      { name: "6 month", note: "Ask for the current rate", rows: [["Maintenance fee", "$0"], ["Upgrade fee", "$0"]] },
+      { name: "Day pass", note: "Ask at the front desk", rows: [["Ages", "18 and up"], ["ID", "Required"]] }
     ],
-    fine: "Day passes are for local residents 18 and over with ID. Two-day passes are paid up front. Join on the day your pass expires and the fee goes toward your membership. Ask the front desk about pay-as-you-go rates and to confirm current specials."
+    fine: "Day passes are for local residents 18 and over with ID. Ask the front desk about current rates and pay-as-you-go."
   },
 
   amenities: {
@@ -107,7 +107,7 @@ window.CLUB = {
     title: "Come in for a tour.",
     sub: "Tell us what you're after and the Valencia team will get back to you.",
     formTitle: "Ask about membership",
-    interests: ["Membership", "$19 join special", "Day pass", "Personal training", "Weight management", "Tour of the gym"],
+    interests: ["Membership", "Day pass", "Personal training", "Weight management", "Tour of the gym"],
     submit: "Send inquiry"
   },
 
@@ -125,14 +125,15 @@ window.CLUB = {
     done: "Got it, {first}! I've passed this to the Valencia team and you'll hear back shortly. Anything else I can help with?",
     faqs: [
       { topic: "Membership pricing", keys: ["membership", "join", "member", "how much", "price", "cost", "monthly", "per month", "sign up", "rates", "special"],
-        a: "The current special is $19 to join, then $45 a month on a 6 month or 12 month membership, with no hidden fees. There's also a pay-as-you-go option; the front desk can give you that rate.",
-        follow: "Are there contracts?" },
+        a: "You can pay as you go, or choose a 6 month or 12 month membership, with no hidden fees. I'd rather have the front desk give you today's rate. What's your name?",
+        capture: true },
       { topic: "Contracts", weight: 3, keys: ["contract", "commitment", "month to month", "month-to-month", "pay as you go", "cancel"],
         a: "No contract is required. You can pay as you go, or choose a 6 or 12 month contract if you want one." },
       { topic: "Fees", weight: 3, keys: ["hidden fee", "maintenance fee", "upgrade fee", "annual fee", "extra fee"],
         a: "No hidden fees, no maintenance fees and no upgrade fees." },
       { topic: "Day pass", weight: 3, keys: ["day pass", "one day", "1 day", "drop in", "drop-in", "guest", "two day", "visiting"],
-        a: "A one day pass is $15 (cash discount price). Pay $5 more, $20 up front, for a second day in a row. You need to live locally, have ID and be at least 18. Join on the day your pass expires and the fee goes toward your membership." },
+        a: "Yes, there's a day pass. You need to live locally, have ID and be at least 18. I'd rather have the front desk give you today's price. What's your name?",
+        capture: true },
       { topic: "Age", weight: 3, keys: ["how old", "age limit", "minimum age", "teen", "under 18", "years old"],
         a: "Day passes require you to be at least 18. For membership age rules, I'd rather have the front desk answer. What's your name?",
         capture: true },
@@ -165,7 +166,7 @@ window.CLUB = {
   },
 
   bts: {
-    sampleTopic: "$19 join special",
+    sampleTopic: "Membership",
     recentLeads: [["Marisol Quintero", "Website chat · Day pass", "Booked"], ["Devon Pryce", "Website form · Membership", "Joined"]],
     reply: {
       subject: "Thanks for reaching out, {first}!",
@@ -173,10 +174,10 @@ window.CLUB = {
     },
     followups: [
       ["Day 1", "“Still thinking it over, {first}? Come see both floors for yourself.”"],
-      ["Day 3", "“Want to try a workout first? A one day pass is $15.”"],
+      ["Day 3", "“Want to try a workout first? Ask us about a day pass.”"],
       ["Day 7", "“No contract required and no hidden fees. Want us to get you set up?”"]
     ],
-    report: [["40", "new enquiries"], ["17", "came in for a visit"], ["7", "new members"], ["$315", "in new monthly dues (7 members at $45)"]],
+    report: [["40", "new enquiries"], ["17", "came in for a visit"], ["7", "new members"], ["24/7", "instant replies to inquiries"]],
     cta: {
       title: "Want this running at Valencia?",
       text: "Switchboard answers questions in seconds, day or night, captures every lead, and follows up until they come in.",
