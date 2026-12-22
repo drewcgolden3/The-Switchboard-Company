@@ -1,0 +1,90 @@
+/* MAC Fitness look: the logo's blue and red, heavy italic condensed headlines. */
+:root { --radius: 4px; --blue: #06408c; --navy: #0b1a33; }
+h1, .block__head h2, .split h2, .offer__title, .price-group h3 { font-style: italic; }
+.btn { border-radius: 3px; font-family: var(--heading); font-style: italic; font-weight: 700; text-transform: uppercase; font-size: 17px; letter-spacing: .03em; }
+
+.nav { border-bottom: 4px solid var(--blue); }
+.nav__logo img { height: 48px; }
+.nav__links { font-weight: 600; color: var(--ink); }
+
+/* Split hero keeps the club's gym-floor photo sharp */
+.hero { background: var(--navy); }
+.hero::after { display: none; }
+.hero__img { left: 46%; z-index: 0; clip-path: polygon(13% 0, 100% 0, 100% 100%, 0 100%); }
+.hero::before { content: ""; position: absolute; top: 0; bottom: 0; left: 46%; width: 15%; background: var(--accent); clip-path: polygon(47% 0, 53% 0, 6% 100%, 0 100%); z-index: 1; }
+.hero .wrap { position: relative; z-index: 2; padding-block: clamp(64px, 7vw, 100px); min-height: 560px; display: flex; align-items: center; }
+.hero__copy { max-width: 440px; }
+.hero h1 { font-size: clamp(48px, 6vw, 76px); line-height: .95; margin-top: 14px; }
+.hero p { max-width: 420px; }
+.hero .eyebrow { opacity: 1; color: #ff8593; }
+
+.offer { background: var(--blue); }
+.offer__title { font-size: 30px; font-weight: 800; text-transform: uppercase; }
+.offer__label { opacity: .85; }
+.offer__sub { color: rgba(255,255,255,.85); }
+.offer .btn { color: var(--blue); }
+
+.eyebrow { font-size: 13px; }
+.block__head h2, .split h2 { font-size: clamp(40px, 5vw, 60px) !important; line-height: .98; }
+
+/* Training: a ruled list, not boxed cards */
+.services { grid-template-columns: repeat(3, 1fr); gap: 40px 36px; }
+.service { background: none; border: 0; border-top: 3px solid var(--navy); border-radius: 0; padding: 18px 0 0; display: flex; flex-direction: column; }
+.service h3 { font-size: 30px; }
+.service p { margin-bottom: 14px; }
+.service__k { margin-top: auto; color: var(--accent); letter-spacing: .08em; }
+@media (max-width: 860px) { .services { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .services { grid-template-columns: 1fr; gap: 28px; } }
+
+.gallery { grid-template-columns: 1.7fr 1fr 1fr; grid-auto-rows: 380px; gap: 8px; margin-top: 56px; }
+.gallery figure:first-child { grid-row: auto; }
+.gallery figure:nth-child(3) img { object-position: 50% 30%; }
+@media (max-width: 720px) { .gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 220px; } .gallery figure:first-child { grid-column: span 2; grid-row: auto; } }
+
+/* Schedule board */
+#schedule { background: var(--navy); color: #fff; }
+#schedule .eyebrow { color: #ff8593; }
+#schedule .block__head p { color: rgba(255,255,255,.75); }
+.sched { grid-template-columns: repeat(4, 1fr); gap: 2px; }
+.day { border: 0; border-radius: 0; color: var(--ink); padding: 18px 18px 10px; }
+.day h3, .day.today h3 { font: italic 800 26px/1 var(--heading); letter-spacing: .01em; color: var(--blue); padding-bottom: 6px; }
+.day.today { box-shadow: inset 0 5px 0 var(--accent); }
+.day li { border-color: var(--line); }
+.day li b { line-height: 1.3; }
+.day li span { color: var(--ink-2); }
+.sched::after { content: "Silver Sneakers: Monday, Wednesday and Friday at 11:20am"; background: var(--accent); color: #fff; font: italic 800 34px/1.02 var(--heading); text-transform: uppercase; padding: 22px; display: flex; align-items: flex-end; }
+@media (max-width: 960px) { .sched { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .sched { grid-template-columns: 1fr; } .sched::after { font-size: 28px; } }
+
+.split__img { border-radius: 0; box-shadow: -14px 14px 0 var(--blue); }
+.about__text p:first-child { font-size: 20px; line-height: 1.5; color: var(--ink); }
+.creds li { border-radius: 2px; background: var(--soft); border: 0; font-weight: 600; }
+
+#pricing { background: var(--soft); }
+.price-groups { align-items: start; }
+.price-group { border: 0; border-top: 6px solid var(--blue); border-radius: 0; }
+.price-group:nth-child(2) { border-top-color: var(--accent); }
+.price-group h3 { font-size: 36px; }
+.price-rows li:first-child b { font: italic 800 34px/1 var(--heading); }
+.price-rows li { align-items: baseline; }
+
+.book { background: var(--blue); }
+.form { border-radius: 4px; }
+.field input, .field select { border-radius: 3px; }
+.form h3 { font-size: 32px; font-style: italic; }
+@media (max-width: 640px) { .split__img { box-shadow: -8px 8px 0 var(--blue); } .offer__title { font-size: 26px; } }
+
+@media (max-width: 760px) {
+  .hero__img { position: relative; inset: auto; height: 260px; clip-path: none; }
+  .hero::before { display: none; }
+  .hero__img { border-bottom: 5px solid var(--accent); }
+  .hero .wrap { min-height: 0; padding-block: 34px 44px; }
+  .hero h1 { font-size: 48px; }
+}
+.block__head { max-width: 780px; }
+.block__head p { max-width: 600px; }
+.block__head h2, .split h2 { text-wrap: balance; }
+.book .block__head h2 { font-size: clamp(40px, 4.4vw, 54px) !important; }
+.hero__copy { max-width: 470px; }
+@media (min-width: 761px) { .hero h1 { font-size: clamp(46px, 5.4vw, 70px); } }
+@media (max-width: 600px) { .day li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 7px 0; } .day li span { text-align: right; } .day { padding: 14px 16px 6px; } }
