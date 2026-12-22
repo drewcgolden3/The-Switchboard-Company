@@ -1,0 +1,61 @@
+/* LI Health Racquet: the logo's serif and blue on deep navy, quiet and airy. */
+:root { --radius: 6px; --navy: #0f1f33; --sky: #8fc3ee; }
+h1, h2, h3, .offer__title { font-family: var(--heading); font-weight: 500; }
+.btn { border-radius: 999px; font-weight: 700; letter-spacing: .01em; }
+.nav__logo img { height: 58px; }
+.nav__links { font-weight: 600; }
+
+.hero::after { background: linear-gradient(90deg, rgba(9,20,36,.92) 0%, rgba(9,20,36,.72) 45%, rgba(9,20,36,.15) 100%); }
+.hero .wrap { padding-block: clamp(96px, 11vw, 160px); }
+.hero__copy { max-width: 620px; }
+.hero h1 { font-size: clamp(44px, 6.4vw, 82px); line-height: 1; letter-spacing: -.015em; }
+.hero .eyebrow { color: var(--sky); opacity: 1; }
+
+.offer { background: var(--navy); }
+.offer__title { font-size: 30px; }
+.offer__label { color: var(--sky); opacity: 1; }
+
+.block__head { max-width: 720px; }
+.block__head h2, .split h2 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.04; text-wrap: balance; }
+
+.services { grid-template-columns: repeat(3, 1fr); gap: 44px 40px; }
+.service { background: none; border: 0; border-top: 1px solid var(--navy); border-radius: 0; padding: 22px 0 0; display: flex; flex-direction: column; }
+.service h3 { font-size: 30px; }
+.service p { margin-bottom: 16px; }
+.service__k { margin-top: auto; color: var(--accent); }
+.gallery { grid-template-columns: repeat(12, 1fr); grid-auto-rows: 320px; gap: 10px; margin-top: 64px; }
+.gallery figure, .gallery figure:first-child { grid-row: auto; grid-column: span 4; }
+.gallery figure:first-child, .gallery figure:nth-child(5) { grid-column: span 7; }
+.gallery figure:nth-child(2), .gallery figure:nth-child(6) { grid-column: span 5; }
+.gallery figure:nth-child(3), .gallery figure:nth-child(4) { grid-column: span 6; }
+
+#schedule { background: var(--navy); color: #fff; }
+#schedule .eyebrow { color: var(--sky); }
+#schedule .block__head p { color: rgba(255,255,255,.72); }
+.sched { grid-template-columns: repeat(4, 1fr); gap: 10px; align-items: start; }
+.day { border: 0; color: var(--ink); padding: 18px 18px 8px; }
+.day h3 { font: 500 24px/1.1 var(--heading); text-transform: none; letter-spacing: 0; }
+.day li { padding: 7px 0; font-size: 13.5px; line-height: 1.35; }
+.day li span { font-size: 12.5px; }
+.sched::after { content: "Spin starts at 5:15am. The pool, sauna and steam room are waiting after."; display: flex; align-items: flex-end; min-height: 220px; padding: 24px; border-radius: var(--radius); background: var(--accent); color: #fff; font: 500 30px/1.12 var(--heading); }
+
+.about__text p:first-child { font-size: 20px; line-height: 1.55; color: var(--ink); }
+.split__img { border-radius: var(--radius); }
+#pricing { background: var(--soft); }
+.price-groups { align-items: start; }
+.price-group { border: 0; border-top: 3px solid var(--accent); }
+.price-group h3 { font-size: 30px; }
+.price-rows li { align-items: baseline; gap: 14px; }
+.price-rows li b { text-align: right; }
+.amen li::before { border-radius: 50%; width: 7px; height: 7px; top: 19px; }
+.book { background: var(--navy); }
+.form h3 { font-size: 32px; }
+
+@media (max-width: 1000px) { .sched { grid-template-columns: 1fr 1fr; } .services { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 720px) {
+  .services, .sched { grid-template-columns: 1fr; }
+  .gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 180px; }
+  .gallery figure:nth-child(n) { grid-column: span 1; }
+  .nav__logo img { height: 44px; }
+  .hero::after { background: rgba(9,20,36,.76); }
+}

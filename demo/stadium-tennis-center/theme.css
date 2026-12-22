@@ -1,0 +1,77 @@
+/* Stadium Tennis Center: the logo's deep blue, tennis-ball lime, open editorial layout. */
+:root { --radius: 14px; --navy: #06203f; --lime: #d6f25a; }
+.nav__logo img { height: 58px; }
+.nav__links { font-weight: 600; font-size: 14px; }
+.btn { font-weight: 700; }
+.eyebrow { font-weight: 800; letter-spacing: .18em; }
+
+/* Split hero keeps the court photo sharp */
+.hero { background: var(--navy); }
+.hero::after { display: none; }
+.hero__img { left: 47%; z-index: 0; }
+.hero__img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--navy) 0%, rgba(6,32,63,0) 26%); }
+.hero .wrap { position: relative; z-index: 2; min-height: 620px; display: flex; align-items: center; padding-block: 72px; }
+.hero__copy { max-width: 500px; }
+.hero .eyebrow { color: var(--lime); opacity: 1; }
+.hero h1 { font-size: clamp(38px, 4.8vw, 62px); line-height: 1.02; margin-top: 18px; }
+.hero .btn:not(.btn--ghost) { background: var(--lime); color: var(--navy); }
+.hero__meta { border-top: 1px solid rgba(255,255,255,.18); padding-top: 18px; margin-top: 34px; }
+
+.block__head { max-width: 720px; }
+.block__head h2, .split h2 { font-size: clamp(32px, 4.2vw, 50px) !important; text-wrap: balance; }
+
+/* Program cards with the club's photos */
+.services { grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.service { padding: 0 24px 24px; overflow: hidden; display: flex; flex-direction: column; border-color: var(--line); box-shadow: 0 24px 48px -36px rgba(6,32,63,.45); }
+.service::before { content: ""; display: block; height: 210px; margin: 0 -24px 22px; background: var(--navy) center/cover no-repeat; }
+.service:nth-child(1)::before { background-image: url(img/juniors.jpg); }
+.service:nth-child(2)::before { background-image: url(img/adults.jpg); }
+.service:nth-child(3)::before { background-image: url(img/lessons.jpg); }
+.service:nth-child(4)::before { background-image: url(img/camps.jpg); }
+.service:nth-child(5)::before { background-image: url(img/courts.jpg); }
+.service:nth-child(6)::before { content: "4 courts"; background: var(--lime); color: var(--navy); font: 800 44px/1 var(--heading); letter-spacing: -.04em; display: flex; align-items: flex-end; padding: 24px; box-sizing: border-box; }
+.service h3 { font-size: 21px; }
+.service p { margin-bottom: 18px; }
+.service__k { margin-top: auto; color: var(--accent); font-weight: 800; }
+@media (max-width: 900px) { .services { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .services { grid-template-columns: 1fr; } }
+
+.gallery { grid-template-columns: 1.6fr 1fr 1fr; grid-auto-rows: 340px; gap: 12px; margin-top: 28px; }
+.gallery figure:first-child { grid-row: auto; }
+@media (max-width: 720px) { .gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 180px; } .gallery figure:first-child { grid-column: span 2; } }
+
+/* Schedule board */
+#schedule { background: var(--navy); color: #fff; }
+#schedule .eyebrow { color: var(--lime); }
+#schedule .block__head p { color: rgba(255,255,255,.74); }
+.sched { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.day { border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.05); padding: 22px 22px 12px; }
+.day h3 { color: var(--lime); font-family: var(--heading); font-size: 14px; }
+.day.today { border-color: var(--lime); box-shadow: none; }
+.day li { border-color: rgba(255,255,255,.12); }
+.day li span { color: rgba(255,255,255,.66); }
+@media (max-width: 860px) { .sched { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .sched { grid-template-columns: 1fr; } }
+
+.split__img { aspect-ratio: 16 / 11; }
+.creds li { background: var(--soft); border: 0; font-weight: 700; color: var(--ink); }
+
+#pricing { background: var(--soft); }
+.price-groups { grid-template-columns: repeat(3, 1fr); }
+.price-group { border: 0; border-top: 4px solid var(--accent); }
+.price-group h3 { font-size: 20px; }
+.price-rows li { gap: 14px; font-size: 14.5px; align-items: baseline; }
+.price-rows li b { font: 700 16px var(--heading); white-space: nowrap; }
+@media (max-width: 960px) { .price-groups { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .price-groups { grid-template-columns: 1fr; } }
+
+#amenities { padding-bottom: clamp(64px, 8vw, 100px); }
+.amen { columns: 3 260px; }
+.amen li::before { background: #9bbd12; border-radius: 50%; }
+.book { background: linear-gradient(135deg, #0a4d93, var(--navy) 70%); }
+
+@media (max-width: 760px) {
+  .hero__img { position: relative; inset: auto; height: 250px; }
+  .hero__img::after { background: linear-gradient(0deg, var(--navy) 0%, rgba(6,32,63,0) 35%); }
+  .hero .wrap { min-height: 0; padding-block: 16px 44px; }
+}
