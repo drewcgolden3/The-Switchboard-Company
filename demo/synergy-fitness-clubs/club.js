@@ -51,7 +51,7 @@ window.CLUB = {
   quotes: null,
 
   lite: {
-    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
+    title: "Answer every inquiry. Capture every lead. Follow up automatically.",
     sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
     formTitle: "Get a guest pass"
   },
@@ -138,7 +138,7 @@ window.CLUB = {
       ["Day 3", "“Want to try the club first, {first}? Pick a day for your guest pass.”"],
       ["Day 7", "“Thinking about personal training, {first}? We can match you with a trainer.”"]
     ],
-    report: [["64", "new enquiries"], ["29", "guest passes requested"], ["14", "new members"], ["5", "clubs in one inbox"]],
+    report: [["64", "new inquiries"], ["29", "guest passes requested"], ["14", "new members"], ["5", "clubs in one inbox"]],
     cta: {
       title: "Want this running at Synergy Fitness?",
       text: "Switchboard answers questions for every club in seconds, captures each lead and follows up until they come in.",
