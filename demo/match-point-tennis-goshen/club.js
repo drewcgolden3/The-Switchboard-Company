@@ -1,7 +1,7 @@
 /* MatchPoint Tennis, 1717 Route 17M, Goshen NY 10924. (MatchPoint also runs programs at
    Warwick Valley Country Club and Monroe Tennis Club; this demo is the Goshen complex.)
    Facts from matchpointsports.com, checked 2026-12-21: home, /locations, /contact-us,
-   /lesson-pricing, /adult-tennis, /junior-tennis, /membership, /services-4, /pickle-ball,
+   /lesson-pricing, /staff, /camps, /about-matchpoint-tennis, /adult-tennis, /junior-tennis, /membership, /services-4, /pickle-ball,
    /programs-1, /lessons-and-clinics.
    "Lesson booking" on the home page goes to the general /contact-us message form.
    Session dates are left out on purpose so nothing goes stale. */
@@ -11,55 +11,116 @@ window.CLUB = {
   shortName: "MatchPoint",
   monogram: "MP",
   logo: "img/logo.png",
+  logoWide: true,
   contactPerson: "the MatchPoint team",
   website: "matchpointsports.com",
 
   colors: {
     ink: "#0b2540",
-    "ink-2": "#44586e",
+    "ink-2": "#41566d",
     "ink-3": "#8494a6",
     paper: "#f8faf7",
     soft: "#eef3e8",
     line: "#dce4d6",
-    accent: "#045184",
+    accent: "#004a8d",
     "accent-ink": "#ffffff"
   },
-  fonts: { heading: "Barlow Condensed", body: "Open Sans", headingWeight: 700, headingTrack: "0.01em", headingCase: "uppercase" },
+  fonts: { heading: "Archivo", body: "Archivo", headingWeight: 800, headingTrack: "-0.015em", headingCase: "none" },
 
-  nav: [],
+  nav: [["Programs", "#services"], ["Clinic times", "#schedule"], ["Coaches", "#about"], ["Prices", "#pricing"], ["Visit", "#book"]],
 
   hero: {
-    eyebrow: "Goshen, NY · Indoor & outdoor tennis · Pickleball",
-    title: "Tennis and pickleball in Goshen.",
-    sub: "Lessons, clinics, memberships and open play at the MatchPoint Tennis Complex.",
+    eyebrow: "MatchPoint Tennis Complex · Goshen, NY",
+    title: "Tennis and pickleball, indoors and out.",
+    sub: "Private lessons, junior and adult clinics, summer camp and open play, on Route 17M in Goshen.",
     image: "img/hero.jpg",
-    alt: "Players on the indoor courts at MatchPoint Tennis in Goshen",
-    position: "50% 60%",
+    alt: "The indoor hard courts at the MatchPoint Tennis Complex in Goshen during a junior session",
+    position: "50% 62%",
     cta: "Book a lesson",
-    secondary: ["See memberships", "#pricing"],
-    meta: "1717 Route 17M, Goshen · 845-294-0017"
+    secondary: ["See clinic times", "#schedule"],
+    meta: "4 indoor and 3 outdoor hard courts · 845-294-0017"
   },
 
-  offer: null,
-  services: null,
-  schedule: null,
-  about: null,
-  pricing: null,
-  amenities: null,
+  offer: {
+    label: "Lessons",
+    title: "Private lessons from $40 a half hour.",
+    sub: "Semi-private and group rates too, with discounts on lesson packages.",
+    cta: "Book a lesson"
+  },
+
+  services: {
+    eyebrow: "Programs",
+    title: "Something on court for every age.",
+    sub: "Instruction for recreational players and for players who want to compete in USTA tournaments.",
+    items: [
+      { title: "Private lessons", text: "One-on-one, semi-private or in a group of three or four, for an hour or an hour and a half.", meta: "All ages" },
+      { title: "Junior tennis", text: "A clear path from Pip Squeak and Red and Orange ball through high school, varsity and national training.", meta: "Ages 4 and up" },
+      { title: "Adult clinics", text: "Mornings, evenings and Saturdays in Goshen, including a beginner-only class. USTA teams too.", meta: "Sign up by 4pm the day before" },
+      { title: "Pickleball", text: "Permanent courts in a dedicated area, with lessons, drop-in clinics, leagues and open play.", meta: "Book on yourcourts.com" },
+      { title: "Summer camp", text: "Indoor and outdoor groups in Goshen, plus a Har-Tru camp at Warwick Valley Country Club.", meta: "Goshen: 7 to 17 · Warwick: 5 to 13" },
+      { title: "Open play", text: "No partner, no problem. Reserve a spot and come play, grouped by level for pickleball.", meta: "Members free · Non-members $20" }
+    ],
+    gallery: [
+      ["img/juniors.jpg", "A coach running a junior drill with young players"],
+      ["img/forehand.jpg", "A junior player waiting on a forehand on the indoor courts"],
+      ["img/pickleball.jpg", "A pickleball rally on the permanent courts"]
+    ]
+  },
+
+  schedule: {
+    eyebrow: "Goshen clinic times",
+    title: "A week at MatchPoint.",
+    sub: "Junior clinics run in sessions, so ask for the next start date. Some levels need approval.",
+    days: [
+      { day: "Monday", classes: [["5:00–6:15", "Red ball juniors"], ["5:00–6:30", "Orange ball juniors"], ["5:00–6:30", "Futures Green"], ["5:30–6:30", "Pickleball strategy"], ["6:30–7:30", "Pickleball basics"]] },
+      { day: "Tuesday", classes: [["9:30–11:00am", "Adult clinic"], ["4:00–5:30", "High school training"], ["4:00–6:00", "Varsity training"]] },
+      { day: "Wednesday", classes: [["4:30–6:00", "Futures Green"], ["4:30–6:00", "Satellite juniors"], ["7:00–8:30pm", "Adult clinic"]] },
+      { day: "Thursday", classes: [["12:00–1:30", "Adult clinic"], ["4:00–5:30", "High school training"], ["4:00–6:00", "Varsity training"]] },
+      { day: "Friday", classes: [["11:30–12:30", "Pickleball strategy"], ["4:30–6:00", "Futures Green"], ["4:30–6:00", "Satellite juniors"], ["6:00–7:30pm", "Adult clinic, advanced"]] },
+      { day: "Saturday", classes: [["9:00–10:00am", "Pickleball strategy"], ["9:30–11:00am", "Adult clinic"], ["9:30–11:00am", "Adult beginners"], ["9:30–11:00am", "Girls JV and varsity"], ["11:00–12:30", "Satellite juniors"], ["12:30–1:30", "Pip Squeak, ages 4–6"], ["12:30–1:45", "Red ball juniors"], ["12:30–2:00", "Orange ball juniors"], ["12:30–2:00", "Futures Green"]] },
+      { day: "Sunday", classes: [["10:30–12:00", "High school training"]] }
+    ]
+  },
+
+  about: {
+    eyebrow: "Coaches",
+    title: "Teaching tennis in Orange County since 2001.",
+    paragraphs: [
+      "Founder Ari Roberts is a USTA National Coach and oversees a junior program of more than 200 juniors a week.",
+      "Jenny Schnitzer, formerly Executive Director of USTA Eastern, directs the junior pathway and adult programming. Joseph Ojatson directs high performance, and Laura Gabella directs pickleball and teaches tennis.",
+      "Clinics are split into small groups so each player gets attention. The aim is for students to think for themselves on court, gain confidence and have fun."
+    ],
+    chips: ["Ari Roberts, Founder", "Jenny Schnitzer, Juniors and adults", "Joseph Ojatson, High performance", "Laura Gabella, Pickleball"],
+    image: "img/team.jpg",
+    alt: "A group of junior players touching racquets together in a circle"
+  },
+
+  pricing: {
+    eyebrow: "Prices",
+    title: "Lessons and memberships.",
+    sub: "Memberships include unlimited court reservations and discounts on lessons and clinics.",
+    groups: [
+      { name: "Private lesson, 1 hour", note: "Member / non-member", rows: [["Ari Roberts", "$90 / $100"], ["Jenny, Justin or Joseph", "$80 / $90"], ["Other MatchPoint pros", "$74 / $80"]] },
+      { name: "Shared lesson, 1 hour", note: "Per player, from. Member / non-member", rows: [["Semi-private", "$40 / $45"], ["Group of three", "$30 / $35"], ["Group of four", "$25 / $30"]] },
+      { name: "Tennis membership", note: "Includes league play", rows: [["Adult, annual", "$1,015"], ["Adult, monthly for 12 months", "$94"], ["Family, per month", "$188"], ["Junior, monthly for 12 months", "$70"]] },
+      { name: "Pickleball membership", note: "Dedicated courts by level", rows: [["Tennis members, annual", "$549"], ["Pickleball only, annual", "$649"], ["Pickleball only, 6 months", "$549"]] }
+    ],
+    fine: "Lesson prices shown are the cash or check price; 1.5 hour lessons are also offered. Pickleball drop-in clinics are $15 for members and $20 for non-members."
+  },
+
+  amenities: {
+    eyebrow: "The courts",
+    title: "Where you'll play.",
+    items: ["4 indoor hard courts in Goshen", "3 outdoor hard courts in Goshen", "Permanent pickleball courts", "Tennis pro shop", "4 Har-Tru courts at Warwick Valley Country Club", "Lessons and clinics at Monroe Tennis Club"]
+  },
   quotes: null,
-
-  lite: {
-    title: "Answer every enquiry. Capture every lead. Follow up automatically.",
-    sub: "Try the assistant, fill in the form, and watch step 3 fill in with your name.",
-    formTitle: "Book a lesson"
-  },
 
   book: {
     eyebrow: "Book a lesson",
     title: "Get on court.",
-    sub: "Tell us who the lesson is for and what you're after.",
+    sub: "Tell us who the lesson is for and what you're after. You can also call 845-294-0017.",
     formTitle: "Book a lesson",
-    interests: ["Private lesson", "Semi-private or group lesson", "Junior clinics", "Adult clinics", "Pickleball", "Membership"],
+    interests: ["Private lesson", "Semi-private or group lesson", "Junior clinics", "Adult clinics", "Pickleball", "Summer camp", "Membership"],
     submit: "Request my lesson"
   },
 
