@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Phoenix Fitness · Switchboard demo</title>
+<meta name="description" content="A live demo of Phoenix Fitness with Switchboard running: instant answers, automatic follow-up, and every lead in one place.">
+<meta property="og:title" content="Phoenix Fitness, with Switchboard running">
+<meta property="og:description" content="Ask the chat a question or plan a visit, then see what happens behind the scenes.">
+<meta property="og:image" content="https://switchboardcompany.com/demo/phoenix-fitness-tuckahoe/img/hero.jpg">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Mulish:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/demo.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div id="app"></div>
+<script src="club.js"></script>
+<script src="../assets/demo.js"></script>
+<script>
+/* Photo section of the floor, placed ahead of training. */
+document.getElementById("services").insertAdjacentHTML("beforebegin",
+  '<section class="gym" id="gym"><div class="wrap">' +
+    '<div class="gym__head"><h2>Inside the gym</h2><p>A two-level floor with free weights and machines, and a separate red-lit room for spin and cardio.</p></div>' +
+    '<div class="gym__grid">' +
+      '<img class="g1" src="img/floor.jpg" alt="Rows of dumbbells and incline benches below the mezzanine" loading="lazy">' +
+      '<img class="g2" src="img/barbell.jpg" alt="A barbell and plates on a rack beside the stability balls" loading="lazy">' +
+      '<img class="g3" src="img/spinroom.jpg" alt="Spin bikes in the red-lit room with Hard Work Pays Off on the wall" loading="lazy">' +
+      '<img class="g4" src="img/cardio.jpg" alt="Curved treadmills and bikes under red light" loading="lazy">' +
+    '</div></div></section>');
+document.querySelector(".nav__logo img").src = "img/logo-white.png";
+if (location.hash) { var t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
+</script>
+</body>
+</html>
